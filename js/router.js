@@ -53,12 +53,13 @@ const HEADER_HERO_INICIAL = !!(document.getElementById('header') &&
  * URL compartible de un tema, con su etiqueta de idioma.
  * Apunta a `tema-<slug>.html?lang=xx`, que es una página real del sitio: quien
  * reciba el enlace ve ese artículo directamente, sin pasar por la portada y en
- * el idioma en que se compartió.
+ * el idioma en que se compartió. El español va sin etiqueta: es la canónica, y
+ * `?lang=es` Google lo toma por un duplicado sin canónica.
  * @param {string} slug - ID del tema.
  * @returns {string}
  */
 function articleUrl(slug) {
-  return 'tema-' + slug + '.html?lang=' + currentLang;
+  return 'tema-' + slug + '.html' + (currentLang === 'es' ? '' : '?lang=' + currentLang);
 }
 window.articleUrl = articleUrl;
 

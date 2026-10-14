@@ -273,10 +273,15 @@ function aplicarIdioma(lang) {
   // 1. Actualizar el atributo lang del HTML para SEO y Accesibilidad
   document.documentElement.lang = lang;
 
-  // 2. Actualizar el parámetro ?lang= en la barra de direcciones sin recargar la página
+  // 2. Actualizar el parámetro ?lang= en la barra de direcciones sin recargar la página.
+  // El español no lleva parámetro, como su canónica (paso 5): Google rastreó
+  // tema-la-eucaristia.html?lang=es el 8-oct-2026 y lo dio por «Duplicada: el
+  // usuario no ha indicado ninguna versión canónica».
   const url = new URL(window.location.href);
-  if (url.searchParams.get('lang') !== lang) {
-    url.searchParams.set('lang', lang);
+  const enLaUrl = url.searchParams.get('lang');
+  if (lang === 'es' ? enLaUrl !== null : enLaUrl !== lang) {
+    if (lang === 'es') url.searchParams.delete('lang');
+    else url.searchParams.set('lang', lang);
     window.history.replaceState(window.history.state, '', url.toString());
   }
 
