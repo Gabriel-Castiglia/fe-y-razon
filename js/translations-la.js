@@ -1406,6 +1406,26 @@ Et quid adhuc dicam? Deerit enim me tempus enarrantem de <strong class="s-name">
         soon: "(mox)",
         buyAria: "«Fuente del conocimiento» in Amazon emere"
       },
+      sec7: {
+        badge: "Mox prodibit",
+        subtitle: "Contra Manichaeos, Nestorianos, Iacobitas, Severianos et Monotheletas",
+        desc: "<p>Sanctus Ioannes Damascenus hos tractatus scripsit in Syria saeculi octavi, sub imperio califarum, ubi in eisdem urbibus habitabant Christiani, qui per tria saecula inter se communionem non habebant, et sectatores religionis Manetis. Monachus sancti Sabae et filius summi califatus ministri, cum unoquoque in suo ipsius campo disputavit.</p><p>Liber sex opera complectitur: Dialogum contra Manichaeos, qui quaerit utrum malum per se exsistat an boni privatio sit; duos tractatus contra Nestorianos, qui Christum in duos dividebant; tractatum contra Iacobitas, quem auctor nomine episcopi Damasceni ad finitimum episcopum scripsit; brevem responsionem ad Severum Antiochenum; et tractatum de duabus Christi voluntatibus, qui doctrinam sexti concilii oecumenici exponit.</p><p>Haec editio sex opera praebet ex Graeco directe in linguam Hispanicam versa, secundum aetatem cuiusque haeresis ordinata, cum introductione de auctore, de eius tempore et de horum scriptorum historia usque ad declarationes quas Ecclesia catholica saeculo vicesimo cum Iacobitarum et Nestorianorum heredibus subscripsit; cum fere sescentis notis quae vocabula explicant, personas inducunt et singulas citationes indicant; cum glossario Graeco, indice citationum biblicarum et indice nominum.</p>",
+        coverAlt: "Tegumentum libri Tratados polémicos (Tractatus polemici), auctore sancto Ioanne Damasceno"
+      },
+      lineaPadres: "Libri collectionis Patrum Ecclesiae accuratas scriptorum classicorum editiones praebent: compositionem typographicam opere dignam et notas quae lectionem intellegentiamque faciliorem reddunt, pretio modico.",
+      sort: { label: "Ordina", launch: "Ordo editionis", newest: "Recentissimi primum" },
+      lineaPropia: "Libri ab ipso auctore conscripti eos ad veritatem adducere volunt qui catholici non sunt et dubitant, et catholicos quorum fides infirma est. <em>The False Door</em> opus est praeevangelizationis: non theologicis argumentis utitur, sed philosophicis et historicis, et ratione ad Dei exsistentiam probandam pervenit. <em>Faith and Reason</em>, alter seriei liber, perspicuas responsiones dat ad frequentissimas fidei catholicae impugnationes.",
+      toggleOpen: "Totam descriptionem vide",
+      toggleClose: "Minus vide",
+      filter: {
+        label: "Libros per notam selige",
+        propia: "Opera auctoris propria",
+        padres: "Collectio Patrum Ecclesiae"
+      },
+      tags: {
+        propia: "Opera auctoris propria",
+        padres: "Collectio Patrum Ecclesiae"
+      },
       rights: {
         eyebrow: "Monitum iuridicum",
         title: "Ius auctoris",

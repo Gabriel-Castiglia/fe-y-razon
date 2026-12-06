@@ -1204,6 +1204,26 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         soon: "(na-abịa n'oge na-adịghị anya)",
         buyAria: "Zụta «Fuente del conocimiento» na Amazon"
       },
+      sec7: {
+        badge: "Na-abịa n'oge na-adịghị anya",
+        subtitle: "Megide ndị Manike, ndị Nestọ, ndị Jakobaịt, ndị Sevirian na ndị Monotelaịt",
+        desc: "<p>Onye Nsọ Jọn nke Damaskọs dere akwụkwọ ndị a na Siria na narị afọ nke asatọ, n'okpuru ọchịchị ndị kalif, ebe ndị Kraịst na-anaghị enwe udo nke oriri nsọ n'etiti onwe ha ruo narị afọ atọ na ndị na-eso okpukpe Mani bi n'otu obodo. Dị ka onye mọnk nke Sabas Nsọ na nwa onye ọrụ dị elu n'ọchịchị kalif, ọ rụrịtara ụka na onye ọ bụla n'ala nke ya.</p><p>Akwụkwọ a chịkọtara ọrụ isii: Mkparịta ụka megide ndị Manike, nke na-enyocha ma ihe ọjọọ dị n'onwe ya ka ọ bụ enweghị ihe ọma; akwụkwọ abụọ megide ndị Nestọ, ndị kewara Kraịst ụzọ abụọ; akwụkwọ megide ndị Jakobaịt, nke onye edemede dere n'aha bishọp Damaskọs maka bishọp dị nso; nzaghachi dị mkpirikpi nye Severus nke Antiọk; na akwụkwọ banyere uche abụọ nke Kraịst, nke na-akọwa nkuzi nke kansụl ụwa nke isii.</p><p>Mbipụta a na-enye ọrụ isii ahụ a sụgharịrị n'asụsụ Spanish ozugbo site na Grik, e debere ha dịka oge nke ịjụ okwukwe ọ bụla si dị, ya na mmalite banyere onye edemede, oge ya na akụkọ ihe mere eme nke ihe odide ndị a ruo nkwupụta Nzukọ-nsọ Katọlik bịanyere aka na narị afọ nke iri abụọ ya na ndị ketara ihe nketa ndị Jakobaịt na ndị Nestọ; ihe dị ka nkọwa narị isii na-akọwa okwu, na-ewebata ndị mmadụ ma na-egosi ebe nkwupụta ọ bụla si; ndepụta okwu Grik, ndepụta nkwupụta Baịbụl na ndepụta aha.</p>",
+        coverAlt: "Mkpuchi akwụkwọ Tratados polémicos (Akwụkwọ Arụmụka), nke Onye Nsọ Jọn nke Damaskọs"
+      },
+      lineaPadres: "Akwụkwọ ndị dị na Nchịkọta Ndị Nna Nzukọ-nsọ na-enye mbipụta e ji nlezianya mee nke ihe odide ochie ndị a ma ama: nhazi kwesịrị ọrụ ahụ na nkọwa na-eme ka ọ dị mfe ịgụ na nghọta ya, n'ọnụ ahịa dị mfe ịkwụ.",
+      sort: { label: "Hazie", launch: "Usoro mwepụta", newest: "Ndị ọhụrụ na mbụ" },
+      lineaPropia: "Akwụkwọ ndị onye edemede dere n'onwe ya chọrọ ịkpọbata n'eziokwu onye na-abụghị onye Katọlik nwere obi abụọ, na onye Katọlik okwukwe ya adịghị ike. <em>The False Door</em> bụ ọrụ nkwadebe maka izisa ozi ọma: ọ naghị eji arụmụka nkà mmụta okpukpe, kama ọ na-eji arụmụka nkà ihe ọmụma na akụkọ ihe mere eme, ma were uche gosipụta na Chineke dị. <em>Faith and Reason</em>, akwụkwọ nke abụọ n'usoro a, na-enye azịza doro anya maka mwakpo ndị a na-ahụkarị megide okwukwe Katọlik.",
+      toggleOpen: "Hụ nkọwa zuru ezu",
+      toggleClose: "Hụ obere",
+      filter: {
+        label: "Họrọ akwụkwọ site n'akara",
+        propia: "Ọrụ onye edemede n'onwe ya",
+        padres: "Nchịkọta Ndị Nna Nzukọ-nsọ"
+      },
+      tags: {
+        propia: "Ọrụ onye edemede n'onwe ya",
+        padres: "Nchịkọta Ndị Nna Nzukọ-nsọ"
+      },
       rights: {
         eyebrow: "Ọkwa iwu",
         title: "Ikike nwebisiinka",

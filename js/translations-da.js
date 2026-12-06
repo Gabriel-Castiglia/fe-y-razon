@@ -1400,6 +1400,26 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         soon: "(kommer snart)",
         buyAria: "Køb »Fuente del conocimiento« på Amazon"
       },
+      sec7: {
+        badge: "Kommer snart",
+        subtitle: "Mod manikæerne, nestorianerne, jakobitterne, severianerne og monotheletterne",
+        desc: "<p>Johannes af Damaskus skrev disse afhandlinger i 700-tallets Syrien under kaliffernes styre, hvor kristne, der i tre århundreder ikke havde været i kirkefællesskab med hinanden, levede i de samme byer som tilhængere af Manis religion. Som munk i Mar Saba og søn af en højtstående embedsmand i kalifatet diskuterede han med hver af dem på deres egen grund.</p><p>Bogen samler seks værker: Dialogen mod manikæerne, der drøfter, om det onde findes i sig selv eller er berøvelse af noget godt; to afhandlinger mod nestorianerne, der delte Kristus i to; afhandlingen mod jakobitterne, som forfatteren skrev i Damaskus-biskoppens navn til en nabobiskop; et kort svar til Severus af Antiokia; og afhandlingen om Kristi to viljer, der fremlægger det sjette økumeniske koncils lære.</p><p>Denne udgave rummer de seks værker oversat direkte fra græsk til spansk, ordnet efter hver vranglæres tid, med en indledning om forfatteren, hans tid og disse skrifters historie frem til de erklæringer, som Den Katolske Kirke i det 20. århundrede underskrev med jakobitternes og nestorianernes arvtagere; næsten seks hundrede noter, der forklarer begreberne, præsenterer personerne og angiver hvert citats sted; en græsk ordliste, et register over bibelcitater og et navneregister.</p>",
+        coverAlt: "Forside af Tratados polémicos (Polemiske afhandlinger) af Johannes af Damaskus"
+      },
+      lineaPadres: "Bøgerne i samlingen Kirkefædrene giver omhyggelige udgaver af de klassiske skrifter: et layout, der er værket værdigt, og noter, der gør dem lettere at læse og forstå, til en overkommelig pris.",
+      sort: { label: "Sortér", launch: "Udgivelsesrækkefølge", newest: "Nyeste først" },
+      lineaPropia: "Forfatterens egne bøger vil føre den, der ikke er katolik og har tvivl, og den katolik, hvis tro er svag, nærmere sandheden. <em>The False Door</em> er et præ-evangeliserende arbejde: den bruger ikke teologiske, men filosofiske og historiske argumenter og når ad fornuftens vej frem til at bevise Guds eksistens. <em>Faith and Reason</em>, seriens anden bog, giver klare svar på de hyppigste angreb på den katolske tro.",
+      toggleOpen: "Se hele beskrivelsen",
+      toggleClose: "Se mindre",
+      filter: {
+        label: "Filtrer bøger efter emne",
+        propia: "Forfatterens egne værker",
+        padres: "Samlingen Kirkefædrene"
+      },
+      tags: {
+        propia: "Forfatterens egne værker",
+        padres: "Samlingen Kirkefædrene"
+      },
       rights: {
         eyebrow: "Juridisk meddelelse",
         title: "Ophavsret",

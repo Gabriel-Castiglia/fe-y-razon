@@ -1204,6 +1204,26 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         soon: "(inakuja hivi karibuni)",
         buyAria: "Nunua «Fuente del conocimiento» kwenye Amazon"
       },
+      sec7: {
+        badge: "Inakuja hivi karibuni",
+        subtitle: "Dhidi ya Wamanikayo, Wanestori, Wayakobo, Waseveri na Wamonothelete",
+        desc: "<p>Mtakatifu Yohane wa Damasko aliandika maandiko haya katika Siria ya karne ya nane, chini ya utawala wa makhalifa, mahali ambapo Wakristo waliokuwa hawana ushirika wao kwa wao kwa karne tatu waliishi katika miji ileile pamoja na wafuasi wa dini ya Mani. Akiwa mtawa wa Mtakatifu Saba na mwana wa afisa wa ngazi ya juu wa ukhalifa, alijadiliana na kila mmoja katika uwanja wake mwenyewe.</p><p>Kitabu kinakusanya kazi sita: Mazungumzo dhidi ya Wamanikayo, yanayojadili kama uovu upo wenyewe au ni ukosefu wa jambo jema; maandiko mawili dhidi ya Wanestori, waliomgawanya Kristo kuwa wawili; andiko dhidi ya Wayakobo, ambalo mwandishi aliliandika kwa jina la askofu wa Damasko kwa ajili ya askofu jirani; jibu fupi kwa Severo wa Antiokia; na andiko kuhusu mapenzi mawili ya Kristo, linaloeleza mafundisho ya mtaguso mkuu wa sita.</p><p>Toleo hili linatoa kazi hizo sita zilizotafsiriwa kwa Kihispania moja kwa moja kutoka Kigiriki, zikiwa zimepangwa kwa kufuata wakati wa kila uzushi, pamoja na utangulizi kuhusu mwandishi, wakati wake na historia ya maandiko haya hadi matamko ambayo Kanisa Katoliki lilitia sahihi katika karne ya ishirini pamoja na warithi wa Wayakobo na wa Wanestori; karibu maelezo mia sita yanayofafanua istilahi, kuwatambulisha watu na kuonyesha chanzo cha kila nukuu; faharasa ya maneno ya Kigiriki, faharasa ya nukuu za Biblia na faharasa ya majina.</p>",
+        coverAlt: "Jalada la Tratados polémicos (Maandiko ya Mabishano), la Mtakatifu Yohane wa Damasko"
+      },
+      lineaPadres: "Vitabu vya Mkusanyiko wa Mababa wa Kanisa vinatoa matoleo yaliyoandaliwa kwa uangalifu ya maandiko ya kale: mpangilio unaostahili kazi hiyo na maelezo yanayorahisisha kuyasoma na kuyaelewa, kwa bei nafuu.",
+      sort: { label: "Panga", launch: "Mpangilio wa kutolewa", newest: "Mapya kwanza" },
+      lineaPropia: "Vitabu vya mwandishi mwenyewe vinalenga kumleta karibu na ukweli yule ambaye si Mkatoliki na ana mashaka, pamoja na Mkatoliki mwenye imani dhaifu. <em>The False Door</em> ni kazi ya maandalizi ya uinjilishaji: haitumii hoja za kitheolojia, bali hoja za kifalsafa na za kihistoria, na kwa njia ya akili inafikia kuthibitisha kuwepo kwa Mungu. <em>Faith and Reason</em>, kitabu cha pili cha mfululizo huu, kinatoa majibu yaliyo wazi kwa mashambulizi yanayotolewa mara nyingi zaidi dhidi ya imani ya Kikatoliki.",
+      toggleOpen: "Ona maelezo kamili",
+      toggleClose: "Ona machache",
+      filter: {
+        label: "Chuja vitabu kwa lebo",
+        propia: "Kazi za mwandishi mwenyewe",
+        padres: "Mkusanyiko wa Mababa wa Kanisa"
+      },
+      tags: {
+        propia: "Kazi za mwandishi mwenyewe",
+        padres: "Mkusanyiko wa Mababa wa Kanisa"
+      },
       rights: {
         eyebrow: "Taarifa ya kisheria",
         title: "Hakimiliki",

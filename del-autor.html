@@ -658,12 +658,135 @@
       /* El lomo mide 1,14 in sobre 6 in de tapa: el 19 % del ancho. */
       .rec-book--damasceno .rec-book-3d .rec-book-3d-lomo { width: 19%; }
       .rec-book--damasceno .rec-book-new { color: var(--gold); }
-      /* Edición inglesa en preparación (Gabriel, 6-nov-2026): bandera atenuada. */
-      .rec-book-flag-soon { opacity: .6; }
       .rec-book-credit {
         font-family: 'Montserrat', sans-serif; font-size: .74rem; font-style: italic;
         color: var(--gold-light); letter-spacing: .02em; line-height: 1.5;
         margin: -.35rem 0 1rem;
+      }
+
+      /* ── TRATADOS POLÉMICOS (6-dic-2026) — próximamente; misma ficha oscura que Fuente del
+         conocimiento. El lomo mide 0,60 in sobre 6 in de tapa: el 10 % del ancho. ── */
+      .rec-book--tratados .rec-book-3d .rec-book-3d-lomo { width: 10%; }
+
+      /* ── FILTRO POR ETIQUETAS (6-dic-2026, Gabriel: «como las noticias de Sherpa») ──
+         Los botones son los de temas.html y llevan su misma clase, así los temas litúrgicos
+         (tema-adviento.css, tema-navidad.css) los pintan igual. Cada ficha declara sus
+         etiquetas en data-etiquetas y las muestra arriba, como las noticias de Sherpa. */
+      .temas-filtro { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 1.6rem; }
+      .temas-filtro button {
+        font-family: var(--font-body); font-size: .78rem; letter-spacing: .06em;
+        padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border);
+        background: var(--bg); color: var(--text-muted); cursor: pointer;
+        transition: background .25s, color .25s, border-color .25s;
+      }
+      .temas-filtro button:hover { border-color: var(--gold); color: var(--text-primary); }
+      .temas-filtro button[aria-pressed="true"] { background: var(--dark); border-color: var(--dark); color: var(--gold-light); }
+      .libros-herramientas {
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+        gap: 12px 16px; margin: 0 0 1.6rem;
+      }
+      .libros-herramientas .temas-filtro { margin: 0; }
+      .libros-orden { display: inline-flex; align-items: center; gap: .5rem; }
+      .libros-orden-txt {
+        font-family: 'Montserrat', sans-serif; font-size: .6rem; letter-spacing: .16em;
+        text-transform: uppercase; color: var(--text-muted);
+      }
+      .libros-orden select {
+        font-family: var(--font-body); font-size: .78rem; letter-spacing: .04em; cursor: pointer;
+        padding: 8px 32px 8px 14px; border-radius: 999px; border: 1px solid var(--border);
+        background-color: var(--bg); color: var(--text-primary); appearance: none; -webkit-appearance: none;
+        background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+        background-position: calc(100% - 17px) 52%, calc(100% - 12px) 52%;
+        background-size: 5px 5px; background-repeat: no-repeat;
+      }
+      .libros-orden select:hover, .libros-orden select:focus-visible { border-color: var(--gold); outline: none; }
+      @media (max-width: 640px) {
+        .libros-herramientas { flex-direction: column; align-items: stretch; }
+        .libros-orden { justify-content: flex-end; }
+      }
+      .rec-libros-lista { display: flex; flex-direction: column; gap: 2.2rem; }
+      .rec-libros-lista > .rec-book + .rec-book { margin-top: 0; }
+      .rec-libros-lista > .rec-book[hidden] { display: none; }
+      .rec-book-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 .8rem; }
+      .rec-book-tag {
+        display: inline-block; padding: 2px 10px; border-radius: 999px;
+        font-family: 'Montserrat', sans-serif; font-size: .62rem; font-weight: 500;
+        letter-spacing: .08em; line-height: 1.7;
+        background: rgba(var(--gold-rgb), .14); color: var(--gold-light);
+        border: 1px solid rgba(var(--gold-rgb), .35);
+      }
+      .rec-book--claro > .rec-book-body .rec-book-tag {
+        background: rgba(146, 50, 30, .07); color: #92321e; border-color: rgba(146, 50, 30, .3);
+      }
+      /* Texto de presentación de una línea de libros: se filtra con sus fichas. */
+      .rec-linea {
+        border-left: 3px solid var(--gold-dark); padding: .2rem 0 .2rem 1.2rem; max-width: 820px;
+      }
+      .rec-linea[hidden] { display: none; }
+      .rec-linea p { margin: 0; font-size: .9rem; line-height: 1.75; color: var(--text-muted); }
+      .rec-linea em { color: var(--text-primary); }
+
+      /* ── FICHAS COMPACTAS (6-dic-2026, Gabriel: «los banner de los libros son algo grandes […] una
+         versión más breve y compacta, y al hacer clic que se amplíen a la versión full»). Sin JS
+         la ficha queda completa: la clase la pone el script del pie. ── */
+      /* Cada libro se pliega solo: la ficha (con > para no alcanzar la mitad de La puerta falsa)
+         y, dentro de la ficha doble, .rec-libros-anterior con su propio botón (Gabriel, 6-dic-2026:
+         «deberían ser independientes»). */
+      .is-compacta { cursor: pointer; }
+      .rec-book.is-compacta > .rec-book-body .rec-book-epigraph,
+      .rec-book.is-compacta > .rec-book-body .rec-book-desc,
+      .rec-book.is-compacta > .rec-book-body .rec-book-close,
+      .rec-book.is-compacta > .rec-book-body .rec-book-facts,
+      .rec-libros-anterior.is-compacta .rec-book-epigraph,
+      .rec-libros-anterior.is-compacta .rec-book-desc,
+      .rec-libros-anterior.is-compacta .rec-book-close,
+      .rec-libros-anterior.is-compacta .rec-book-facts { display: none; }
+      .rec-book.is-compacta,
+      .rec-libros-anterior.is-compacta { grid-template-columns: minmax(0, 170px) minmax(0, 1fr); }
+      .rec-book.is-compacta > .rec-book-cover,
+      .rec-libros-anterior.is-compacta .rec-libros-anterior-cover { padding: 1.1rem 1rem; }
+      .rec-book.is-compacta > .rec-book-cover .rec-book-3d { max-width: 112px; }
+      .rec-libros-anterior.is-compacta .rec-libros-anterior-3d { max-width: 96px; }
+      .rec-book.is-compacta > .rec-book-body,
+      .rec-libros-anterior.is-compacta .rec-book-body { padding: 1.1rem 1.6rem 1.2rem; }
+      .rec-book.is-compacta > .rec-book-body h2 { font-size: 1.35rem; }
+      .rec-libros-anterior.is-compacta h3 { font-size: 1.15rem; }
+      .is-compacta .rec-book-author,
+      .is-compacta .rec-book-edition { margin-bottom: .45rem; }
+      .rec-book.is-compacta > .rec-book-body .rec-book-buy,
+      .rec-libros-anterior.is-compacta .rec-book-buy { margin-bottom: 0; }
+      /* Si la ficha de arriba está abierta, su columna de tapa no cambia la de abajo y viceversa. */
+      .rec-book--claro:not(.is-compacta) { grid-template-columns: minmax(0, 260px) minmax(0, 1fr); }
+      .rec-book-toggle {
+        display: inline-flex; align-items: center; gap: .4rem; margin: .2rem 0 .9rem;
+        font-family: 'Montserrat', sans-serif; font-size: .66rem; font-weight: 600;
+        letter-spacing: .14em; text-transform: uppercase; cursor: pointer;
+        background: none; border: 0; padding: 0; color: var(--gold);
+      }
+      .rec-book-toggle:hover { text-decoration: underline; text-underline-offset: 3px; }
+      .rec-book-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+      .rec-book--claro > .rec-book-body .rec-book-toggle { color: #92321e; }
+      .rec-book-toggle::after { content: '▾'; font-size: .8rem; transition: transform .25s; }
+      .rec-book-toggle[aria-expanded="true"]::after { transform: rotate(180deg); }
+      .rec-book-toggle .t-cerrar { display: none; }
+      .rec-book-toggle[aria-expanded="true"] .t-abrir { display: none; }
+      .rec-book-toggle[aria-expanded="true"] .t-cerrar { display: inline; }
+      @media (max-width: 860px) {
+        .rec-book.is-compacta,
+        .rec-libros-anterior.is-compacta { grid-template-columns: minmax(0, 120px) minmax(0, 1fr); }
+        .rec-book--claro:not(.is-compacta) { grid-template-columns: 1fr; }
+        .rec-book.is-compacta > .rec-book-cover .rec-book-3d { max-width: 92px; }
+        .rec-libros-anterior.is-compacta .rec-libros-anterior-3d { max-width: 80px; }
+        .rec-book.is-compacta > .rec-book-cover,
+        .rec-libros-anterior.is-compacta .rec-libros-anterior-cover { padding: .9rem .6rem; }
+        .rec-book.is-compacta > .rec-book-body,
+        .rec-libros-anterior.is-compacta .rec-book-body { padding: .9rem 1rem 1rem; }
+        .rec-book.is-compacta > .rec-book-body h2 { font-size: 1.15rem; }
+        .is-compacta .rec-book-subtitle { font-size: .74rem; }
+      }
+      @media (max-width: 640px) {
+        .temas-filtro { min-width: 0; max-width: 100%; }
+        .temas-filtro button { flex: 0 1 auto; max-width: 100%; }
       }
 
       /* ── DERECHOS DE AUTOR ── */
@@ -753,61 +876,38 @@
         <div>
           <div class="rec-label" data-i18n="topicPages.del-autor.booksEyebrow">Libros</div>
 
-          <!-- FE Y RAZÓN — el libro nuevo, en crema: sale de lo oscuro de La puerta
-               falsa a propósito, y el contraste entre las dos fichas es parte del
-               mensaje. La tapa va en 3D con el lomo real de la cubierta impresa.
-               Mientras no esté publicado, el botón no enlaza. -->
-          <div class="rec-book rec-book--claro">
-            <div class="rec-book-cover">
-              <div class="rec-book-3d">
-                <img class="rec-book-3d-lomo" src="Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-es.jpg" alt="" aria-hidden="true"
-                     data-i18n-src="topicPages.del-autor.sec4b.spineSrc" width="95" height="1050">
-                <img src="Recursos/Im%C3%A1genes/libro-fe-y-razon-es.jpg"
-                     alt="Portada de Fe y Razón, de M. Gabriel Castiglia"
-                     data-i18n-alt="topicPages.del-autor.sec4b.coverAlt"
-                     data-i18n-src="topicPages.del-autor.sec4b.coverSrc"
-                     width="700" height="1050" loading="lazy">
-              </div>
-            </div>
-            <div class="rec-book-body">
-              <p class="rec-book-new" data-i18n="topicPages.del-autor.sec4b.badge">Nuevo libro</p>
-              <h2 data-i18n="topicPages.del-autor.sec4b.title">Fe y Razón<span class="rec-book-subtitle">Siempre aparejados para responder</span></h2>
-              <p class="rec-book-author">M. Gabriel Castiglia</p>
-              <blockquote class="rec-book-epigraph">
-                <p data-i18n="topicPages.del-autor.sec4b.epigraph">«Estad siempre <strong>aparejados para responder</strong> con mansedumbre y reverencia a cada uno que os demande razón de la esperanza que hay en vosotros.»</p>
-                <cite data-i18n="topicPages.del-autor.sec4b.epigraphRef">1 Pedro 3:15 · Biblia del Oso</cite>
-                <p class="rec-book-epigraph-note" data-i18n="topicPages.del-autor.sec4b.epigraphNote"></p>
-              </blockquote>
-              <div class="rec-book-desc" data-i18n="topicPages.del-autor.sec4b.desc"><p>Cavar hondo en cada doctrina para ver si sale agua limpia o barro es un trabajo arduo. Pero no es imposible, y vale la pena, porque no se trata solo del sentido de esta vida, sino de si hay otra y de qué depende.</p><p>En mi libro anterior, “La puerta falsa: la razón contra el ocultismo moderno”, conté el camino que hice buscando esa respuesta. Ese libro terminaba en el umbral del cristianismo, y ahí me detuve.</p><p>“Fe y Razón” abre esa puerta. Parte de lo que el libro anterior dejó establecido: la razón y las pruebas nos dicen que Dios existe. Desde ahí sigue con la siguiente pregunta: si Dios habló, dónde quedó lo que dijo y quién lo custodia. Responde con los documentos en la mano: la Biblia que te traen a la puerta de casa y las confesiones de fe de cada grupo herético, con sus errores explicados.</p><p>La Escritura no se explica sola, y lo dice ella misma: «nadie puede interpretar por su cuenta una profecía de la Escritura» (2 Pedro 1:20). Cada grupo que golpea la puerta lee la misma Biblia y saca de ella una doctrina distinta. Por eso este libro no la interpreta por su cuenta: la lee con los Padres de la Iglesia, que la recibieron de los apóstoles, y con el Magisterio, que la custodia desde entonces.</p><p>Si te quedaste en el umbral del libro anterior, aquí está el resto del camino. Y si te preguntas por qué escribir un libro así, la respuesta está en la carta de Santiago: «si la fe no va acompañada de las obras, está completamente muerta» (2:17), y «el que hace volver a un pecador de su mal camino salvará su vida de la muerte y obtendrá el perdón de numerosos pecados» (5:20).</p></div>
-              <!-- Vacío en español: el texto de Amazon ya cierra con el umbral. Lo llenan los demás idiomas. -->
-              <p class="rec-book-close" data-i18n="topicPages.del-autor.sec4b.close"></p>
+          <!-- Filtro por etiquetas (script al pie). Una etiqueta nueva necesita su botón aquí,
+               su texto en topicPages.del-autor.filter y tags de los 12 idiomas y el data-etiquetas
+               de cada ficha que la lleve. -->
+          <div class="libros-herramientas">
+          <div class="temas-filtro" id="libros-filtro" role="group" aria-label="Filtrar libros por etiqueta"
+               data-i18n-aria-label="topicPages.del-autor.filter.label">
+            <button type="button" data-etiqueta="todos" aria-pressed="true" data-i18n="topics.filter.all">Todos</button>
+            <button type="button" data-etiqueta="propia" aria-pressed="false" data-i18n="topicPages.del-autor.filter.propia">Autoría propia</button>
+            <button type="button" data-etiqueta="padres" aria-pressed="false" data-i18n="topicPages.del-autor.filter.padres">Colección Padres de la Iglesia</button>
+          </div>
+          <!-- Orden (Gabriel, 6-dic-2026): de lanzamiento, el predeterminado, o de nuevo a viejo. Cada
+               línea conserva su texto arriba y ordena sus libros por data-orden (1 = el primero publicado). -->
+          <label class="libros-orden">
+            <span class="libros-orden-txt" data-i18n="topicPages.del-autor.sort.label">Ordenar</span>
+            <select id="libros-orden">
+              <option value="lanzamiento" data-i18n="topicPages.del-autor.sort.launch">Orden de lanzamiento</option>
+              <option value="nuevos" data-i18n="topicPages.del-autor.sort.newest">Más nuevos primero</option>
+            </select>
+          </label>
+          </div>
 
-              <dl class="rec-book-facts">
-                <div>
-                  <dt data-i18n="topicPages.del-autor.sec4.factFormatsLabel">Formatos</dt>
-                  <dd data-i18n="topicPages.del-autor.sec4b.factFormats">Tapa blanda a color y tapa dura en color premium</dd>
-                </div>
-                <div>
-                  <dt data-i18n="topicPages.del-autor.sec4.factLangsLabel">Idiomas</dt>
-                  <dd>
-                    <ul class="rec-book-flags rec-book-flags--facts">
-                      <li><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></li>
-                      <li><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></li>
-                      <li><img src="Recursos/Im%C3%A1genes/germany-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.de">Alemán</span></li>
-                    </ul>
-                  </dd>
-                </div>
-              </dl>
+          <div class="rec-libros-lista" id="libros-lista">
 
-              <div class="rec-book-buy">
-                <span class="rec-btn-soon" data-i18n="topicPages.del-autor.sec4b.soonLabel">Muy pronto en Amazon</span>
-              </div>
-            </div>
+          <!-- Presentación de la línea de autoría propia (Gabriel, 6-dic-2026). -->
+          <div class="rec-linea" data-etiquetas="propia">
+            <p data-i18n="topicPages.del-autor.lineaPropia">Los libros de autoría propia quieren acercar a la verdad al que no es católico y tiene dudas, y al católico de fe débil. <em>La puerta falsa</em> es un trabajo de preevangelización: no usa argumentos teológicos, sino filosóficos e históricos, y llega por la razón a probar la existencia de Dios. <em>Fe y Razón</em>, el segundo libro de la serie, da respuestas claras a los ataques más frecuentes contra la fe católica.</p>
+          </div>
 
-            <!-- La puerta falsa, dentro de la misma ficha: la mitad de abajo, en sus
-                 colores oscuros, que hacen de contraste con el crema de Fe y Razón.
-                 Conserva todo su anuncio (cita, descripción, ficha y compra); solo la
-                 tapa y el título van un punto más chicos que los del libro nuevo. -->
+          <!-- LA PUERTA FALSA — tarjeta propia desde el 6-dic-2026 (Gabriel: «las tarjetas parecen pegadas»), primera por orden
+               de publicación (Gabriel, 6-dic-2026);
+               conserva el diseño oscuro de la mitad que ocupaba en la ficha de Fe y Razón. -->
+          <div class="rec-book rec-book--anterior" data-etiquetas="propia" data-orden="1">
             <div class="rec-libros-anterior">
               <div class="rec-libros-anterior-cover">
                 <div class="rec-libros-anterior-3d">
@@ -828,7 +928,7 @@
                 </div>
               </div>
               <div class="rec-book-body">
-                <p class="rec-libros-anterior-label" data-i18n="topicPages.del-autor.sec4b.sameAuthor">Del mismo autor</p>
+                <div class="rec-book-tags"><span class="rec-book-tag" data-i18n="topicPages.del-autor.tags.propia">Autoría propia</span></div>
                 <h3 data-i18n="topicPages.del-autor.sec4.title">La puerta falsa<span class="rec-book-subtitle">La razón contra el ocultismo moderno</span></h3>
                 <p class="rec-book-edition" data-i18n="topicPages.del-autor.sec4.edition">Segunda edición, corregida y ampliada</p>
                 <blockquote class="rec-book-epigraph">
@@ -870,12 +970,70 @@
             </div>
           </div>
 
+          <!-- FE Y RAZÓN — el libro nuevo, en crema: sale de lo oscuro de La puerta
+               falsa a propósito, y el contraste entre las dos fichas es parte del
+               mensaje. La tapa va en 3D con el lomo real de la cubierta impresa.
+               Mientras no esté publicado, el botón no enlaza. -->
+          <div class="rec-book rec-book--claro" data-etiquetas="propia" data-orden="2">
+            <div class="rec-book-cover">
+              <div class="rec-book-3d">
+                <img class="rec-book-3d-lomo" src="Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-es.jpg" alt="" aria-hidden="true"
+                     data-i18n-src="topicPages.del-autor.sec4b.spineSrc" width="95" height="1050">
+                <img src="Recursos/Im%C3%A1genes/libro-fe-y-razon-es.jpg"
+                     alt="Portada de Fe y Razón, de M. Gabriel Castiglia"
+                     data-i18n-alt="topicPages.del-autor.sec4b.coverAlt"
+                     data-i18n-src="topicPages.del-autor.sec4b.coverSrc"
+                     width="700" height="1050" loading="lazy">
+              </div>
+            </div>
+            <div class="rec-book-body">
+              <div class="rec-book-tags"><span class="rec-book-tag" data-i18n="topicPages.del-autor.tags.propia">Autoría propia</span></div>
+              <p class="rec-book-new" data-i18n="topicPages.del-autor.sec4b.badge">Nuevo libro</p>
+              <h2 data-i18n="topicPages.del-autor.sec4b.title">Fe y Razón<span class="rec-book-subtitle">Siempre aparejados para responder</span></h2>
+              <blockquote class="rec-book-epigraph">
+                <p data-i18n="topicPages.del-autor.sec4b.epigraph">«Estad siempre <strong>aparejados para responder</strong> con mansedumbre y reverencia a cada uno que os demande razón de la esperanza que hay en vosotros.»</p>
+                <cite data-i18n="topicPages.del-autor.sec4b.epigraphRef">1 Pedro 3:15 · Biblia del Oso</cite>
+                <p class="rec-book-epigraph-note" data-i18n="topicPages.del-autor.sec4b.epigraphNote"></p>
+              </blockquote>
+              <div class="rec-book-desc" data-i18n="topicPages.del-autor.sec4b.desc"><p>Cavar hondo en cada doctrina para ver si sale agua limpia o barro es un trabajo arduo. Pero no es imposible, y vale la pena, porque no se trata solo del sentido de esta vida, sino de si hay otra y de qué depende.</p><p>En mi libro anterior, “La puerta falsa: la razón contra el ocultismo moderno”, conté el camino que hice buscando esa respuesta. Ese libro terminaba en el umbral del cristianismo, y ahí me detuve.</p><p>“Fe y Razón” abre esa puerta. Parte de lo que el libro anterior dejó establecido: la razón y las pruebas nos dicen que Dios existe. Desde ahí sigue con la siguiente pregunta: si Dios habló, dónde quedó lo que dijo y quién lo custodia. Responde con los documentos en la mano: la Biblia que te traen a la puerta de casa y las confesiones de fe de cada grupo herético, con sus errores explicados.</p><p>La Escritura no se explica sola, y lo dice ella misma: «nadie puede interpretar por su cuenta una profecía de la Escritura» (2 Pedro 1:20). Cada grupo que golpea la puerta lee la misma Biblia y saca de ella una doctrina distinta. Por eso este libro no la interpreta por su cuenta: la lee con los Padres de la Iglesia, que la recibieron de los apóstoles, y con el Magisterio, que la custodia desde entonces.</p><p>Si te quedaste en el umbral del libro anterior, aquí está el resto del camino. Y si te preguntas por qué escribir un libro así, la respuesta está en la carta de Santiago: «si la fe no va acompañada de las obras, está completamente muerta» (2:17), y «el que hace volver a un pecador de su mal camino salvará su vida de la muerte y obtendrá el perdón de numerosos pecados» (5:20).</p></div>
+              <!-- Vacío en español: el texto de Amazon ya cierra con el umbral. Lo llenan los demás idiomas. -->
+              <p class="rec-book-close" data-i18n="topicPages.del-autor.sec4b.close"></p>
+
+              <dl class="rec-book-facts">
+                <div>
+                  <dt data-i18n="topicPages.del-autor.sec4.factFormatsLabel">Formatos</dt>
+                  <dd data-i18n="topicPages.del-autor.sec4b.factFormats">Tapa blanda a color y tapa dura en color premium</dd>
+                </div>
+                <div>
+                  <dt data-i18n="topicPages.del-autor.sec4.factLangsLabel">Idiomas</dt>
+                  <dd>
+                    <ul class="rec-book-flags rec-book-flags--facts">
+                      <li><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></li>
+                      <li><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></li>
+                      <li><img src="Recursos/Im%C3%A1genes/germany-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.de">Alemán</span></li>
+                    </ul>
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="rec-book-buy">
+                <span class="rec-btn-soon" data-i18n="topicPages.del-autor.sec4b.soonLabel">Muy pronto en Amazon</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Presentación de la colección de los Padres (Gabriel, 6-dic-2026). -->
+          <div class="rec-linea" data-etiquetas="padres">
+            <p data-i18n="topicPages.del-autor.lineaPadres">Los libros de la colección Padres de la Iglesia ofrecen ediciones cuidadas de los escritos clásicos: una maquetación a la altura de la obra y notas que facilitan su lectura y su comprensión, a un precio accesible.</p>
+          </div>
+
           <!-- FUENTE DEL CONOCIMIENTO — traducción del griego de san Juan Damasceno, publicada el
                4-nov-2026 en tapa blanda (B0HQG4QM8J) y dura (B0HQDBVWMC). Hay solo edición
                castellana: título, tapa, lomo y enlace son los mismos en los doce idiomas; la
                descripción es la contratapa impresa (CONTRATAPA.txt) y su último párrafo va
                aparte, debajo del autor. -->
-          <div class="rec-book rec-book--damasceno">
+          <div class="rec-book rec-book--damasceno" data-etiquetas="padres" data-orden="1">
             <div class="rec-book-cover">
               <a class="rec-book-3d" href="https://www.amazon.com/dp/B0HQG4QM8J" target="_blank" rel="noopener"
                  aria-label="Comprar «Fuente del conocimiento» en Amazon"
@@ -888,6 +1046,7 @@
               </a>
             </div>
             <div class="rec-book-body">
+              <div class="rec-book-tags"><span class="rec-book-tag" data-i18n="topicPages.del-autor.tags.padres">Colección Padres de la Iglesia</span></div>
               <p class="rec-book-new" data-i18n="topicPages.del-autor.sec6.badge">Nueva edición comentada</p>
               <h2>Fuente del conocimiento<span class="rec-book-subtitle">Dialéctica · Sobre las herejías · Exposición exacta de la fe ortodoxa</span></h2>
               <p class="rec-book-author" data-i18n="topicPages.del-autor.sec6.author">San Juan Damasceno</p>
@@ -908,7 +1067,7 @@
                   <dd>
                     <ul class="rec-book-flags rec-book-flags--facts">
                       <li><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></li>
-                      <li class="rec-book-flag-soon"><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span> <span data-i18n="topicPages.del-autor.sec6.soon">(próximamente)</span></li>
+                      <li><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></li>
                     </ul>
                   </dd>
                 </div>
@@ -921,6 +1080,51 @@
               </div>
             </div>
           </div>
+
+          <!-- TRATADOS POLÉMICOS — segundo título de la colección de Padres (05 · Libros clásicos,
+               carpeta 01), traducción del griego. Próximamente: sin enlace hasta que esté en Amazon.
+               Tapa y lomo recortados de la cubierta de tapa blanda; la descripción es la contratapa
+               (CONTRATAPA.txt), con el último párrafo como crédito debajo del autor. -->
+          <div class="rec-book rec-book--damasceno rec-book--tratados" data-etiquetas="padres" data-orden="2">
+            <div class="rec-book-cover">
+              <div class="rec-book-3d">
+                <img class="rec-book-3d-lomo" src="Recursos/Im%C3%A1genes/libro-tratados-polemicos-lomo-es.jpg" alt="" aria-hidden="true" width="70" height="1050">
+                <img src="Recursos/Im%C3%A1genes/libro-tratados-polemicos-es.jpg"
+                     alt="Portada de Tratados polémicos, de san Juan Damasceno"
+                     data-i18n-alt="topicPages.del-autor.sec7.coverAlt"
+                     width="700" height="1050" loading="lazy">
+              </div>
+            </div>
+            <div class="rec-book-body">
+              <div class="rec-book-tags"><span class="rec-book-tag" data-i18n="topicPages.del-autor.tags.padres">Colección Padres de la Iglesia</span></div>
+              <p class="rec-book-new" data-i18n="topicPages.del-autor.sec7.badge">Próximamente</p>
+              <h2>Tratados polémicos<span class="rec-book-subtitle" data-i18n="topicPages.del-autor.sec7.subtitle">Contra los maniqueos, los nestorianos, los jacobitas, los severianos y los monotelitas</span></h2>
+              <p class="rec-book-author" data-i18n="topicPages.del-autor.sec6.author">San Juan Damasceno</p>
+              <p class="rec-book-credit" data-i18n="topicPages.del-autor.sec6.credit">Edición, traducción, introducción y notas de M. Gabriel Castiglia</p>
+              <div class="rec-book-desc" data-i18n="topicPages.del-autor.sec7.desc"><p>San Juan Damasceno escribió estos tratados en la Siria del siglo VIII, bajo el gobierno de los califas, donde vivían en las mismas ciudades cristianos que llevaban tres siglos sin comulgar entre sí y seguidores de la religión de Manes. Monje de San Sabas e hijo de un alto funcionario del califato, discutió con cada uno en su propio terreno.</p><p>El libro reúne seis obras: el Diálogo contra los maniqueos, que discute si el mal existe por sí mismo o es la privación de un bien; dos tratados contra los nestorianos, que dividían a Cristo en dos; el tratado contra los jacobitas, que el autor escribió en nombre del obispo de Damasco para un obispo vecino; una breve respuesta a Severo de Antioquía, y el tratado sobre las dos voluntades de Cristo, que expone la doctrina del sexto concilio ecuménico.</p><p>La presente edición ofrece las seis obras traducidas directamente del griego, ordenadas según la época de cada herejía, con una introducción sobre el autor, su tiempo y la historia de estos escritos hasta las declaraciones que la Iglesia católica firmó en el siglo XX con los herederos de los jacobitas y de los nestorianos; casi seiscientas notas que explican los términos, presentan a las personas y localizan cada cita, un glosario griego, un índice de citas bíblicas y otro de nombres.</p></div>
+
+              <dl class="rec-book-facts">
+                <div>
+                  <dt data-i18n="topicPages.del-autor.sec4.factFormatsLabel">Formatos</dt>
+                  <dd data-i18n="topicPages.del-autor.sec6.factFormats">Tapa blanda y tapa dura</dd>
+                </div>
+                <div>
+                  <dt data-i18n="topicPages.del-autor.sec4.factLangsLabel">Idiomas</dt>
+                  <dd>
+                    <ul class="rec-book-flags rec-book-flags--facts">
+                      <li><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></li>
+                    </ul>
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="rec-book-buy">
+                <span class="rec-btn-soon" data-i18n="topicPages.del-autor.sec4b.soonLabel">Muy pronto en Amazon</span>
+              </div>
+            </div>
+          </div>
+
+          </div><!-- /rec-libros-lista -->
 
         </div>
 
@@ -942,8 +1146,71 @@
         <p class="footer-legal"><a href="privacidad.html" data-i18n="topicPages.privacidad.linkLabel">Privacidad</a></p>
     </footer>
     
+    <script>
+      // Filtro de libros por etiqueta: cada ficha declara las suyas en data-etiquetas.
+      (function () {
+        var caja = document.getElementById('libros-filtro');
+        if (!caja) return;
+        var fichas = [].slice.call(document.querySelectorAll('#libros-lista > [data-etiquetas]'));
+        caja.addEventListener('click', function (e) {
+          var b = e.target.closest('[data-etiqueta]');
+          if (!b) return;
+          var et = b.getAttribute('data-etiqueta');
+          caja.querySelectorAll('[data-etiqueta]').forEach(function (x) {
+            x.setAttribute('aria-pressed', String(x === b));
+          });
+          fichas.forEach(function (f) {
+            var suyas = (f.getAttribute('data-etiquetas') || '').split(/\s+/);
+            f.hidden = !(et === 'todos' || suyas.indexOf(et) !== -1);
+          });
+        });
+      })();
+      // Orden: cada línea (su texto y sus libros) queda en su lugar; dentro de ella, los libros por data-orden.
+      (function () {
+        var sel = document.getElementById('libros-orden'), lista = document.getElementById('libros-lista');
+        if (!sel || !lista) return;
+        sel.addEventListener('change', function () {
+          var signo = sel.value === 'nuevos' ? -1 : 1;
+          ['propia', 'padres'].forEach(function (g) {
+            var linea = lista.querySelector('.rec-linea[data-etiquetas="' + g + '"]');
+            var libros = [].slice.call(lista.querySelectorAll(':scope > .rec-book[data-etiquetas="' + g + '"]'));
+            libros.sort(function (a, b) { return signo * (+a.dataset.orden - +b.dataset.orden); });
+            lista.appendChild(linea);
+            libros.forEach(function (x) { lista.appendChild(x); });
+          });
+        });
+      })();
+      // Fichas compactas: cada libro se ve breve y se abre entero con un clic (en la ficha o en el botón).
+      (function () {
+        var unidades = [].concat([].slice.call(document.querySelectorAll('#libros-lista > .rec-book:not(.rec-book--anterior)')),
+                                 [].slice.call(document.querySelectorAll('#libros-lista .rec-libros-anterior')));
+        unidades.forEach(function (f) {
+          var b = document.createElement('button');
+          b.type = 'button'; b.className = 'rec-book-toggle'; b.setAttribute('aria-expanded', 'false');
+          b.innerHTML = '<span class="t-abrir" data-i18n="topicPages.del-autor.toggleOpen">Ver ficha completa</span>' +
+                        '<span class="t-cerrar" data-i18n="topicPages.del-autor.toggleClose">Ver menos</span>';
+          var cuerpo = f.querySelector(':scope > .rec-book-body'), compra = cuerpo.querySelector(':scope > .rec-book-buy');
+          cuerpo.insertBefore(b, compra);
+          var poner = function (abierta) {
+            f.classList.toggle('is-compacta', !abierta);
+            b.setAttribute('aria-expanded', String(abierta));
+          };
+          poner(false);
+          b.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var abrir = f.classList.contains('is-compacta');
+            poner(abrir);
+            if (!abrir) f.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          });
+          f.addEventListener('click', function (e) {
+            if (!f.classList.contains('is-compacta') || e.target.closest('a, button')) return;
+            poner(true);
+          });
+        });
+      })();
+    </script>
     <script src="js/main.js?v=19" defer></script>
-    <script src="js/translations.js?v=43" defer></script>
+    <script src="js/translations.js?v=44" defer></script>
     <script src="js/adviento.js?v=7" defer></script>
 </body>
 </html>

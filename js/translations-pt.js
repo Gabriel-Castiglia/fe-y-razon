@@ -1212,6 +1212,26 @@ Pelo que também nós, <strong class="s-hi">pois que estamos rodeados de uma tã
         soon: "(em breve)",
         buyAria: "Comprar «Fuente del conocimiento» na Amazon"
       },
+      sec7: {
+        badge: "Em breve",
+        subtitle: "Contra os maniqueus, os nestorianos, os jacobitas, os severianos e os monotelitas",
+        desc: "<p>São João Damasceno escreveu estes tratados na Síria do século VIII, sob o governo dos califas, onde viviam nas mesmas cidades cristãos que havia três séculos não estavam em comunhão entre si e seguidores da religião de Mani. Monge de São Sabas e filho de um alto funcionário do califado, discutiu com cada um em seu próprio terreno.</p><p>O livro reúne seis obras: o Diálogo contra os maniqueus, que discute se o mal existe por si mesmo ou é a privação de um bem; dois tratados contra os nestorianos, que dividiam Cristo em dois; o tratado contra os jacobitas, que o autor escreveu em nome do bispo de Damasco para um bispo vizinho; uma breve resposta a Severo de Antioquia; e o tratado sobre as duas vontades de Cristo, que expõe a doutrina do sexto concílio ecumênico.</p><p>Esta edição oferece as seis obras traduzidas diretamente do grego para o espanhol, ordenadas segundo a época de cada heresia, com uma introdução sobre o autor, o seu tempo e a história destes escritos até as declarações que a Igreja Católica assinou no século XX com os herdeiros dos jacobitas e dos nestorianos; quase seiscentas notas que explicam os termos, apresentam as pessoas e localizam cada citação; um glossário grego, um índice de citações bíblicas e outro de nomes.</p>",
+        coverAlt: "Capa de Tratados polémicos (Tratados polêmicos), de São João Damasceno"
+      },
+      lineaPadres: "Os livros da coleção Padres da Igreja oferecem edições cuidadas dos escritos clássicos: uma diagramação à altura da obra e notas que facilitam a sua leitura e compreensão, a um preço acessível.",
+      sort: { label: "Ordenar", launch: "Ordem de lançamento", newest: "Mais recentes primeiro" },
+      lineaPropia: "Os livros do autor querem aproximar da verdade quem não é católico e tem dúvidas, e o católico de fé fraca. <em>The False Door</em> é um trabalho de pré-evangelização: não usa argumentos teológicos, mas filosóficos e históricos, e chega pela razão a provar a existência de Deus. <em>Faith and Reason</em>, o segundo livro da série, dá respostas claras aos ataques mais frequentes contra a fé católica.",
+      toggleOpen: "Ver ficha completa",
+      toggleClose: "Ver menos",
+      filter: {
+        label: "Filtrar livros por etiqueta",
+        propia: "Obras do autor",
+        padres: "Coleção Padres da Igreja"
+      },
+      tags: {
+        propia: "Obras do autor",
+        padres: "Coleção Padres da Igreja"
+      },
       rights: {
         eyebrow: "Aviso legal",
         title: "Direitos autorais",

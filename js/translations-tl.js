@@ -1401,6 +1401,26 @@ Kaya nga, <strong class="s-hi">yamang pinalibutan tayo ng napakaraming saksi,</s
         soon: "(malapit na)",
         buyAria: "Bilhin ang «Fuente del conocimiento» sa Amazon"
       },
+      sec7: {
+        badge: "Malapit nang ilabas",
+        subtitle: "Laban sa mga Manikeo, mga Nestoriano, mga Jacobita, mga Severiano at mga Monotelita",
+        desc: "<p>Isinulat ni San Juan Damasceno ang mga tratadong ito sa Siria noong ikawalong siglo, sa ilalim ng pamamahala ng mga kalipa, kung saan sa iisang mga lungsod ay naninirahan ang mga Kristiyanong tatlong siglo nang hindi magkakaisa sa komunyon at ang mga tagasunod ng relihiyon ni Mani. Bilang monghe ng San Sabas at anak ng isang mataas na opisyal ng kalipato, nakipagtalo siya sa bawat isa sa sarili nilang larangan.</p><p>Tinitipon ng aklat ang anim na akda: ang Diyalogo laban sa mga Manikeo, na tumatalakay kung ang masama ay umiiral sa sarili nito o kawalan ito ng isang mabuti; dalawang tratado laban sa mga Nestoriano, na naghati kay Kristo sa dalawa; ang tratado laban sa mga Jacobita, na isinulat ng may-akda sa ngalan ng obispo ng Damasco para sa isang kalapit na obispo; isang maikling sagot kay Severo ng Antioquia; at ang tratado tungkol sa dalawang kalooban ni Kristo, na naglalahad ng doktrina ng ikaanim na konsilyong ekumeniko.</p><p>Iniaalok ng edisyong ito ang anim na akda na isinalin sa Espanyol nang tuwiran mula sa Griyego, isinaayos ayon sa panahon ng bawat erehiya, kasama ang isang panimula tungkol sa may-akda, sa kanyang panahon at sa kasaysayan ng mga sulating ito hanggang sa mga deklarasyong nilagdaan ng Simbahang Katolika noong ikadalawampung siglo kasama ang mga tagapagmana ng mga Jacobita at ng mga Nestoriano; halos animnaraang tala na nagpapaliwanag ng mga termino, nagpapakilala sa mga tao at nagtuturo kung saan galing ang bawat sipi; isang glosaryong Griyego, isang indeks ng mga siping biblikal at isa pang indeks ng mga pangalan.</p>",
+        coverAlt: "Pabalat ng Tratados polémicos (Mga Tratadong Polemiko), ni San Juan Damasceno"
+      },
+      lineaPadres: "Ang mga aklat ng Koleksiyong Mga Ama ng Simbahan ay nag-aalok ng maingat na edisyon ng mga klasikong sulatin: isang disenyong karapat-dapat sa akda at mga talang nagpapadali sa pagbasa at pag-unawa rito, sa abot-kayang presyo.",
+      sort: { label: "Ayusin", launch: "Ayon sa paglabas", newest: "Pinakabago muna" },
+      lineaPropia: "Ang mga sariling aklat ng may-akda ay naglalayong ilapit sa katotohanan ang hindi Katoliko na may mga pag-aalinlangan, at ang Katolikong mahina ang pananampalataya. Ang <em>The False Door</em> ay isang gawaing paunang ebanghelisasyon: hindi ito gumagamit ng mga argumentong teolohiko kundi pilosopiko at historiko, at sa pamamagitan ng katwiran ay pinatutunayan nito na may Diyos. Ang <em>Faith and Reason</em>, ang ikalawang aklat ng serye, ay nagbibigay ng malilinaw na sagot sa pinakamadalas na pag-atake laban sa pananampalatayang Katoliko.",
+      toggleOpen: "Tingnan ang buong detalye",
+      toggleClose: "Ipakita nang mas kaunti",
+      filter: {
+        label: "Salain ang mga aklat ayon sa tatak",
+        propia: "Sariling akda ng may-akda",
+        padres: "Koleksiyong Mga Ama ng Simbahan"
+      },
+      tags: {
+        propia: "Sariling akda ng may-akda",
+        padres: "Koleksiyong Mga Ama ng Simbahan"
+      },
       rights: {
         eyebrow: "Paunawang legal",
         title: "Karapatang-ari",

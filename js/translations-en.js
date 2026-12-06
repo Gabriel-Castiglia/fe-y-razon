@@ -1400,6 +1400,26 @@ Therefore, since <strong class="s-hi">we are surrounded by so great a cloud of w
         soon: "(coming soon)",
         buyAria: "Buy “Fuente del conocimiento” on Amazon"
       },
+      sec7: {
+        badge: "Coming soon",
+        subtitle: "Against the Manichaeans, the Nestorians, the Jacobites, the Severians and the Monothelites",
+        desc: "<p>Saint John of Damascus wrote these treatises in eighth-century Syria, under the rule of the caliphs, where Christians who for three centuries had not been in communion with one another lived in the same cities as followers of the religion of Mani. A monk of Saint Sabbas and the son of a high official of the caliphate, he argued with each of them on their own ground.</p><p>The book gathers six works: the Dialogue against the Manichaeans, which asks whether evil exists in itself or is the privation of a good; two treatises against the Nestorians, who divided Christ in two; the treatise against the Jacobites, which the author wrote in the name of the bishop of Damascus for a neighbouring bishop; a brief reply to Severus of Antioch; and the treatise on the two wills of Christ, which sets out the doctrine of the sixth ecumenical council.</p><p>This edition offers the six works translated directly from the Greek into Spanish, arranged by the period of each heresy, with an introduction on the author, his times and the history of these writings down to the declarations that the Catholic Church signed in the twentieth century with the heirs of the Jacobites and of the Nestorians; nearly six hundred notes that explain terms, introduce the people involved and locate every quotation; a Greek glossary; an index of biblical quotations; and an index of names.</p>",
+        coverAlt: "Cover of Tratados polémicos (Polemical Treatises), by Saint John of Damascus"
+      },
+      lineaPadres: "The books in the Church Fathers Collection offer careful editions of the classic writings: a layout worthy of the work and notes that make it easier to read and understand, at an affordable price.",
+      sort: { label: "Sort", launch: "Release order", newest: "Newest first" },
+      lineaPropia: "The author's own books seek to bring to the truth those who are not Catholic and have doubts, and Catholics whose faith is weak. <em>The False Door</em> is a work of pre-evangelization: it uses philosophical and historical arguments rather than theological ones, and by reason it arrives at a proof of the existence of God. <em>Faith and Reason</em>, the second book in the series, gives clear answers to the most frequent attacks on the Catholic faith.",
+      toggleOpen: "See full details",
+      toggleClose: "See less",
+      filter: {
+        label: "Filter books by tag",
+        propia: "Author's own works",
+        padres: "Church Fathers Collection"
+      },
+      tags: {
+        propia: "Author's own works",
+        padres: "Church Fathers Collection"
+      },
       rights: {
         eyebrow: "Legal notice",
         title: "Copyright",

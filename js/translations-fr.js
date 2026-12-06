@@ -1212,6 +1212,26 @@ Nous donc aussi, <strong class="s-hi">entourés que nous sommes d'une si grande 
         soon: "(bientôt)",
         buyAria: "Acheter « Fuente del conocimiento » sur Amazon"
       },
+      sec7: {
+        badge: "Prochainement",
+        subtitle: "Contre les manichéens, les nestoriens, les jacobites, les sévériens et les monothélites",
+        desc: "<p>Saint Jean Damascène écrivit ces traités dans la Syrie du VIIIe siècle, sous le gouvernement des califes, où vivaient dans les mêmes villes des chrétiens qui ne communiaient plus entre eux depuis trois siècles et des adeptes de la religion de Mani. Moine de Saint-Sabas et fils d'un haut fonctionnaire du califat, il discuta avec chacun sur son propre terrain.</p><p>Le livre réunit six œuvres : le Dialogue contre les manichéens, qui examine si le mal existe par lui-même ou s'il est la privation d'un bien ; deux traités contre les nestoriens, qui divisaient le Christ en deux ; le traité contre les jacobites, que l'auteur écrivit au nom de l'évêque de Damas pour un évêque voisin ; une brève réponse à Sévère d'Antioche ; et le traité sur les deux volontés du Christ, qui expose la doctrine du sixième concile œcuménique.</p><p>Cette édition présente les six œuvres traduites directement du grec en espagnol, rangées selon l'époque de chaque hérésie, avec une introduction sur l'auteur, son temps et l'histoire de ces écrits jusqu'aux déclarations que l'Église catholique a signées au XXe siècle avec les héritiers des jacobites et des nestoriens ; près de six cents notes qui expliquent les termes, présentent les personnes et situent chaque citation ; un glossaire grec, un index des citations bibliques et un index des noms.</p>",
+        coverAlt: "Couverture de Tratados polémicos (Traités polémiques), de saint Jean Damascène"
+      },
+      lineaPadres: "Les livres de la collection Pères de l'Église offrent des éditions soignées des écrits classiques : une mise en page à la hauteur de l'œuvre et des notes qui en facilitent la lecture et la compréhension, à un prix accessible.",
+      sort: { label: "Trier", launch: "Ordre de parution", newest: "Plus récents d'abord" },
+      lineaPropia: "Les livres de l'auteur veulent conduire vers la vérité celui qui n'est pas catholique et qui doute, ainsi que le catholique à la foi fragile. <em>The False Door</em> est un travail de pré-évangélisation : il n'emploie pas d'arguments théologiques, mais des arguments philosophiques et historiques, et parvient par la raison à prouver l'existence de Dieu. <em>Faith and Reason</em>, le deuxième livre de la série, apporte des réponses claires aux attaques les plus fréquentes contre la foi catholique.",
+      toggleOpen: "Voir la fiche complète",
+      toggleClose: "Voir moins",
+      filter: {
+        label: "Filtrer les livres par étiquette",
+        propia: "Œuvres de l'auteur",
+        padres: "Collection Pères de l'Église"
+      },
+      tags: {
+        propia: "Œuvres de l'auteur",
+        padres: "Collection Pères de l'Église"
+      },
       rights: {
         eyebrow: "Mentions légales",
         title: "Droits d'auteur",

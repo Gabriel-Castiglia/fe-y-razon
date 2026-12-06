@@ -1204,6 +1204,26 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         soon: "(ekoya kala te)",
         buyAria: "Kosomba «Fuente del conocimiento» na Amazon"
       },
+      sec7: {
+        badge: "Ezali koya kala te",
+        subtitle: "Kotelemela ba-manikeyi, ba-nestoriani, ba-jakobite, ba-severiani mpe ba-monotelite",
+        desc: "<p>Santu Yoane wa Damasi akomaki mikanda oyo na Siria na ekeke ya mwambe, na nse ya boyangeli ya ba-kalifa, epai wapi baklisto oyo bazalaki lisusu na bosangani kati na bango te banda bikeke misato bazalaki kofanda na bingumba moko elongo na balandi ya losambo ya Mani. Lokola moniaki ya Santu Saba mpe mwana ya mokonzi moko monene ya boyangeli ya kalifa, abetaki ntembe na moko na moko na esika na ye moko.</p><p>Buku oyo esangisi misala motoba: Lisolo kotelemela ba-manikeyi, oyo etalaka soki mabe ezali na yango moko to ezali bozangi ya likambo malamu; mikanda mibale kotelemela ba-nestoriani, oyo bakabolaki Klisto na biteni mibale; mokanda kotelemela ba-jakobite, oyo mokomi akomaki na nkombo ya episkopo ya Damasi mpo na episkopo moko ya pembeni; eyano mokuse epai ya Severo wa Antiokia; mpe mokanda na ntina ya mokano mibale ya Klisto, oyo elimboli mateya ya likita ya motoba ya mokili mobimba.</p><p>Edisyo oyo epesi misala motoba yango ebongolami na Lispanyɔ́ mbala moko uta na Lingreki, etyami na molongo ya ntango ya bokosi moko na moko, elongo na ebandeli na ntina ya mokomi, ntango na ye mpe lisolo ya makomi oyo kino na masakoli oyo Eklezia katolike esalaki na ekeke ya ntuku mibale elongo na bakitani ya ba-jakobite mpe ya ba-nestoriani; pene na bilimboli nkama motoba oyo elimbolaka maloba, elakisaka bato mpe emonisaka esika ya maloba nyonso oyo bazwi; liste ya maloba ya Lingreki, liste ya maloba ya Biblia mpe liste ya bankombo.</p>",
+        coverAlt: "Ezipeli ya Tratados polémicos (Mikanda ya ntembe), ya Santu Yoane wa Damasi"
+      },
+      lineaPadres: "Mikanda ya Lisangani ya Batata ya Eklezia epesaka bimbinga ya makomi ya kala oyo esalami na bokebi: ebongiseli oyo ekoki na mosala yango mpe bilimboli oyo esalisaka mpo na kotánga mpe kososola yango, na ntalo oyo ekoki na bato.",
+      sort: { label: "Bongisa", launch: "Molongo ya kobima", newest: "Ya sika liboso" },
+      lineaPropia: "Mikanda oyo mokomi akomaki ye moko elingi kobendela na solo moto oyo azali katolike te mpe azali na ntembe, mpe mokatolike oyo kondima na ye ezali na makasi te. <em>The False Door</em> ezali mosala ya kobongisa nzela mpo na kosakola Nsango Malamu: esalelaka makanisi ya teoloji te, kasi makanisi ya filozofi mpe ya lisolo ya kala, mpe ekomaka na mayele kolakisa ete Nzambe azali. <em>Faith and Reason</em>, buku ya mibale ya molongo yango, epesi biyano ya polele na mabundu oyo ebimaka mingi mpo na kobundisa kondima ya katolike.",
+      toggleOpen: "Tala makambo nyonso",
+      toggleClose: "Tala moke",
+      filter: {
+        label: "Pona mikanda na elembo",
+        propia: "Misala ya mokomi ye moko",
+        padres: "Lisangani ya Batata ya Eklezia"
+      },
+      tags: {
+        propia: "Misala ya mokomi ye moko",
+        padres: "Lisangani ya Batata ya Eklezia"
+      },
       rights: {
         eyebrow: "Liyebisi ya mibeko",
         title: "Lotomo ya mokomi",
