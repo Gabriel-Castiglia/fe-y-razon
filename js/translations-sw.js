@@ -1188,27 +1188,36 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         coverAlt: "Jalada la Faith and Reason, la M. Gabriel Castiglia",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "Nunua Faith and Reason kwenye Amazon"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "Toleo jipya lenye maelezo",
         author: "Mtakatifu Yohane wa Damasko",
-        credit: "Toleo, tafsiri kwa Kihispania, utangulizi na maelezo na M. Gabriel Castiglia",
+        credit: "Toleo, tafsiri, utangulizi na maelezo na M. Gabriel Castiglia",
         epigraph: "«Hakuna kitu cha thamani kuliko maarifa.»",
         epigraphRef: "Mtakatifu Yohane wa Damasko · Dialektika, 1",
         desc: "<p>Mtakatifu Yohane wa Damasko alizaliwa karibu mwaka 675 huko Damasko, katika familia ya Kikristo iliyomtumikia khalifa, na, kwa mujibu wa wasifu wake wa kale zaidi, alipokuwa kijana yeye mwenyewe alishughulikia hesabu za ukhalifa. Karibu mwaka 700 aliiacha ikulu na kuwa mtawa katika monasteri ya Mtakatifu Saba, iliyochongwa mwambani katikati ya Yerusalemu na Bahari ya Chumvi. Huko alipewa daraja la upadre, akatunga nyimbo ambazo makanisa ya ibada ya Kibizanti bado yanaziimba, na akazitetea picha takatifu wakati kaisari alipozikataza. Alifariki huko karibu mwaka 749.</p><p>Karibu na mwisho wa maisha yake alikusanya katika kitabu kimoja, alichokiita <em>Chemchemi ya Maarifa</em>, kile ambacho Mkristo alihitaji ili kuifikiri imani yake kwa usahihi. Kazi hii ina sehemu tatu: utangulizi wa falsafa, orodha ya uzushi, na maelezo ya imani yanayoanzia Utatu Mtakatifu hadi sakramenti.</p><p>Mashariki anahesabiwa kuwa wa mwisho wa Mababa wa Kanisa, na Magharibi Papa Leo XIII alimtangaza kuwa Mwalimu wa Kanisa mwaka 1890.</p><p>Toleo hili linatoa kazi nzima iliyotafsiriwa moja kwa moja kutoka Kigiriki hadi Kihispania, pamoja na utangulizi kuhusu maisha ya Mtakatifu Yohane wa Damasko na mazingira yake ya kihistoria, maelezo zaidi ya elfu moja na mia sita yanayofafanua maneno magumu na kuonyesha chanzo cha kila nukuu, faharasa ya istilahi za Kigiriki, na fahirisi ya nukuu za Biblia.</p>",
         factFormats: "Jalada laini na jalada gumu",
-        coverAlt: "Jalada la Fuente del conocimiento (Chemchemi ya Maarifa), la Mtakatifu Yohane wa Damasko",
+        coverAlt: "Jalada la The Fount of Knowledge, la Mtakatifu Yohane wa Damasko",
         soon: "(inakuja hivi karibuni)",
-        buyAria: "Nunua «Fuente del conocimiento» kwenye Amazon"
+        buyAria: "Nunua «The Fount of Knowledge» kwenye Amazon",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "Inakuja hivi karibuni",
         subtitle: "Dhidi ya Wamanikayo, Wanestori, Wayakobo, Waseveri na Wamonothelete",
         desc: "<p>Mtakatifu Yohane wa Damasko aliandika maandiko haya katika Siria ya karne ya nane, chini ya utawala wa makhalifa, mahali ambapo Wakristo waliokuwa hawana ushirika wao kwa wao kwa karne tatu waliishi katika miji ileile pamoja na wafuasi wa dini ya Mani. Akiwa mtawa wa Mtakatifu Saba na mwana wa afisa wa ngazi ya juu wa ukhalifa, alijadiliana na kila mmoja katika uwanja wake mwenyewe.</p><p>Kitabu kinakusanya kazi sita: Mazungumzo dhidi ya Wamanikayo, yanayojadili kama uovu upo wenyewe au ni ukosefu wa jambo jema; maandiko mawili dhidi ya Wanestori, waliomgawanya Kristo kuwa wawili; andiko dhidi ya Wayakobo, ambalo mwandishi aliliandika kwa jina la askofu wa Damasko kwa ajili ya askofu jirani; jibu fupi kwa Severo wa Antiokia; na andiko kuhusu mapenzi mawili ya Kristo, linaloeleza mafundisho ya mtaguso mkuu wa sita.</p><p>Toleo hili linatoa kazi hizo sita zilizotafsiriwa kwa Kihispania moja kwa moja kutoka Kigiriki, zikiwa zimepangwa kwa kufuata wakati wa kila uzushi, pamoja na utangulizi kuhusu mwandishi, wakati wake na historia ya maandiko haya hadi matamko ambayo Kanisa Katoliki lilitia sahihi katika karne ya ishirini pamoja na warithi wa Wayakobo na wa Wanestori; karibu maelezo mia sita yanayofafanua istilahi, kuwatambulisha watu na kuonyesha chanzo cha kila nukuu; faharasa ya maneno ya Kigiriki, faharasa ya nukuu za Biblia na faharasa ya majina.</p>",
-        coverAlt: "Jalada la Tratados polémicos (Maandiko ya Mabishano), la Mtakatifu Yohane wa Damasko"
+        coverAlt: "Jalada la Tratados polémicos (Maandiko ya Mabishano), la Mtakatifu Yohane wa Damasko",
+        credit: "Toleo, tafsiri kwa Kihispania, utangulizi na maelezo na M. Gabriel Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "Nunua «Tratados polémicos» kwenye Amazon"
       },
       lineaPadres: "Vitabu vya Mkusanyiko wa Mababa wa Kanisa vinatoa matoleo yaliyoandaliwa kwa uangalifu ya maandiko ya kale: mpangilio unaostahili kazi hiyo na maelezo yanayorahisisha kuyasoma na kuyaelewa, kwa bei nafuu.",
       sort: { label: "Panga", launch: "Mpangilio wa kutolewa", newest: "Mapya kwanza" },

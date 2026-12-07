@@ -102,6 +102,47 @@
                 "inLanguage": "en",
                 "image": "https://proyectofeyrazon.com/Recursos/Im%C3%A1genes/libro-puerta-falsa-2ed-en.jpg",
                 "url": "https://www.amazon.com/dp/B0HF4M77S5"
+            },
+            {
+                "@type": "Book",
+                "@id": "https://www.amazon.fr/dp/B0HN4W3KK3",
+                "name": "La Fausse Porte",
+                "bookEdition": "2",
+                "inLanguage": "fr",
+                "url": "https://www.amazon.fr/dp/B0HN4W3KK3"
+            },
+            {
+                "@type": "Book",
+                "@id": "https://www.amazon.it/dp/B0HNRSPXZ3",
+                "name": "La falsa porta",
+                "bookEdition": "2",
+                "inLanguage": "it",
+                "url": "https://www.amazon.it/dp/B0HNRSPXZ3"
+            },
+            {
+                "@type": "Book",
+                "@id": "https://www.amazon.com.br/dp/B0HPKKDRCP",
+                "name": "A Porta Falsa",
+                "bookEdition": "2",
+                "bookFormat": "https://schema.org/EBook",
+                "inLanguage": "pt-BR",
+                "url": "https://www.amazon.com.br/dp/B0HPKKDRCP"
+            },
+            {
+                "@type": "Book",
+                "@id": "https://www.amazon.de/dp/B0HPL4JYL7",
+                "name": "Die falsche Tür",
+                "bookEdition": "2",
+                "inLanguage": "de",
+                "url": "https://www.amazon.de/dp/B0HPL4JYL7"
+            },
+            {
+                "@type": "Book",
+                "@id": "https://www.amazon.co.jp/dp/B0HQ31CSPL",
+                "name": "偽りの扉",
+                "bookEdition": "2",
+                "inLanguage": "ja",
+                "url": "https://www.amazon.co.jp/dp/B0HQ31CSPL"
             }
         ]
     }
@@ -145,9 +186,66 @@
                 "isbn": "9798167909038",
                 "inLanguage": "es",
                 "url": "https://www.amazon.com/dp/B0HQDBVWMC"
+            },
+            {
+                "@type": "Book",
+                "@id": "https://www.amazon.com/dp/B0HV1GKZJC",
+                "name": "The Fount of Knowledge",
+                "inLanguage": "en",
+                "url": "https://www.amazon.com/dp/B0HV1GKZJC"
             }
         ]
     }
+    </script>
+    <!-- Datos estructurados de Fe y Razón y de Tratados polémicos (7-dic-2026) -->
+    <script type="application/ld+json">
+    [
+        {
+            "@context": "https://schema.org",
+            "@type": "Book",
+            "name": "Fe y Razón",
+            "alternateName": "Siempre aparejados para responder",
+            "author": { "@type": "Person", "name": "M. Gabriel Castiglia" },
+            "inLanguage": ["es", "en", "de"],
+            "datePublished": "2026",
+            "image": "https://proyectofeyrazon.com/Recursos/Im%C3%A1genes/libro-fe-y-razon-es.jpg",
+            "workExample": [
+                {
+                    "@type": "Book",
+                    "@id": "https://www.amazon.com/dp/B0HMFPRGDG",
+                    "name": "Fe y Razón",
+                    "inLanguage": "es",
+                    "url": "https://www.amazon.com/dp/B0HMFPRGDG"
+                },
+                {
+                    "@type": "Book",
+                    "@id": "https://www.amazon.com/dp/B0HMWSW8T1",
+                    "name": "Faith and Reason",
+                    "inLanguage": "en",
+                    "url": "https://www.amazon.com/dp/B0HMWSW8T1"
+                },
+                {
+                    "@type": "Book",
+                    "@id": "https://www.amazon.de/dp/B0HRFJB3XX",
+                    "name": "Glaube und Vernunft",
+                    "inLanguage": "de",
+                    "url": "https://www.amazon.de/dp/B0HRFJB3XX"
+                }
+            ]
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "Book",
+            "name": "Tratados polémicos",
+            "author": { "@type": "Person", "name": "San Juan Damasceno" },
+            "translator": { "@type": "Person", "name": "M. Gabriel Castiglia" },
+            "editor": { "@type": "Person", "name": "M. Gabriel Castiglia" },
+            "inLanguage": "es",
+            "datePublished": "2026-12",
+            "image": "https://proyectofeyrazon.com/Recursos/Im%C3%A1genes/libro-tratados-polemicos-es.jpg",
+            "url": "https://www.amazon.com/dp/B0HV3R9Q2K"
+        }
+    ]
     </script>
     <link rel="preload" href="css/style.css?v=32" as="style">
     <title data-i18n="topicPages.del-autor.pageTitle">Del autor | Fé y Razón</title>
@@ -502,6 +600,9 @@
         font-family: 'Montserrat', sans-serif; font-size: .72rem;
         color: rgba(255,255,255,.72);
       }
+      /* Cada banderita lleva a su edición en Amazon (Gabriel, 7-dic-2026). */
+      .rec-book-flags a { display: flex; align-items: center; gap: .4rem; color: inherit; text-decoration: none; }
+      .rec-book-flags a:hover span, .rec-book-flags a:focus-visible span { text-decoration: underline; text-underline-offset: 3px; }
       .rec-book-flags img {
         width: 20px; height: 14px; object-fit: cover; border-radius: 2px;
         box-shadow: 0 0 0 1px rgba(255,255,255,.18);
@@ -651,7 +752,8 @@
          con el lomo real recortado de la cubierta impresa, igual que las otras dos. ── */
       .rec-book + .rec-book { margin-top: 2.2rem; }
       .rec-book--damasceno .rec-book-cover { perspective: 1400px; }
-      .rec-book--damasceno a.rec-book-3d { display: block; }
+      .rec-book--damasceno a.rec-book-3d, .rec-book--claro a.rec-book-3d { display: block; }
+      .rec-book--claro a.rec-book-3d:focus-visible { outline: 2px solid var(--gold); outline-offset: 6px; }
       .rec-book--damasceno a.rec-book-3d:focus-visible { outline: 2px solid var(--gold); outline-offset: 6px; }
       .rec-book--damasceno > .rec-book-cover:hover .rec-book-3d { transform: rotateY(16deg) translateY(-4px); }
       .rec-book--damasceno .rec-book-3d img:not(.rec-book-3d-lomo) { box-shadow: 16px 22px 40px rgba(0,0,0,.55); }
@@ -947,13 +1049,13 @@
                     <dt data-i18n="topicPages.del-autor.sec4.factLangsLabel">Idiomas</dt>
                     <dd>
                       <ul class="rec-book-flags rec-book-flags--facts">
-                        <li><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></li>
-                        <li><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></li>
-                        <li><img src="Recursos/Im%C3%A1genes/france-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.fr">Francés</span></li>
-                        <li><img src="Recursos/Im%C3%A1genes/it-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.it">Italiano</span></li>
-                        <li><img src="Recursos/Im%C3%A1genes/brazil-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.pt">Portugués</span></li>
-                        <li><img src="Recursos/Im%C3%A1genes/germany-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.de">Alemán</span></li>
-                        <li><img src="Recursos/Im%C3%A1genes/japan-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.ja">Japonés</span></li>
+                        <li><a href="https://www.amazon.com/dp/B0HF1JGL9C" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></a></li>
+                        <li><a href="https://www.amazon.com/dp/B0HF4M77S5" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></a></li>
+                        <li><a href="https://www.amazon.fr/dp/B0HN4W3KK3" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/france-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.fr">Francés</span></a></li>
+                        <li><a href="https://www.amazon.it/dp/B0HNRSPXZ3" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/it-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.it">Italiano</span></a></li>
+                        <li><a href="https://www.amazon.com.br/dp/B0HPKKDRCP" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/brazil-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.pt">Portugués</span></a></li>
+                        <li><a href="https://www.amazon.de/dp/B0HPL4JYL7" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/germany-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.de">Alemán</span></a></li>
+                        <li><a href="https://www.amazon.co.jp/dp/B0HQ31CSPL" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/japan-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.ja">Japonés</span></a></li>
                       </ul>
                     </dd>
                   </div>
@@ -973,10 +1075,14 @@
           <!-- FE Y RAZÓN — el libro nuevo, en crema: sale de lo oscuro de La puerta
                falsa a propósito, y el contraste entre las dos fichas es parte del
                mensaje. La tapa va en 3D con el lomo real de la cubierta impresa.
-               Mientras no esté publicado, el botón no enlaza. -->
+               Publicado: castellano en español, la inglesa en los demás idiomas (sec4b.buyUrl);
+               la alemana solo por su banderita (el sitio no tiene alemán). -->
           <div class="rec-book rec-book--claro" data-etiquetas="propia" data-orden="2">
             <div class="rec-book-cover">
-              <div class="rec-book-3d">
+              <a class="rec-book-3d" href="https://www.amazon.com/dp/B0HMFPRGDG" target="_blank" rel="noopener"
+                 data-i18n-href="topicPages.del-autor.sec4b.buyUrl"
+                 aria-label="Comprar «Fe y Razón» en Amazon"
+                 data-i18n-aria-label="topicPages.del-autor.sec4b.buyAria">
                 <img class="rec-book-3d-lomo" src="Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-es.jpg" alt="" aria-hidden="true"
                      data-i18n-src="topicPages.del-autor.sec4b.spineSrc" width="95" height="1050">
                 <img src="Recursos/Im%C3%A1genes/libro-fe-y-razon-es.jpg"
@@ -984,7 +1090,7 @@
                      data-i18n-alt="topicPages.del-autor.sec4b.coverAlt"
                      data-i18n-src="topicPages.del-autor.sec4b.coverSrc"
                      width="700" height="1050" loading="lazy">
-              </div>
+              </a>
             </div>
             <div class="rec-book-body">
               <div class="rec-book-tags"><span class="rec-book-tag" data-i18n="topicPages.del-autor.tags.propia">Autoría propia</span></div>
@@ -1008,16 +1114,19 @@
                   <dt data-i18n="topicPages.del-autor.sec4.factLangsLabel">Idiomas</dt>
                   <dd>
                     <ul class="rec-book-flags rec-book-flags--facts">
-                      <li><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></li>
-                      <li><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></li>
-                      <li><img src="Recursos/Im%C3%A1genes/germany-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.de">Alemán</span></li>
+                      <li><a href="https://www.amazon.com/dp/B0HMFPRGDG" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></a></li>
+                      <li><a href="https://www.amazon.com/dp/B0HMWSW8T1" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></a></li>
+                      <li><a href="https://www.amazon.de/dp/B0HRFJB3XX" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/germany-flag.svg" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.de">Alemán</span></a></li>
                     </ul>
                   </dd>
                 </div>
               </dl>
 
               <div class="rec-book-buy">
-                <span class="rec-btn-soon" data-i18n="topicPages.del-autor.sec4b.soonLabel">Muy pronto en Amazon</span>
+                <a href="https://www.amazon.com/dp/B0HMFPRGDG"
+                   target="_blank" rel="noopener" class="rec-btn-gold"
+                   data-i18n-href="topicPages.del-autor.sec4b.buyUrl"
+                   data-i18n="topicPages.del-autor.sec4.buyLabel">Comprar en Amazon →</a>
               </div>
             </div>
 
@@ -1029,26 +1138,29 @@
           </div>
 
           <!-- FUENTE DEL CONOCIMIENTO — traducción del griego de san Juan Damasceno, publicada el
-               4-nov-2026 en tapa blanda (B0HQG4QM8J) y dura (B0HQDBVWMC). Hay solo edición
-               castellana: título, tapa, lomo y enlace son los mismos en los doce idiomas; la
+               4-nov-2026 en tapa blanda (B0HQG4QM8J) y dura (B0HQDBVWMC); la inglesa, The Fount of
+               Knowledge (B0HV1GKZJC), va en los otros once idiomas con su título, tapa, lomo y enlace; la
                descripción es la contratapa impresa (CONTRATAPA.txt) y su último párrafo va
                aparte, debajo del autor. -->
           <div class="rec-book rec-book--damasceno" data-etiquetas="padres" data-orden="1">
             <div class="rec-book-cover">
               <a class="rec-book-3d" href="https://www.amazon.com/dp/B0HQG4QM8J" target="_blank" rel="noopener"
+                 data-i18n-href="topicPages.del-autor.sec6.buyUrl"
                  aria-label="Comprar «Fuente del conocimiento» en Amazon"
                  data-i18n-aria-label="topicPages.del-autor.sec6.buyAria">
-                <img class="rec-book-3d-lomo" src="Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-es.jpg" alt="" aria-hidden="true" width="133" height="1050">
+                <img class="rec-book-3d-lomo" src="Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-es.jpg" alt="" aria-hidden="true"
+                     data-i18n-src="topicPages.del-autor.sec6.spineSrc" width="133" height="1050">
                 <img src="Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-es.jpg"
                      alt="Portada de Fuente del conocimiento, de san Juan Damasceno"
                      data-i18n-alt="topicPages.del-autor.sec6.coverAlt"
+                     data-i18n-src="topicPages.del-autor.sec6.coverSrc"
                      width="700" height="1050" loading="lazy">
               </a>
             </div>
             <div class="rec-book-body">
               <div class="rec-book-tags"><span class="rec-book-tag" data-i18n="topicPages.del-autor.tags.padres">Colección Padres de la Iglesia</span></div>
               <p class="rec-book-new" data-i18n="topicPages.del-autor.sec6.badge">Nueva edición comentada</p>
-              <h2>Fuente del conocimiento<span class="rec-book-subtitle">Dialéctica · Sobre las herejías · Exposición exacta de la fe ortodoxa</span></h2>
+              <h2 data-i18n="topicPages.del-autor.sec6.title">Fuente del conocimiento<span class="rec-book-subtitle">Dialéctica · Sobre las herejías · Exposición exacta de la fe ortodoxa</span></h2>
               <p class="rec-book-author" data-i18n="topicPages.del-autor.sec6.author">San Juan Damasceno</p>
               <p class="rec-book-credit" data-i18n="topicPages.del-autor.sec6.credit">Edición, traducción, introducción y notas de M. Gabriel Castiglia</p>
               <blockquote class="rec-book-epigraph">
@@ -1066,8 +1178,8 @@
                   <dt data-i18n="topicPages.del-autor.sec4.factLangsLabel">Idiomas</dt>
                   <dd>
                     <ul class="rec-book-flags rec-book-flags--facts">
-                      <li><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></li>
-                      <li><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></li>
+                      <li><a href="https://www.amazon.com/dp/B0HQG4QM8J" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></a></li>
+                      <li><a href="https://www.amazon.com/dp/B0HV1GKZJC" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/united-states-of-america-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.en">Inglés</span></a></li>
                     </ul>
                   </dd>
                 </div>
@@ -1076,31 +1188,35 @@
               <div class="rec-book-buy">
                 <a href="https://www.amazon.com/dp/B0HQG4QM8J"
                    target="_blank" rel="noopener" class="rec-btn-gold"
+                   data-i18n-href="topicPages.del-autor.sec6.buyUrl"
                    data-i18n="topicPages.del-autor.sec4.buyLabel">Comprar en Amazon →</a>
               </div>
             </div>
           </div>
 
           <!-- TRATADOS POLÉMICOS — segundo título de la colección de Padres (05 · Libros clásicos,
-               carpeta 01), traducción del griego. Próximamente: sin enlace hasta que esté en Amazon.
+               carpeta 01), traducción del griego. Publicada en castellano el 7-dic-2026 (B0HV3R9Q2K): el
+               mismo enlace en los doce idiomas hasta que salga la inglesa.
                Tapa y lomo recortados de la cubierta de tapa blanda; la descripción es la contratapa
                (CONTRATAPA.txt), con el último párrafo como crédito debajo del autor. -->
           <div class="rec-book rec-book--damasceno rec-book--tratados" data-etiquetas="padres" data-orden="2">
             <div class="rec-book-cover">
-              <div class="rec-book-3d">
+              <a class="rec-book-3d" href="https://www.amazon.com/dp/B0HV3R9Q2K" target="_blank" rel="noopener"
+                 aria-label="Comprar «Tratados polémicos» en Amazon"
+                 data-i18n-aria-label="topicPages.del-autor.sec7.buyAria">
                 <img class="rec-book-3d-lomo" src="Recursos/Im%C3%A1genes/libro-tratados-polemicos-lomo-es.jpg" alt="" aria-hidden="true" width="70" height="1050">
                 <img src="Recursos/Im%C3%A1genes/libro-tratados-polemicos-es.jpg"
                      alt="Portada de Tratados polémicos, de san Juan Damasceno"
                      data-i18n-alt="topicPages.del-autor.sec7.coverAlt"
                      width="700" height="1050" loading="lazy">
-              </div>
+              </a>
             </div>
             <div class="rec-book-body">
               <div class="rec-book-tags"><span class="rec-book-tag" data-i18n="topicPages.del-autor.tags.padres">Colección Padres de la Iglesia</span></div>
-              <p class="rec-book-new" data-i18n="topicPages.del-autor.sec7.badge">Próximamente</p>
+              <p class="rec-book-new" data-i18n="topicPages.del-autor.sec6.badge">Nueva edición comentada</p>
               <h2>Tratados polémicos<span class="rec-book-subtitle" data-i18n="topicPages.del-autor.sec7.subtitle">Contra los maniqueos, los nestorianos, los jacobitas, los severianos y los monotelitas</span></h2>
               <p class="rec-book-author" data-i18n="topicPages.del-autor.sec6.author">San Juan Damasceno</p>
-              <p class="rec-book-credit" data-i18n="topicPages.del-autor.sec6.credit">Edición, traducción, introducción y notas de M. Gabriel Castiglia</p>
+              <p class="rec-book-credit" data-i18n="topicPages.del-autor.sec7.credit">Edición, traducción, introducción y notas de M. Gabriel Castiglia</p>
               <div class="rec-book-desc" data-i18n="topicPages.del-autor.sec7.desc"><p>San Juan Damasceno escribió estos tratados en la Siria del siglo VIII, bajo el gobierno de los califas, donde vivían en las mismas ciudades cristianos que llevaban tres siglos sin comulgar entre sí y seguidores de la religión de Manes. Monje de San Sabas e hijo de un alto funcionario del califato, discutió con cada uno en su propio terreno.</p><p>El libro reúne seis obras: el Diálogo contra los maniqueos, que discute si el mal existe por sí mismo o es la privación de un bien; dos tratados contra los nestorianos, que dividían a Cristo en dos; el tratado contra los jacobitas, que el autor escribió en nombre del obispo de Damasco para un obispo vecino; una breve respuesta a Severo de Antioquía, y el tratado sobre las dos voluntades de Cristo, que expone la doctrina del sexto concilio ecuménico.</p><p>La presente edición ofrece las seis obras traducidas directamente del griego, ordenadas según la época de cada herejía, con una introducción sobre el autor, su tiempo y la historia de estos escritos hasta las declaraciones que la Iglesia católica firmó en el siglo XX con los herederos de los jacobitas y de los nestorianos; casi seiscientas notas que explican los términos, presentan a las personas y localizan cada cita, un glosario griego, un índice de citas bíblicas y otro de nombres.</p></div>
 
               <dl class="rec-book-facts">
@@ -1112,14 +1228,16 @@
                   <dt data-i18n="topicPages.del-autor.sec4.factLangsLabel">Idiomas</dt>
                   <dd>
                     <ul class="rec-book-flags rec-book-flags--facts">
-                      <li><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></li>
+                      <li><a href="https://www.amazon.com/dp/B0HV3R9Q2K" target="_blank" rel="noopener"><img src="Recursos/Im%C3%A1genes/spain-flag-png-large.webp" alt="" width="20" height="14" loading="lazy"><span data-i18n="topicPages.del-autor.sec4.langs.es">Español</span></a></li>
                     </ul>
                   </dd>
                 </div>
               </dl>
 
               <div class="rec-book-buy">
-                <span class="rec-btn-soon" data-i18n="topicPages.del-autor.sec4b.soonLabel">Muy pronto en Amazon</span>
+                <a href="https://www.amazon.com/dp/B0HV3R9Q2K"
+                   target="_blank" rel="noopener" class="rec-btn-gold"
+                   data-i18n="topicPages.del-autor.sec4.buyLabel">Comprar en Amazon →</a>
               </div>
             </div>
           </div>
@@ -1210,7 +1328,7 @@
       })();
     </script>
     <script src="js/main.js?v=19" defer></script>
-    <script src="js/translations.js?v=44" defer></script>
+    <script src="js/translations.js?v=45" defer></script>
     <script src="js/adviento.js?v=7" defer></script>
 </body>
 </html>

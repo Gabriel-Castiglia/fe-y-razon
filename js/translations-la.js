@@ -1390,27 +1390,36 @@ Et quid adhuc dicam? Deerit enim me tempus enarrantem de <strong class="s-name">
         coverAlt: "Tegumentum libri Faith and Reason, auctore M. Gabriel Castiglia",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "Librum Faith and Reason apud Amazon emere"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "Nova editio annotata",
         author: "Sanctus Ioannes Damascenus",
-        credit: "Editio, translatio Hispanica, introductio et notae M. Gabrielis Castiglia",
+        credit: "Editio, translatio, introductio et notae M. Gabrielis Castiglia",
         epigraph: "«Nihil scientia pretiosius.»",
         epigraphRef: "Sanctus Ioannes Damascenus · Dialectica, 1",
         desc: "<p>Sanctus Ioannes Damascenus circa annum 675 Damasci natus est, in familia christiana quae califae serviebat, et, ut antiquissima eius vita narrat, iuvenis ipse rationes califatus administravit. Circa annum 700 aulam reliquit et monachus factus est apud Sanctum Sabam, in monasterio e rupe exciso, medio itinere inter Hierosolyma et Mare Mortuum. Ibi sacerdos ordinatus est, hymnos composuit quos Ecclesiae ritus byzantini adhuc canunt, et sacras imagines defendit cum imperator eas vetuit. Ibi circa annum 749 obiit.</p><p>Sub finem vitae in unum librum, quem <em>Fontem scientiae</em> appellavit, collegit quae christiano opus erant ut fidem suam accurate cogitaret. Opus tres partes habet: introductionem in philosophiam, catalogum haeresium et expositionem fidei quae a Trinitate usque ad sacramenta procedit.</p><p>In Oriente ultimus Patrum Ecclesiae habetur, et in Occidente Leo XIII papa eum anno 1890 Ecclesiae doctorem declaravit.</p><p>Haec editio totum opus praebet e Graeco directo in sermonem Hispanicum versum, cum introductione de vita sancti Ioannis Damasceni deque eius aetatis condicione, plus quam mille sescentis notis quae verba difficilia explicant et unumquemque locum allatum indicant, glossario vocabulorum Graecorum et indice locorum biblicorum.</p>",
         factFormats: "Molliter et rigide compactus",
-        coverAlt: "Tegumentum libri Fuente del conocimiento (Fons scientiae), auctore sancto Ioanne Damasceno",
+        coverAlt: "Tegumentum libri The Fount of Knowledge, auctore sancto Ioanne Damasceno",
         soon: "(mox)",
-        buyAria: "«Fuente del conocimiento» in Amazon emere"
+        buyAria: "«The Fount of Knowledge» in Amazon emere",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "Mox prodibit",
         subtitle: "Contra Manichaeos, Nestorianos, Iacobitas, Severianos et Monotheletas",
         desc: "<p>Sanctus Ioannes Damascenus hos tractatus scripsit in Syria saeculi octavi, sub imperio califarum, ubi in eisdem urbibus habitabant Christiani, qui per tria saecula inter se communionem non habebant, et sectatores religionis Manetis. Monachus sancti Sabae et filius summi califatus ministri, cum unoquoque in suo ipsius campo disputavit.</p><p>Liber sex opera complectitur: Dialogum contra Manichaeos, qui quaerit utrum malum per se exsistat an boni privatio sit; duos tractatus contra Nestorianos, qui Christum in duos dividebant; tractatum contra Iacobitas, quem auctor nomine episcopi Damasceni ad finitimum episcopum scripsit; brevem responsionem ad Severum Antiochenum; et tractatum de duabus Christi voluntatibus, qui doctrinam sexti concilii oecumenici exponit.</p><p>Haec editio sex opera praebet ex Graeco directe in linguam Hispanicam versa, secundum aetatem cuiusque haeresis ordinata, cum introductione de auctore, de eius tempore et de horum scriptorum historia usque ad declarationes quas Ecclesia catholica saeculo vicesimo cum Iacobitarum et Nestorianorum heredibus subscripsit; cum fere sescentis notis quae vocabula explicant, personas inducunt et singulas citationes indicant; cum glossario Graeco, indice citationum biblicarum et indice nominum.</p>",
-        coverAlt: "Tegumentum libri Tratados polémicos (Tractatus polemici), auctore sancto Ioanne Damasceno"
+        coverAlt: "Tegumentum libri Tratados polémicos (Tractatus polemici), auctore sancto Ioanne Damasceno",
+        credit: "Editio, translatio Hispanica, introductio et notae M. Gabrielis Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "«Tratados polémicos» in Amazon emere"
       },
       lineaPadres: "Libri collectionis Patrum Ecclesiae accuratas scriptorum classicorum editiones praebent: compositionem typographicam opere dignam et notas quae lectionem intellegentiamque faciliorem reddunt, pretio modico.",
       sort: { label: "Ordina", launch: "Ordo editionis", newest: "Recentissimi primum" },

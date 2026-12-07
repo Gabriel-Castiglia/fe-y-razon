@@ -1384,27 +1384,36 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         coverAlt: "Omslag til Faith and Reason af M. Gabriel Castiglia",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "Køb Faith and Reason på Amazon"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "Ny kommenteret udgave",
         author: "Den hellige Johannes af Damaskus",
-        credit: "Udgivet og oversat til spansk, med indledning og noter, af M. Gabriel Castiglia",
+        credit: "Udgivet og oversat, med indledning og noter, af M. Gabriel Castiglia",
         epigraph: "»Intet er mere dyrebart end kundskab.«",
         epigraphRef: "Johannes af Damaskus · Dialektik, 1",
         desc: "<p>Johannes af Damaskus blev født omkring år 675 i Damaskus i en kristen familie, der tjente kaliffen, og ifølge hans ældste levnedsbeskrivelse førte han som ung selv kalifatets regnskaber. Omkring år 700 forlod han hoffet og blev munk i Sankt Sabas, et kloster hugget ind i klippen midt mellem Jerusalem og Det Døde Hav. Dér blev han præsteviet, skrev hymner, som kirkerne af byzantinsk ritus stadig synger, og forsvarede de hellige billeder, da kejseren forbød dem. Han døde dér omkring år 749.</p><p>Mod slutningen af sit liv samlede han i én bog, som han kaldte <em>Kundskabens kilde</em>, hvad en kristen behøvede for at tænke sin tro igennem med nøjagtighed. Værket har tre dele: en indføring i filosofien, en fortegnelse over kætterierne og en fremstilling af troen, der går fra Treenigheden til sakramenterne.</p><p>I Østen regnes han for den sidste af kirkefædrene, og i Vesten udråbte pave Leo XIII ham til kirkelærer i 1890.</p><p>Denne udgave bringer hele værket oversat direkte fra græsk til spansk med en indledning om Johannes af Damaskus' liv og hans historiske baggrund, mere end seksten hundrede noter, der forklarer de vanskelige udtryk og angiver kilden til hvert citat, en ordliste over de græske begreber og et register over bibelcitaterne.</p>",
         factFormats: "Paperback og indbundet",
-        coverAlt: "Forside af Fuente del conocimiento (Kundskabens kilde) af Johannes af Damaskus",
+        coverAlt: "Forside af The Fount of Knowledge af Johannes af Damaskus",
         soon: "(kommer snart)",
-        buyAria: "Køb »Fuente del conocimiento« på Amazon"
+        buyAria: "Køb »The Fount of Knowledge« på Amazon",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "Kommer snart",
         subtitle: "Mod manikæerne, nestorianerne, jakobitterne, severianerne og monotheletterne",
         desc: "<p>Johannes af Damaskus skrev disse afhandlinger i 700-tallets Syrien under kaliffernes styre, hvor kristne, der i tre århundreder ikke havde været i kirkefællesskab med hinanden, levede i de samme byer som tilhængere af Manis religion. Som munk i Mar Saba og søn af en højtstående embedsmand i kalifatet diskuterede han med hver af dem på deres egen grund.</p><p>Bogen samler seks værker: Dialogen mod manikæerne, der drøfter, om det onde findes i sig selv eller er berøvelse af noget godt; to afhandlinger mod nestorianerne, der delte Kristus i to; afhandlingen mod jakobitterne, som forfatteren skrev i Damaskus-biskoppens navn til en nabobiskop; et kort svar til Severus af Antiokia; og afhandlingen om Kristi to viljer, der fremlægger det sjette økumeniske koncils lære.</p><p>Denne udgave rummer de seks værker oversat direkte fra græsk til spansk, ordnet efter hver vranglæres tid, med en indledning om forfatteren, hans tid og disse skrifters historie frem til de erklæringer, som Den Katolske Kirke i det 20. århundrede underskrev med jakobitternes og nestorianernes arvtagere; næsten seks hundrede noter, der forklarer begreberne, præsenterer personerne og angiver hvert citats sted; en græsk ordliste, et register over bibelcitater og et navneregister.</p>",
-        coverAlt: "Forside af Tratados polémicos (Polemiske afhandlinger) af Johannes af Damaskus"
+        coverAlt: "Forside af Tratados polémicos (Polemiske afhandlinger) af Johannes af Damaskus",
+        credit: "Udgivet og oversat til spansk, med indledning og noter, af M. Gabriel Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "Køb »Tratados polémicos« på Amazon"
       },
       lineaPadres: "Bøgerne i samlingen Kirkefædrene giver omhyggelige udgaver af de klassiske skrifter: et layout, der er værket værdigt, og noter, der gør dem lettere at læse og forstå, til en overkommelig pris.",
       sort: { label: "Sortér", launch: "Udgivelsesrækkefølge", newest: "Nyeste først" },

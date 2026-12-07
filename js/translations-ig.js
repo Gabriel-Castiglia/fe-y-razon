@@ -1188,27 +1188,36 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         coverAlt: "Mkpuchi nke Faith and Reason, nke M. Gabriel Castiglia dere",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "Zụta Faith and Reason na Amazon"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "Mbipụta ọhụrụ nwere nkọwa",
         author: "Onye Nsọ Jọn nke Damaskọs",
-        credit: "Mbipụta, ntụgharị n'asụsụ Spanish, mmalite na nkọwa site n'aka M. Gabriel Castiglia",
+        credit: "Mbipụta, ntụgharị, mmalite na nkọwa site n'aka M. Gabriel Castiglia",
         epigraph: "«Ọ dịghị ihe dị oke ọnụ ahịa karịa ihe ọmụma.»",
         epigraphRef: "Onye Nsọ Jọn nke Damaskọs · Dialektik, 1",
         desc: "<p>A mụrụ Onye Nsọ Jọn nke Damaskọs n'ihe dị ka afọ 675 na Damaskọs, n'ezinụlọ Ndị Kraịst na-ejere kalif ozi, na, dịka akụkọ ndụ ya nke kacha ochie si kwuo, mgbe ọ bụ nwa okorobịa, ya onwe ya na-edebe akaụntụ nke alaeze kalif. N'ihe dị ka afọ 700, ọ hapụrụ ụlọ eze wee bụrụ onye mọnk n'ebe obibi ndị mọnk nke Onye Nsọ Saba, nke e gwuru n'ime nkume, n'etiti Jerusalem na Oké Osimiri Nwụrụ Anwụ. N'ebe ahụ ka e chiri ya ụkọchukwu, o dere abụ ndị chọọchị nke usoro ofufe Byzantine ka na-abụ, ma chebe ihe oyiyi dị nsọ mgbe eze ukwu machiri ha. Ọ nwụrụ n'ebe ahụ n'ihe dị ka afọ 749.</p><p>Ka ndụ ya na-eru na njedebe, ọ chịkọtara n'otu akwụkwọ, nke ọ kpọrọ <em>Isi Iyi nke Ihe Ọmụma</em>, ihe Onye Kraịst chọrọ iji chee echiche banyere okwukwe ya nke ọma. Ọrụ ahụ nwere akụkụ atọ: mmalite na nkà ihe ọmụma, ndepụta nke nkuzi ụgha, na nkọwa nke okwukwe site na Atọ n'Ime Otu ruo na sakramenti.</p><p>N'Ọwụwa Anyanwụ, a na-ewere ya dịka onye ikpeazụ n'ime Ndị Nna nke Nzukọ-nsọ, na n'Ọdịda Anyanwụ, Pope Leo XIII kpọsara ya Dọkịta nke Nzukọ-nsọ n'afọ 1890.</p><p>Mbipụta a na-enye ọrụ ahụ niile a sụgharịrị ozugbo site n'asụsụ Grik gaa n'asụsụ Spanish, ya na mmalite banyere ndụ Onye Nsọ Jọn nke Damaskọs na ọnọdụ akụkọ ihe mere eme ya, ihe karịrị otu puku na narị isii nkọwa na-akọwa okwu ndị siri ike ma na-egosi ebe e si hota okwu ọ bụla, ndepụta okwu Grik, na ndepụta nke amaokwu Baịbụl e hotara.</p>",
         factFormats: "Mkpuchi dị nro na mkpuchi siri ike",
-        coverAlt: "Mkpuchi akwụkwọ Fuente del conocimiento (Isi Iyi nke Ihe Ọmụma), nke Onye Nsọ Jọn nke Damaskọs",
+        coverAlt: "Mkpuchi akwụkwọ The Fount of Knowledge, nke Onye Nsọ Jọn nke Damaskọs",
         soon: "(na-abịa n'oge na-adịghị anya)",
-        buyAria: "Zụta «Fuente del conocimiento» na Amazon"
+        buyAria: "Zụta «The Fount of Knowledge» na Amazon",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "Na-abịa n'oge na-adịghị anya",
         subtitle: "Megide ndị Manike, ndị Nestọ, ndị Jakobaịt, ndị Sevirian na ndị Monotelaịt",
         desc: "<p>Onye Nsọ Jọn nke Damaskọs dere akwụkwọ ndị a na Siria na narị afọ nke asatọ, n'okpuru ọchịchị ndị kalif, ebe ndị Kraịst na-anaghị enwe udo nke oriri nsọ n'etiti onwe ha ruo narị afọ atọ na ndị na-eso okpukpe Mani bi n'otu obodo. Dị ka onye mọnk nke Sabas Nsọ na nwa onye ọrụ dị elu n'ọchịchị kalif, ọ rụrịtara ụka na onye ọ bụla n'ala nke ya.</p><p>Akwụkwọ a chịkọtara ọrụ isii: Mkparịta ụka megide ndị Manike, nke na-enyocha ma ihe ọjọọ dị n'onwe ya ka ọ bụ enweghị ihe ọma; akwụkwọ abụọ megide ndị Nestọ, ndị kewara Kraịst ụzọ abụọ; akwụkwọ megide ndị Jakobaịt, nke onye edemede dere n'aha bishọp Damaskọs maka bishọp dị nso; nzaghachi dị mkpirikpi nye Severus nke Antiọk; na akwụkwọ banyere uche abụọ nke Kraịst, nke na-akọwa nkuzi nke kansụl ụwa nke isii.</p><p>Mbipụta a na-enye ọrụ isii ahụ a sụgharịrị n'asụsụ Spanish ozugbo site na Grik, e debere ha dịka oge nke ịjụ okwukwe ọ bụla si dị, ya na mmalite banyere onye edemede, oge ya na akụkọ ihe mere eme nke ihe odide ndị a ruo nkwupụta Nzukọ-nsọ Katọlik bịanyere aka na narị afọ nke iri abụọ ya na ndị ketara ihe nketa ndị Jakobaịt na ndị Nestọ; ihe dị ka nkọwa narị isii na-akọwa okwu, na-ewebata ndị mmadụ ma na-egosi ebe nkwupụta ọ bụla si; ndepụta okwu Grik, ndepụta nkwupụta Baịbụl na ndepụta aha.</p>",
-        coverAlt: "Mkpuchi akwụkwọ Tratados polémicos (Akwụkwọ Arụmụka), nke Onye Nsọ Jọn nke Damaskọs"
+        coverAlt: "Mkpuchi akwụkwọ Tratados polémicos (Akwụkwọ Arụmụka), nke Onye Nsọ Jọn nke Damaskọs",
+        credit: "Mbipụta, ntụgharị n'asụsụ Spanish, mmalite na nkọwa site n'aka M. Gabriel Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "Zụta «Tratados polémicos» na Amazon"
       },
       lineaPadres: "Akwụkwọ ndị dị na Nchịkọta Ndị Nna Nzukọ-nsọ na-enye mbipụta e ji nlezianya mee nke ihe odide ochie ndị a ma ama: nhazi kwesịrị ọrụ ahụ na nkọwa na-eme ka ọ dị mfe ịgụ na nghọta ya, n'ọnụ ahịa dị mfe ịkwụ.",
       sort: { label: "Hazie", launch: "Usoro mwepụta", newest: "Ndị ọhụrụ na mbụ" },

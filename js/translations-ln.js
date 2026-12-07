@@ -1188,27 +1188,36 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         coverAlt: "Lipapu ya Faith and Reason, ya M. Gabriel Castiglia",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "Somba Faith and Reason na Amazon"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "Edisyo ya sika na bilimboli",
         author: "Santu Yoane wa Damasi",
-        credit: "Edisyo, libongoli na Lispanyɔ́, ebandeli mpe bilimboli na M. Gabriel Castiglia",
+        credit: "Edisyo, libongoli, ebandeli mpe bilimboli na M. Gabriel Castiglia",
         epigraph: "«Eloko moko te ezali na motuya koleka boyebi.»",
         epigraphRef: "Santu Yoane wa Damasi · Dialektiki, 1",
         desc: "<p>Santu Yoane wa Damasi abotamaki pene na mobu 675 na Damasi, na libota ya baklisto oyo ezalaki kosalela kalifa, mpe, engebene na lisolo ya bomoi na ye ya kala koleka, ntango azalaki elenge ye moko azalaki kotala mitango ya mbongo ya bokonzi ya kalifa. Pene na mobu 700 atikaki lopango ya mokonzi mpe akómaki moniki na Santu Saba, monastɛrɛ oyo batimolaki na libanga, na katikati ya Yerusaleme mpe Mbu Ekufá. Kuna bapesaki ye bonganga-nzambe, akomaki banzembo oyo mangomba ya losambo ya Bizanse bazali kaka koyemba, mpe abatelaki bilili bisantu ntango amperɛrɛ apekisaki yango. Akufaki kuna pene na mobu 749.</p><p>Na nsuka ya bomoi na ye, asangisaki na buku moko, oyo apesaki nkombo <em>Liziba ya Boyebi</em>, makambo oyo moklisto azalaki na yango na posa mpo na kokanisa kondima na ye malamu mpenza. Mosala yango ezali na biteni misato: ebandeli ya filozofi, liste ya mateya ya lokuta, mpe bolimboli ya kondima longwa na Bosato Bosantu kino na basakramɛnto.</p><p>Na Ɛsti batalelaka ye lokola Tata ya nsuka kati na Batata ya Eklezya, mpe na Wɛsti Papa Leon XIII asakolaki ye Molakisi ya Eklezya na mobu 1890.</p><p>Edisyo oyo epesi mosala mobimba, ebongolami mbala moko longwa na Lingrɛki na Lispanyɔ́, elongo na ebandeli oyo elobeli bomoi ya Santu Yoane wa Damasi mpe ntango oyo azalaki na bomoi, bilimboli koleka nkoto moko na nkama motoba oyo elimboli maloba ya mpasi mpe emonisi esika oyo maloba nyonso matangami mauti, liste ya maloba ya Lingrɛki, mpe liste ya bavɛrsɛ ya Biblia oyo etangami.</p>",
         factFormats: "Ezipeli pɛtɛɛ mpe ezipeli makasi",
-        coverAlt: "Ezipeli ya Fuente del conocimiento (Liziba ya Boyebi), ya Santu Yoane wa Damasi",
+        coverAlt: "Ezipeli ya The Fount of Knowledge, ya Santu Yoane wa Damasi",
         soon: "(ekoya kala te)",
-        buyAria: "Kosomba «Fuente del conocimiento» na Amazon"
+        buyAria: "Kosomba «The Fount of Knowledge» na Amazon",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "Ezali koya kala te",
         subtitle: "Kotelemela ba-manikeyi, ba-nestoriani, ba-jakobite, ba-severiani mpe ba-monotelite",
         desc: "<p>Santu Yoane wa Damasi akomaki mikanda oyo na Siria na ekeke ya mwambe, na nse ya boyangeli ya ba-kalifa, epai wapi baklisto oyo bazalaki lisusu na bosangani kati na bango te banda bikeke misato bazalaki kofanda na bingumba moko elongo na balandi ya losambo ya Mani. Lokola moniaki ya Santu Saba mpe mwana ya mokonzi moko monene ya boyangeli ya kalifa, abetaki ntembe na moko na moko na esika na ye moko.</p><p>Buku oyo esangisi misala motoba: Lisolo kotelemela ba-manikeyi, oyo etalaka soki mabe ezali na yango moko to ezali bozangi ya likambo malamu; mikanda mibale kotelemela ba-nestoriani, oyo bakabolaki Klisto na biteni mibale; mokanda kotelemela ba-jakobite, oyo mokomi akomaki na nkombo ya episkopo ya Damasi mpo na episkopo moko ya pembeni; eyano mokuse epai ya Severo wa Antiokia; mpe mokanda na ntina ya mokano mibale ya Klisto, oyo elimboli mateya ya likita ya motoba ya mokili mobimba.</p><p>Edisyo oyo epesi misala motoba yango ebongolami na Lispanyɔ́ mbala moko uta na Lingreki, etyami na molongo ya ntango ya bokosi moko na moko, elongo na ebandeli na ntina ya mokomi, ntango na ye mpe lisolo ya makomi oyo kino na masakoli oyo Eklezia katolike esalaki na ekeke ya ntuku mibale elongo na bakitani ya ba-jakobite mpe ya ba-nestoriani; pene na bilimboli nkama motoba oyo elimbolaka maloba, elakisaka bato mpe emonisaka esika ya maloba nyonso oyo bazwi; liste ya maloba ya Lingreki, liste ya maloba ya Biblia mpe liste ya bankombo.</p>",
-        coverAlt: "Ezipeli ya Tratados polémicos (Mikanda ya ntembe), ya Santu Yoane wa Damasi"
+        coverAlt: "Ezipeli ya Tratados polémicos (Mikanda ya ntembe), ya Santu Yoane wa Damasi",
+        credit: "Edisyo, libongoli na Lispanyɔ́, ebandeli mpe bilimboli na M. Gabriel Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "Kosomba «Tratados polémicos» na Amazon"
       },
       lineaPadres: "Mikanda ya Lisangani ya Batata ya Eklezia epesaka bimbinga ya makomi ya kala oyo esalami na bokebi: ebongiseli oyo ekoki na mosala yango mpe bilimboli oyo esalisaka mpo na kotánga mpe kososola yango, na ntalo oyo ekoki na bato.",
       sort: { label: "Bongisa", launch: "Molongo ya kobima", newest: "Ya sika liboso" },

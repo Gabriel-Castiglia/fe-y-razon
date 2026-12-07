@@ -1153,7 +1153,7 @@ Nous donc aussi, <strong class="s-hi">entourés que nous sommes d'une si grande 
         epigraph: "« Parmi les choses qui sont, les unes dépendent de nous, les autres non. »",
         epigraphAuthor: "Épictète",
         eyebrow: "De l'auteur de ce site",
-        title: "The False Door<span class='rec-book-subtitle'>Reason Against Modern Occultism</span>",
+        title: "La Fausse Porte<span class='rec-book-subtitle'>La raison contre l’occultisme moderne</span>",
         edition: "Deuxième édition, revue et augmentée",
         desc: "<p>La sagesse millénaire de l'Égypte ancienne que l'occultisme prétend vendre est plus jeune que les républiques modernes, et son acte de naissance porte deux noms propres. Le manuel hermétique qui se présente comme l'enseignement d'un maître contemporain d'Abraham a été publié en 1908, deux cent quatre-vingt-quatorze ans après qu'un philologue eut enterré cette lignée. Et le livre que l'occultisme du vingtième siècle s'est choisi pour parrain se termine sur un groupe d'esprits libres agenouillés devant un âne.</p><p>Ce livre ouvre les textes du métier — grimoires, bibles noires, manuels hermétiques, le tarot, l'astrologie, la « manifestation » — et les lit en entier, les dates à côté. Il ne discute pas des croyances : il collationne les éditions, suit la trace de chaque citation et laisse parler les pages. Chaque accusation se prouve par le genre lui-même, et jamais contre une personne.</p><p>À la fin, quand l'étagère de la boutique obscure s'est effondrée, il reste ce que l'occultisme imite et n'a pas : la raison exercée sans peur, l'héritage d'Épictète, de Sénèque, de Marc Aurèle.</p>",
         close: "Il ne promet pas de mystères. Il offre quelque chose de plus ardu et de plus digne : comprendre.",
@@ -1173,14 +1173,14 @@ Nous donc aussi, <strong class="s-hi">entourés que nous sommes d'une si grande 
         // Portada de la 2da edición en este idioma. Solo hay dos, porque la
         // edición sale solo en español e inglés; los demás idiomas muestran
         // la inglesa, que es el título con el que la anuncian arriba.
-        coverAlt: "Couverture de la deuxième édition de The False Door, de M. Gabriel Castiglia",
-        coverSrc: "Recursos/Im%C3%A1genes/libro-puerta-falsa-2ed-en.jpg",
+        coverAlt: "Couverture de la deuxième édition de La Fausse Porte, de M. Gabriel Castiglia",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-puerta-falsa-2ed-fr.jpg",
         // Ficha de Amazon (USA) de la 2da edición en este idioma: la
         // española para el sitio en español, la inglesa para los demás,
         // igual que la portada. La usan el botón y la portada enlazada.
-        buyUrl: "https://www.amazon.com/dp/B0HF4M77S5",
+        buyUrl: "https://www.amazon.fr/dp/B0HN4W3KK3",
         buyLabel: "Acheter sur Amazon →",
-        buyAria: "Acheter The False Door sur Amazon"
+        buyAria: "Acheter La Fausse Porte sur Amazon"
       },
       // Fe y Razón, la ficha nueva (8-oct-2026). Cita de 1 Pedro 3:15: AELF, traduction liturgique (aelf.org), cotejada el 8-oct-2026.
       sec4b: {
@@ -1189,38 +1189,47 @@ Nous donc aussi, <strong class="s-hi">entourés que nous sommes d'une si grande 
         epigraph: "“Be <strong>ready always to give an answer</strong> to every man that asketh you a reason of the hope that is in you with meekness and fear.”",
         epigraphRef: "1 Pierre 3,15 · Bible King James",
         epigraphNote: "Le sous-titre reprend les mots de la Bible King James (1611), la Bible des protestants anglophones.",
-        desc: "<p>Creuser chaque doctrine en profondeur pour voir s'il en sort de l'eau claire ou de la boue est un travail ardu. Mais ce n'est pas impossible, et cela en vaut la peine, car il ne s'agit pas seulement du sens de cette vie, mais de savoir s'il y en a une autre et de quoi elle dépend.</p><p>Dans mon livre précédent, « The False Door: Reason Against Modern Occultism », j'ai raconté le chemin que j'ai parcouru en cherchant cette réponse. Ce livre s'achevait au seuil du christianisme, et là je me suis arrêté.</p><p>« Faith and Reason » ouvre cette porte. Il part de ce que le livre précédent a établi : la raison et les preuves nous disent que Dieu existe. De là, il passe à la question suivante : si Dieu a parlé, où se trouve ce qu'il a dit, et qui le garde ? Il répond les documents en main : la Bible qu'on vous apporte à la porte de chez vous et les confessions de foi de chaque groupe hérétique, avec leurs erreurs expliquées.</p><p>L'Écriture ne s'explique pas toute seule, et elle le dit elle-même : « pour aucune prophétie de l'Écriture il ne peut y avoir d'interprétation individuelle » (2 Pierre 1,20). Chaque groupe qui frappe à la porte lit la même Bible et en tire une doctrine différente. C'est pourquoi ce livre ne l'interprète pas pour son propre compte : il la lit avec les Pères de l'Église, qui l'ont reçue des apôtres, et avec le Magistère, qui la garde depuis lors.</p><p>Si vous êtes resté au seuil du livre précédent, voici le reste du chemin. Et si vous vous demandez pourquoi écrire un tel livre, la réponse se trouve dans la lettre de Jacques : « la foi, si elle n'est pas mise en œuvre, est bel et bien morte » (2,17), et « celui qui ramène un pécheur du chemin où il s'égarait sauvera de la mort l'âme de ce pécheur et couvrira une multitude de péchés » (5,20).</p>",
+        desc: "<p>Creuser chaque doctrine en profondeur pour voir s'il en sort de l'eau claire ou de la boue est un travail ardu. Mais ce n'est pas impossible, et cela en vaut la peine, car il ne s'agit pas seulement du sens de cette vie, mais de savoir s'il y en a une autre et de quoi elle dépend.</p><p>Dans mon livre précédent, « La Fausse Porte : la raison contre l’occultisme moderne », j'ai raconté le chemin que j'ai parcouru en cherchant cette réponse. Ce livre s'achevait au seuil du christianisme, et là je me suis arrêté.</p><p>« Faith and Reason » ouvre cette porte. Il part de ce que le livre précédent a établi : la raison et les preuves nous disent que Dieu existe. De là, il passe à la question suivante : si Dieu a parlé, où se trouve ce qu'il a dit, et qui le garde ? Il répond les documents en main : la Bible qu'on vous apporte à la porte de chez vous et les confessions de foi de chaque groupe hérétique, avec leurs erreurs expliquées.</p><p>L'Écriture ne s'explique pas toute seule, et elle le dit elle-même : « pour aucune prophétie de l'Écriture il ne peut y avoir d'interprétation individuelle » (2 Pierre 1,20). Chaque groupe qui frappe à la porte lit la même Bible et en tire une doctrine différente. C'est pourquoi ce livre ne l'interprète pas pour son propre compte : il la lit avec les Pères de l'Église, qui l'ont reçue des apôtres, et avec le Magistère, qui la garde depuis lors.</p><p>Si vous êtes resté au seuil du livre précédent, voici le reste du chemin. Et si vous vous demandez pourquoi écrire un tel livre, la réponse se trouve dans la lettre de Jacques : « la foi, si elle n'est pas mise en œuvre, est bel et bien morte » (2,17), et « celui qui ramène un pécheur du chemin où il s'égarait sauvera de la mort l'âme de ce pécheur et couvrira une multitude de péchés » (5,20).</p>",
         factFormats: "Broché en couleur et relié en couleur premium",
         soonLabel: "Bientôt sur Amazon",
         sameAuthor: "Du même auteur",
         coverAlt: "Couverture de Faith and Reason, de M. Gabriel Castiglia",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "Acheter Faith and Reason sur Amazon"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "Nouvelle édition annotée",
         author: "Saint Jean Damascène",
-        credit: "Édition, traduction en espagnol, introduction et notes de M. Gabriel Castiglia",
+        credit: "Édition, traduction, introduction et notes de M. Gabriel Castiglia",
         epigraph: "« Rien n'est plus précieux que la connaissance. »",
         epigraphRef: "Saint Jean Damascène · Dialectique, 1",
         desc: "<p>Saint Jean Damascène naquit vers 675 à Damas, dans une famille chrétienne au service du calife, et, selon sa plus ancienne biographie, il tint lui-même dans sa jeunesse les comptes du califat. Vers 700, il quitta la cour et se fit moine à Saint-Sabas, un monastère creusé dans le roc à mi-chemin entre Jérusalem et la mer Morte. Il y fut ordonné prêtre, composa des hymnes que les Églises de rite byzantin chantent encore et défendit les saintes images quand l'empereur les interdit. Il y mourut vers 749.</p><p>Vers la fin de sa vie, il réunit en un seul livre, qu'il appela <em>La Source de la connaissance</em>, ce dont un chrétien avait besoin pour penser sa foi avec exactitude. L'œuvre compte trois parties : une introduction à la philosophie, un catalogue des hérésies et un exposé de la foi qui va de la Trinité aux sacrements.</p><p>En Orient, on le tient pour le dernier des Pères de l'Église, et en Occident le pape Léon XIII l'a proclamé docteur de l'Église en 1890.</p><p>La présente édition offre l'œuvre complète traduite directement du grec en espagnol, avec une introduction sur la vie de saint Jean Damascène et son contexte historique, plus de mille six cents notes qui expliquent les termes difficiles et situent chaque citation, un glossaire des termes grecs et un index des citations bibliques.</p>",
         factFormats: "Broché et relié",
-        coverAlt: "Couverture de Fuente del conocimiento (La Source de la connaissance), de saint Jean Damascène",
+        coverAlt: "Couverture de The Fount of Knowledge, de saint Jean Damascène",
         soon: "(bientôt)",
-        buyAria: "Acheter « Fuente del conocimiento » sur Amazon"
+        buyAria: "Acheter « The Fount of Knowledge » sur Amazon",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "Prochainement",
         subtitle: "Contre les manichéens, les nestoriens, les jacobites, les sévériens et les monothélites",
         desc: "<p>Saint Jean Damascène écrivit ces traités dans la Syrie du VIIIe siècle, sous le gouvernement des califes, où vivaient dans les mêmes villes des chrétiens qui ne communiaient plus entre eux depuis trois siècles et des adeptes de la religion de Mani. Moine de Saint-Sabas et fils d'un haut fonctionnaire du califat, il discuta avec chacun sur son propre terrain.</p><p>Le livre réunit six œuvres : le Dialogue contre les manichéens, qui examine si le mal existe par lui-même ou s'il est la privation d'un bien ; deux traités contre les nestoriens, qui divisaient le Christ en deux ; le traité contre les jacobites, que l'auteur écrivit au nom de l'évêque de Damas pour un évêque voisin ; une brève réponse à Sévère d'Antioche ; et le traité sur les deux volontés du Christ, qui expose la doctrine du sixième concile œcuménique.</p><p>Cette édition présente les six œuvres traduites directement du grec en espagnol, rangées selon l'époque de chaque hérésie, avec une introduction sur l'auteur, son temps et l'histoire de ces écrits jusqu'aux déclarations que l'Église catholique a signées au XXe siècle avec les héritiers des jacobites et des nestoriens ; près de six cents notes qui expliquent les termes, présentent les personnes et situent chaque citation ; un glossaire grec, un index des citations bibliques et un index des noms.</p>",
-        coverAlt: "Couverture de Tratados polémicos (Traités polémiques), de saint Jean Damascène"
+        coverAlt: "Couverture de Tratados polémicos (Traités polémiques), de saint Jean Damascène",
+        credit: "Édition, traduction en espagnol, introduction et notes de M. Gabriel Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "Acheter « Tratados polémicos » sur Amazon"
       },
       lineaPadres: "Les livres de la collection Pères de l'Église offrent des éditions soignées des écrits classiques : une mise en page à la hauteur de l'œuvre et des notes qui en facilitent la lecture et la compréhension, à un prix accessible.",
       sort: { label: "Trier", launch: "Ordre de parution", newest: "Plus récents d'abord" },
-      lineaPropia: "Les livres de l'auteur veulent conduire vers la vérité celui qui n'est pas catholique et qui doute, ainsi que le catholique à la foi fragile. <em>The False Door</em> est un travail de pré-évangélisation : il n'emploie pas d'arguments théologiques, mais des arguments philosophiques et historiques, et parvient par la raison à prouver l'existence de Dieu. <em>Faith and Reason</em>, le deuxième livre de la série, apporte des réponses claires aux attaques les plus fréquentes contre la foi catholique.",
+      lineaPropia: "Les livres de l'auteur veulent conduire vers la vérité celui qui n'est pas catholique et qui doute, ainsi que le catholique à la foi fragile. <em>La Fausse Porte</em> est un travail de pré-évangélisation : il n'emploie pas d'arguments théologiques, mais des arguments philosophiques et historiques, et parvient par la raison à prouver l'existence de Dieu. <em>Faith and Reason</em>, le deuxième livre de la série, apporte des réponses claires aux attaques les plus fréquentes contre la foi catholique.",
       toggleOpen: "Voir la fiche complète",
       toggleClose: "Voir moins",
       filter: {
@@ -1270,7 +1279,7 @@ Nous donc aussi, <strong class="s-hi">entourés que nous sommes d'une si grande 
             <p>Un chemin parcouru à travers les philosophies qui n'ont pas tenu — jusqu'à l'Église qui a tenu.</p>
             <a href="temas.html" class="btn-outline-white">Retour aux Thèmes</a>
             <a href="privacidad.html" class="btn-outline-white btn-hero-extra">Confidentialité</a>`,
-      article: `<p>Les réponses qui ne tiennent pas, je les connais parce que je les ai lues. L'occultisme sous plusieurs de ses formes, la science moderne, le surhomme de Nietzsche : aucune n'a supporté le poids de la question. La philosophie stoïcienne a été la dernière chose sérieuse avant le Christ, et de là, en regardant la vérité sans ciller, je suis arrivé à l'Église catholique. Ce chemin est raconté dans <em>The False Door: Reason Against Modern Occultism</em>, un livre qui accompagne avec patience celui qui cherche encore et s'arrête au seuil du christianisme.</p>
+      article: `<p>Les réponses qui ne tiennent pas, je les connais parce que je les ai lues. L'occultisme sous plusieurs de ses formes, la science moderne, le surhomme de Nietzsche : aucune n'a supporté le poids de la question. La philosophie stoïcienne a été la dernière chose sérieuse avant le Christ, et de là, en regardant la vérité sans ciller, je suis arrivé à l'Église catholique. Ce chemin est raconté dans <em>La Fausse Porte : la raison contre l’occultisme moderne</em>, un livre qui accompagne avec patience celui qui cherche encore et s'arrête au seuil du christianisme.</p>
 
             <p>Ce site commence là où ce livre s'arrête. Si Dieu a parlé, ce qu'il a dit se trouve quelque part, et quelqu'un le garde. Chaque thème de ce site prend une doctrine catholique parmi celles qu'on attaque sur le pas de la porte et la démontre l'Écriture en main, lue comme l'ont lue les Pères de l'Église, qui l'ont reçue des apôtres, et comme le Magistère la garde depuis lors.</p>
 

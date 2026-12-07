@@ -1384,27 +1384,36 @@ Therefore, since <strong class="s-hi">we are surrounded by so great a cloud of w
         coverAlt: "Cover of Faith and Reason, by M. Gabriel Castiglia",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "Buy Faith and Reason on Amazon"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "New annotated edition",
         author: "Saint John of Damascus",
-        credit: "Edited and translated into Spanish, with an introduction and notes, by M. Gabriel Castiglia",
+        credit: "Edited and translated, with an introduction and notes, by M. Gabriel Castiglia",
         epigraph: "“Nothing is more precious than knowledge.”",
         epigraphRef: "Saint John of Damascus · Dialectic, 1",
         desc: "<p>Saint John of Damascus was born around the year 675 in Damascus, into a Christian family in the service of the caliph, and, according to his oldest biography, as a young man he himself kept the accounts of the caliphate. Around 700 he left the court and became a monk at Saint Sabbas, a monastery carved into the rock halfway between Jerusalem and the Dead Sea. There he was ordained a priest, composed hymns that the churches of the Byzantine rite still sing, and defended the holy images when the emperor banned them. He died there around 749.</p><p>Near the end of his life he gathered into a single book, which he called <em>The Fount of Knowledge</em>, what a Christian needed in order to think through the faith with precision. The work has three parts: an introduction to philosophy, a catalogue of the heresies, and an exposition of the faith that runs from the Trinity to the sacraments.</p><p>In the East he is held to be the last of the Fathers of the Church, and in the West Pope Leo XIII proclaimed him a Doctor of the Church in 1890.</p><p>This edition offers the complete work translated directly from the Greek into Spanish, with an introduction on the life of Saint John of Damascus and his historical context, more than sixteen hundred notes that explain difficult terms and locate every quotation, a glossary of Greek terms, and an index of biblical quotations.</p>",
         factFormats: "Paperback and hardcover",
-        coverAlt: "Cover of Fuente del conocimiento (The Fount of Knowledge), by Saint John of Damascus",
+        coverAlt: "Cover of The Fount of Knowledge, by Saint John of Damascus",
         soon: "(coming soon)",
-        buyAria: "Buy “Fuente del conocimiento” on Amazon"
+        buyAria: "Buy “The Fount of Knowledge” on Amazon",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "Coming soon",
         subtitle: "Against the Manichaeans, the Nestorians, the Jacobites, the Severians and the Monothelites",
         desc: "<p>Saint John of Damascus wrote these treatises in eighth-century Syria, under the rule of the caliphs, where Christians who for three centuries had not been in communion with one another lived in the same cities as followers of the religion of Mani. A monk of Saint Sabbas and the son of a high official of the caliphate, he argued with each of them on their own ground.</p><p>The book gathers six works: the Dialogue against the Manichaeans, which asks whether evil exists in itself or is the privation of a good; two treatises against the Nestorians, who divided Christ in two; the treatise against the Jacobites, which the author wrote in the name of the bishop of Damascus for a neighbouring bishop; a brief reply to Severus of Antioch; and the treatise on the two wills of Christ, which sets out the doctrine of the sixth ecumenical council.</p><p>This edition offers the six works translated directly from the Greek into Spanish, arranged by the period of each heresy, with an introduction on the author, his times and the history of these writings down to the declarations that the Catholic Church signed in the twentieth century with the heirs of the Jacobites and of the Nestorians; nearly six hundred notes that explain terms, introduce the people involved and locate every quotation; a Greek glossary; an index of biblical quotations; and an index of names.</p>",
-        coverAlt: "Cover of Tratados polémicos (Polemical Treatises), by Saint John of Damascus"
+        coverAlt: "Cover of Tratados polémicos (Polemical Treatises), by Saint John of Damascus",
+        credit: "Edited and translated into Spanish, with an introduction and notes, by M. Gabriel Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "Buy “Tratados polémicos” on Amazon"
       },
       lineaPadres: "The books in the Church Fathers Collection offer careful editions of the classic writings: a layout worthy of the work and notes that make it easier to read and understand, at an affordable price.",
       sort: { label: "Sort", launch: "Release order", newest: "Newest first" },

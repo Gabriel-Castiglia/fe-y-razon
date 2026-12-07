@@ -1341,7 +1341,7 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         epigraph: "「存在するもののうち、あるものは我々次第であり、あるものはそうではない。」",
         epigraphAuthor: "エピクテトス",
         eyebrow: "本サイトの著者より",
-        title: "The False Door<span class='rec-book-subtitle'>Reason Against Modern Occultism</span>",
+        title: "偽りの扉<span class='rec-book-subtitle'>現代オカルトに抗する理性</span>",
         edition: "第二版、改訂増補",
         desc: "<p>オカルトが売りつけようとする古代エジプトの千年の叡智は、近代の共和国よりも若く、その出生証明書には二人の人名が記されている。アブラハムと同時代の師の教えを名乗るヘルメス文書の手引きは1908年の刊行で、ひとりの文献学者がその系譜を葬ってから二百九十四年後のことだった。そして二十世紀のオカルトが後見役に選んだ書物は、ロバの前にひざまずく自由な精神の一団で幕を閉じる。</p><p>本書はこの業界の書物――魔術書、黒い聖書、ヘルメス文書の手引き、タロット、占星術、「引き寄せ」――を開き、日付を傍らに置いて最後まで読む。信仰を論じるのではない。版を照合し、引用のひとつひとつの出どころをたどり、ページそのものに語らせる。罪状はすべてジャンルそれ自身によって立証され、決して個人に向けられることはない。</p><p>最後に、暗い店の棚が崩れ落ちたあとに残るのは、オカルトが模倣しながら持ちえないもの、すなわち恐れずに行使される理性、エピクテトス、セネカ、マルクス・アウレリウスの遺産である。</p>",
         close: "本書は神秘を約束しない。もっと骨が折れ、もっと品位のあるものを差し出す。すなわち、理解することを。",
@@ -1361,14 +1361,14 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         // Portada de la 2da edición en este idioma. Solo hay dos, porque la
         // edición sale solo en español e inglés; los demás idiomas muestran
         // la inglesa, que es el título con el que la anuncian arriba.
-        coverAlt: "M. Gabriel Castiglia『The False Door』第二版の表紙",
-        coverSrc: "Recursos/Im%C3%A1genes/libro-puerta-falsa-2ed-en.jpg",
+        coverAlt: "M. Gabriel Castiglia『偽りの扉』第二版の表紙",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-puerta-falsa-2ed-ja.jpg",
         // Ficha de Amazon (USA) de la 2da edición en este idioma: la
         // española para el sitio en español, la inglesa para los demás,
         // igual que la portada. La usan el botón y la portada enlazada.
-        buyUrl: "https://www.amazon.com/dp/B0HF4M77S5",
+        buyUrl: "https://www.amazon.co.jp/dp/B0HQ31CSPL",
         buyLabel: "Amazonで購入 →",
-        buyAria: "『The False Door』をAmazonで購入"
+        buyAria: "『偽りの扉』をAmazonで購入"
       },
       // Fe y Razón, la ficha nueva (8-oct-2026). Cita de 1 Pedro 3:15: traducción propia sobre la Nova Vulgata; falta cotejarla con una Biblia católica en este idioma (redacción próxima al 新共同訳).
       sec4b: {
@@ -1377,38 +1377,47 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
         epigraph: "“Be <strong>ready always to give an answer</strong> to every man that asketh you a reason of the hope that is in you with meekness and fear.”",
         epigraphRef: "ペトロの手紙一 3:15・欽定訳聖書（King James）",
         epigraphNote: "副題の言葉は、英語圏のプロテスタントの聖書である欽定訳聖書（1611年）から取られています。",
-        desc: "<p>一つひとつの教えを深く掘り下げ、澄んだ水が出るか泥が出るかを確かめるのは骨の折れる仕事です。しかし不可能ではなく、その価値があります。問題はこの人生の意味だけでなく、もう一つの人生があるのか、そしてそれが何にかかっているのかということだからです。</p><p>前作『The False Door: Reason Against Modern Occultism』で、私はその答えを探して歩んだ道のりを語りました。その本はキリスト教の入口で終わり、私はそこで立ち止まりました。</p><p>『Faith and Reason』はその扉を開きます。前作が確かめたこと、すなわち理性と証拠が神の存在を告げているということから出発し、次の問いに進みます。神が語られたのなら、語られたことはどこにあり、誰がそれを守っているのか。本書は資料を手にして答えます。あなたの家の戸口まで持って来られる聖書と、それぞれの異端グループの信仰告白を、その誤りの説明とともに示します。</p><p>聖書は自らを説明しません。聖書自身がそう語っています。「聖書の預言は何一つ、自分勝手に解釈すべきではない」（ペトロの手紙二 1:20）。戸口を叩くどのグループも同じ聖書を読み、そこから異なる教えを引き出します。だから本書は聖書を自分勝手に解釈しません。使徒たちから聖書を受け取った教父たちと、その時から聖書を守ってきた教導職とともに読むのです。</p><p>前作の入口にとどまったなら、ここに道の続きがあります。そして、なぜこのような本を書くのかと問うなら、その答えはヤコブの手紙にあります。「行いが伴わないなら、信仰はそれだけでは死んだものです」（2:17）、そして「罪人を迷いの道から連れ戻す人は、その罪人の魂を死から救い出し、多くの罪を覆うことになる」（5:20）。</p>",
+        desc: "<p>一つひとつの教えを深く掘り下げ、澄んだ水が出るか泥が出るかを確かめるのは骨の折れる仕事です。しかし不可能ではなく、その価値があります。問題はこの人生の意味だけでなく、もう一つの人生があるのか、そしてそれが何にかかっているのかということだからです。</p><p>前作『偽りの扉――現代オカルトに抗する理性』で、私はその答えを探して歩んだ道のりを語りました。その本はキリスト教の入口で終わり、私はそこで立ち止まりました。</p><p>『Faith and Reason』はその扉を開きます。前作が確かめたこと、すなわち理性と証拠が神の存在を告げているということから出発し、次の問いに進みます。神が語られたのなら、語られたことはどこにあり、誰がそれを守っているのか。本書は資料を手にして答えます。あなたの家の戸口まで持って来られる聖書と、それぞれの異端グループの信仰告白を、その誤りの説明とともに示します。</p><p>聖書は自らを説明しません。聖書自身がそう語っています。「聖書の預言は何一つ、自分勝手に解釈すべきではない」（ペトロの手紙二 1:20）。戸口を叩くどのグループも同じ聖書を読み、そこから異なる教えを引き出します。だから本書は聖書を自分勝手に解釈しません。使徒たちから聖書を受け取った教父たちと、その時から聖書を守ってきた教導職とともに読むのです。</p><p>前作の入口にとどまったなら、ここに道の続きがあります。そして、なぜこのような本を書くのかと問うなら、その答えはヤコブの手紙にあります。「行いが伴わないなら、信仰はそれだけでは死んだものです」（2:17）、そして「罪人を迷いの道から連れ戻す人は、その罪人の魂を死から救い出し、多くの罪を覆うことになる」（5:20）。</p>",
         factFormats: "ペーパーバック(カラー)とハードカバー(プレミアムカラー)",
         soonLabel: "近日Amazonで発売",
         sameAuthor: "同じ著者による",
         coverAlt: "M・ガブリエル・カスティリア著『Faith and Reason』の表紙",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "『Faith and Reason』をAmazonで購入"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "注解付き新版",
         author: "ダマスコの聖ヨハネ",
-        credit: "M・ガブリエル・カスティリア 編・スペイン語訳・序論・注",
+        credit: "M・ガブリエル・カスティリア 編・訳・序論・注",
         epigraph: "「知識にまさって尊いものは何もない。」",
         epigraphRef: "ダマスコの聖ヨハネ ・『弁証論』第1章",
         desc: "<p>ダマスコの聖ヨハネは675年ごろダマスコで、カリフに仕えるキリスト教徒の家に生まれた。最古の伝記によれば、若いころには自らカリフ国の会計を担っていた。700年ごろ宮廷を去り、エルサレムと死海のほぼ中間にある、岩をうがって造られた聖サバ修道院で修道士となった。そこで司祭に叙階され、ビザンティン典礼の諸教会がいまも歌う聖歌を作り、皇帝が聖画像を禁じたときにはこれを擁護した。749年ごろ、同地で没した。</p><p>晩年、彼はキリスト者が自らの信仰を正確に考えるために必要なことを一冊の書にまとめ、これを『知識の泉』と名づけた。この著作は三部からなる。哲学への入門、異端の目録、そして三位一体から秘跡にいたる信仰の解説である。</p><p>東方では最後の教父とされ、西方では1890年に教皇レオ13世によって教会博士と宣言された。</p><p>本書はこの著作の全体をギリシア語から直接スペイン語に訳したもので、ダマスコの聖ヨハネの生涯と歴史的背景についての序論、難解な用語を説明し各引用の出典を示す1600を超える注、ギリシア語用語集、聖書引用索引を収める。</p>",
         factFormats: "ペーパーバック版・ハードカバー版",
-        coverAlt: "ダマスコの聖ヨハネ『知識の泉』（Fuente del conocimiento）の表紙",
+        coverAlt: "ダマスコの聖ヨハネ『The Fount of Knowledge』の表紙",
         soon: "（近日刊行）",
-        buyAria: "『Fuente del conocimiento』をAmazonで購入"
+        buyAria: "『The Fount of Knowledge』をAmazonで購入",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "近日刊行",
         subtitle: "マニ教徒、ネストリオス派、ヤコブ派、セウェロス派、単意論者を駁す",
         desc: "<p>ダマスコの聖ヨハネは、カリフの支配下にあった8世紀のシリアでこれらの論考を書いた。そこでは、三世紀にわたって互いに交わりを断っていたキリスト教徒たちと、マニの宗教の信奉者たちが同じ町に暮らしていた。聖サバ修道院の修道士であり、カリフ国の高官の息子でもあった彼は、それぞれの相手とその土俵で論じ合った。</p><p>本書は六つの著作を収める。悪はそれ自体として存在するのか、それとも善の欠如なのかを論じる『マニ教徒駁論対話』、キリストを二つに分けたネストリオス派を駁す二つの論考、著者がダマスコの司教の名で近隣の司教に宛てて書いた『ヤコブ派駁論』、アンティオキアのセウェロスへの短い反論、そして第六回公会議の教えを説く『キリストの二つの意志について』である。</p><p>本書は六つの著作をギリシア語から直接スペイン語に訳し、それぞれの異端の時代順に配列したもので、著者とその時代、そして20世紀にカトリック教会がヤコブ派とネストリオス派の継承者たちと署名した宣言に至るまでのこれらの著作の歴史についての序論、用語を説明し人物を紹介し各引用の出典を示す約600の注、ギリシア語用語集、聖書引用索引、人名索引を収める。</p>",
-        coverAlt: "ダマスコの聖ヨハネ『論争論集』（Tratados polémicos）の表紙"
+        coverAlt: "ダマスコの聖ヨハネ『論争論集』（Tratados polémicos）の表紙",
+        credit: "M・ガブリエル・カスティリア 編・スペイン語訳・序論・注",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "『Tratados polémicos』をAmazonで購入"
       },
       lineaPadres: "教父コレクションの本は、古典的著作を丁寧な版でお届けします。作品にふさわしい組版と、読みやすさと理解を助ける注を備え、手に取りやすい価格です。",
       sort: { label: "並べ替え", launch: "刊行順", newest: "新しい順" },
-      lineaPropia: "著者自身の著作は、疑問を抱くカトリック以外の人々と、信仰の弱いカトリック信者を真理へと近づけることを目指しています。<em>The False Door</em>は福音宣教の準備となる著作で、神学的な論拠ではなく哲学的・歴史的な論拠を用い、理性によって神の存在を証明します。シリーズ第2作の<em>Faith and Reason</em>は、カトリックの信仰に向けられる最も多い攻撃に明快に答えます。",
+      lineaPropia: "著者自身の著作は、疑問を抱くカトリック以外の人々と、信仰の弱いカトリック信者を真理へと近づけることを目指しています。<em>偽りの扉</em>は福音宣教の準備となる著作で、神学的な論拠ではなく哲学的・歴史的な論拠を用い、理性によって神の存在を証明します。シリーズ第2作の<em>Faith and Reason</em>は、カトリックの信仰に向けられる最も多い攻撃に明快に答えます。",
       toggleOpen: "詳細を見る",
       toggleClose: "閉じる",
       filter: {
@@ -1464,7 +1473,7 @@ traducción católica usual de este idioma, escritas de memoria: sin cotejar.
             <p>持ちこたえなかった哲学から、持ちこたえたカトリック教会へ。</p>
             <a href="temas.html" class="btn-outline-white">テーマに戻る</a>
             <a href="privacidad.html" class="btn-outline-white btn-hero-extra">プライバシー</a>`,
-      article: `<p>持ちこたえられない答えを、私は読んで知っています。さまざまな形のオカルティズム、近代科学、ニーチェの超人。どれも問いの重さに耐えられませんでした。ストア哲学はキリスト以前の最後の真剣なものでした。そこから目を背けずに真実を見つめ、私はカトリック教会に辿り着きました。その道のりは『The False Door: Reason Against Modern Occultism』に書きました。まだ探している人に辛抱強く寄り添い、キリスト教の入口で立ち止まる本です。</p>
+      article: `<p>持ちこたえられない答えを、私は読んで知っています。さまざまな形のオカルティズム、近代科学、ニーチェの超人。どれも問いの重さに耐えられませんでした。ストア哲学はキリスト以前の最後の真剣なものでした。そこから目を背けずに真実を見つめ、私はカトリック教会に辿り着きました。その道のりは『偽りの扉――現代オカルトに抗する理性』に書きました。まだ探している人に辛抱強く寄り添い、キリスト教の入口で立ち止まる本です。</p>
 
             <p>このサイトは、その本が終わるところから始まります。神が語られたのなら、語られたことはどこかにあり、誰かがそれを守っています。このサイトの各テーマは、玄関先で攻撃されるカトリックの教えを一つ取り上げ、聖書を手にして証明します。使徒たちから聖書を受け取った教父たちが読んだように、そしてその時から教導職が守ってきたように読むのです。</p>
 

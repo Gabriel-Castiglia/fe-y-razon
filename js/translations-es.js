@@ -1616,7 +1616,9 @@ Las cinco citas de este artículo fueron cotejadas contra esa fuente el 27-ago-2
         coverAlt: "Portada de Fe y Razón, de M. Gabriel Castiglia",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-es.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-es.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-es.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMFPRGDG",
+        buyAria: "Comprar «Fe y Razón» en Amazon"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
@@ -1630,13 +1632,20 @@ Las cinco citas de este artículo fueron cotejadas contra esa fuente el 27-ago-2
         factFormats: "Tapa blanda y tapa dura",
         coverAlt: "Portada de Fuente del conocimiento, de san Juan Damasceno",
         soon: "(próximamente)",
-        buyAria: "Comprar «Fuente del conocimiento» en Amazon"
+        buyAria: "Comprar «Fuente del conocimiento» en Amazon",
+        title: "Fuente del conocimiento<span class='rec-book-subtitle'>Dialéctica · Sobre las herejías · Exposición exacta de la fe ortodoxa</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HQG4QM8J",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-es.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-es.jpg"
       },
       sec7: {
         badge: "Próximamente",
         subtitle: "Contra los maniqueos, los nestorianos, los jacobitas, los severianos y los monotelitas",
         desc: "<p>San Juan Damasceno escribió estos tratados en la Siria del siglo VIII, bajo el gobierno de los califas, donde vivían en las mismas ciudades cristianos que llevaban tres siglos sin comulgar entre sí y seguidores de la religión de Manes. Monje de San Sabas e hijo de un alto funcionario del califato, discutió con cada uno en su propio terreno.</p><p>El libro reúne seis obras: el Diálogo contra los maniqueos, que discute si el mal existe por sí mismo o es la privación de un bien; dos tratados contra los nestorianos, que dividían a Cristo en dos; el tratado contra los jacobitas, que el autor escribió en nombre del obispo de Damasco para un obispo vecino; una breve respuesta a Severo de Antioquía, y el tratado sobre las dos voluntades de Cristo, que expone la doctrina del sexto concilio ecuménico.</p><p>La presente edición ofrece las seis obras traducidas directamente del griego, ordenadas según la época de cada herejía, con una introducción sobre el autor, su tiempo y la historia de estos escritos hasta las declaraciones que la Iglesia católica firmó en el siglo XX con los herederos de los jacobitas y de los nestorianos; casi seiscientas notas que explican los términos, presentan a las personas y localizan cada cita, un glosario griego, un índice de citas bíblicas y otro de nombres.</p>",
-        coverAlt: "Portada de Tratados polémicos, de san Juan Damasceno"
+        coverAlt: "Portada de Tratados polémicos, de san Juan Damasceno",
+        credit: "Edición, traducción, introducción y notas de M. Gabriel Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "Comprar «Tratados polémicos» en Amazon"
       },
       sort: { label: "Ordenar", launch: "Orden de lanzamiento", newest: "Más nuevos primero" },
       lineaPropia: "Los libros de autoría propia quieren acercar a la verdad al que no es católico y tiene dudas, y al católico de fe débil. <em>La puerta falsa</em> es un trabajo de preevangelización: no usa argumentos teológicos, sino filosóficos e históricos, y llega por la razón a probar la existencia de Dios. <em>Fe y Razón</em>, el segundo libro de la serie, da respuestas claras a los ataques más frecuentes contra la fe católica.",

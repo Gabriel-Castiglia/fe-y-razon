@@ -1385,27 +1385,36 @@ Kaya nga, <strong class="s-hi">yamang pinalibutan tayo ng napakaraming saksi,</s
         coverAlt: "Pabalat ng Faith and Reason, ni M. Gabriel Castiglia",
         // Tapa y lomo: la castellana en español; la inglesa (Faith and Reason) en los demás idiomas.
         coverSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-en.jpg",
-        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg"
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fe-y-razon-lomo-en.jpg",
+        buyUrl: "https://www.amazon.com/dp/B0HMWSW8T1",
+        buyAria: "Bilhin ang Faith and Reason sa Amazon"
       },
       // Fuente del conocimiento (san Juan Damasceno), traducción de Gabriel, publicada el 4-nov-2026.
       // Solo hay edición castellana: el título y la tapa no cambian con el idioma.
       sec6: {
         badge: "Bagong edisyong may anotasyon",
         author: "San Juan Damasceno",
-        credit: "Edisyon, salin sa Espanyol, panimula at mga tala ni M. Gabriel Castiglia",
+        credit: "Edisyon, salin, panimula at mga tala ni M. Gabriel Castiglia",
         epigraph: "«Walang mas mahalaga kaysa sa kaalaman.»",
         epigraphRef: "San Juan Damasceno · Dialektika, 1",
         desc: "<p>Isinilang si San Juan Damasceno noong mga taong 675 sa Damasco, sa isang pamilyang Kristiyano na naglilingkod sa kalipa, at ayon sa pinakamatandang talambuhay niya, noong kabataan ay siya mismo ang humawak sa mga kuwenta ng kalipato. Noong mga taong 700 ay iniwan niya ang korte at naging monghe sa San Sabas, isang monasteryong inukit sa bato sa kalagitnaan ng Jerusalem at ng Dagat na Patay. Doon siya inordenahang pari, kumatha ng mga himnong inaawit pa rin ng mga simbahan ng ritong Bisantino, at ipinagtanggol ang mga banal na larawan nang ipagbawal ang mga ito ng emperador. Doon siya namatay noong mga taong 749.</p><p>Malapit sa katapusan ng kanyang buhay, tinipon niya sa iisang aklat, na tinawag niyang <em>Bukal ng Kaalaman</em>, ang kailangan ng isang Kristiyano upang pag-isipan nang wasto ang kanyang pananampalataya. May tatlong bahagi ang akda: isang panimula sa pilosopiya, isang katalogo ng mga erehiya, at isang paglalahad ng pananampalataya mula sa Santisima Trinidad hanggang sa mga sakramento.</p><p>Sa Silangan, itinuturing siyang huli sa mga Ama ng Simbahan, at sa Kanluran ay ipinahayag siya ni Papa Leon XIII na Doktor ng Simbahan noong 1890.</p><p>Iniaalok ng edisyong ito ang buong akda na isinalin nang tuwiran mula sa Griyego tungo sa Espanyol, kasama ang isang panimula tungkol sa buhay ni San Juan Damasceno at sa kanyang kontekstong pangkasaysayan, mahigit sa isang libo at anim na raang tala na nagpapaliwanag ng mahihirap na termino at tumutukoy sa pinagmulan ng bawat sipi, isang glosaryo ng mga terminong Griyego, at isang indise ng mga siping biblikal.</p>",
         factFormats: "Paperback at hardcover",
-        coverAlt: "Pabalat ng Fuente del conocimiento (Bukal ng Kaalaman), ni San Juan Damasceno",
+        coverAlt: "Pabalat ng The Fount of Knowledge, ni San Juan Damasceno",
         soon: "(malapit na)",
-        buyAria: "Bilhin ang «Fuente del conocimiento» sa Amazon"
+        buyAria: "Bilhin ang «The Fount of Knowledge» sa Amazon",
+        title: "The Fount of Knowledge<span class='rec-book-subtitle'>Dialectic · On Heresies · An Exact Exposition of the Orthodox Faith</span>",
+        buyUrl: "https://www.amazon.com/dp/B0HV1GKZJC",
+        coverSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-en.jpg",
+        spineSrc: "Recursos/Im%C3%A1genes/libro-fuente-del-conocimiento-lomo-en.jpg"
       },
       sec7: {
         badge: "Malapit nang ilabas",
         subtitle: "Laban sa mga Manikeo, mga Nestoriano, mga Jacobita, mga Severiano at mga Monotelita",
         desc: "<p>Isinulat ni San Juan Damasceno ang mga tratadong ito sa Siria noong ikawalong siglo, sa ilalim ng pamamahala ng mga kalipa, kung saan sa iisang mga lungsod ay naninirahan ang mga Kristiyanong tatlong siglo nang hindi magkakaisa sa komunyon at ang mga tagasunod ng relihiyon ni Mani. Bilang monghe ng San Sabas at anak ng isang mataas na opisyal ng kalipato, nakipagtalo siya sa bawat isa sa sarili nilang larangan.</p><p>Tinitipon ng aklat ang anim na akda: ang Diyalogo laban sa mga Manikeo, na tumatalakay kung ang masama ay umiiral sa sarili nito o kawalan ito ng isang mabuti; dalawang tratado laban sa mga Nestoriano, na naghati kay Kristo sa dalawa; ang tratado laban sa mga Jacobita, na isinulat ng may-akda sa ngalan ng obispo ng Damasco para sa isang kalapit na obispo; isang maikling sagot kay Severo ng Antioquia; at ang tratado tungkol sa dalawang kalooban ni Kristo, na naglalahad ng doktrina ng ikaanim na konsilyong ekumeniko.</p><p>Iniaalok ng edisyong ito ang anim na akda na isinalin sa Espanyol nang tuwiran mula sa Griyego, isinaayos ayon sa panahon ng bawat erehiya, kasama ang isang panimula tungkol sa may-akda, sa kanyang panahon at sa kasaysayan ng mga sulating ito hanggang sa mga deklarasyong nilagdaan ng Simbahang Katolika noong ikadalawampung siglo kasama ang mga tagapagmana ng mga Jacobita at ng mga Nestoriano; halos animnaraang tala na nagpapaliwanag ng mga termino, nagpapakilala sa mga tao at nagtuturo kung saan galing ang bawat sipi; isang glosaryong Griyego, isang indeks ng mga siping biblikal at isa pang indeks ng mga pangalan.</p>",
-        coverAlt: "Pabalat ng Tratados polémicos (Mga Tratadong Polemiko), ni San Juan Damasceno"
+        coverAlt: "Pabalat ng Tratados polémicos (Mga Tratadong Polemiko), ni San Juan Damasceno",
+        credit: "Edisyon, salin sa Espanyol, panimula at mga tala ni M. Gabriel Castiglia",
+        buyUrl: "https://www.amazon.com/dp/B0HV3R9Q2K",
+        buyAria: "Bilhin ang «Tratados polémicos» sa Amazon"
       },
       lineaPadres: "Ang mga aklat ng Koleksiyong Mga Ama ng Simbahan ay nag-aalok ng maingat na edisyon ng mga klasikong sulatin: isang disenyong karapat-dapat sa akda at mga talang nagpapadali sa pagbasa at pag-unawa rito, sa abot-kayang presyo.",
       sort: { label: "Ayusin", launch: "Ayon sa paglabas", newest: "Pinakabago muna" },
