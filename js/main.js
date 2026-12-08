@@ -5,6 +5,19 @@
  * =========================================================================
  */
 
+// 0. MODO QUIETO
+// Quien pidió menos movimiento (prefers-reduced-motion) o ahorro de datos
+// (navigator.connection.saveData: el ahorro de datos de Chrome en Android) ve
+// los fondos como imagen fija y no descarga ningún video. La imagen es el
+// póster en alta resolución, <nombre>-poster-hd.webp: el mismo fotograma que
+// <nombre>-poster.webp, pero al tamaño del video y no a la mitad, porque acá no
+// es un relleno de medio segundo sino lo que se ve todo el tiempo. Lo aplica
+// FYRVideo.aquietar(); FYRVideo.quieto lo consultan router.js, adviento.js y
+// multimedia.html.
+const FYR_QUIETO =
+  !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) ||
+  !!(navigator.connection && navigator.connection.saveData);
+
 // 1. SISTEMA DE PRELOADER
 // PRELOADER — Fade out cuando el primer video puede reproducir
 (function () {
@@ -20,6 +33,10 @@
     preloader.classList.add('fade-out');
     setTimeout(() => preloader.remove(), 700); // Sincronizado con la transición CSS
   };
+
+  // En modo quieto no hay video que esperar: el 'canplay' no llegaría nunca y
+  // la pantalla quedaría tapada los 2,2 s del failsafe.
+  if (FYR_QUIETO) { dismiss(); return; }
 
   // Estrategia 1: Quitar preloader cuando el video del Hero esté listo
   const firstVideo = document.querySelector('.hero-video.active');
@@ -51,8 +68,36 @@
 window.FYRVideo = (function () {
   const gestionados = [];
 
+  // Modo quieto (ver 0.): el video queda parado en su póster y sin fuente. Con
+  // preload="none" no alcanza: medido el 9-dic-2026 en Chrome, tras un load()
+  // (el que hace tema.js al cambiar los videos del tema litúrgico) el video
+  // bajó datos igual y llegó a readyState 4. Sin fuente no hay nada que pedir;
+  // y si ya se estaba bajando (el hero trae preload="auto" en el HTML y lo pide
+  // antes de que corra este script), load() corta la descarga y el elemento
+  // vuelve a mostrar el póster.
+  // conPoster: false para los que están ocultos (opacidad 0) y no hace falta
+  // que bajen la imagen grande.
+  function aquietar(video, conPoster = true) {
+    if (!video) return;
+    video.dataset.fyrCorriendo = '0';
+    video.autoplay = false;
+    video.preload = 'none';
+    video.pause();
+    const p = video.getAttribute('poster');
+    if (conPoster && p && p.endsWith('-poster.webp')) {
+      video.setAttribute('poster', p.replace(/-poster\.webp$/, '-poster-hd.webp'));
+    }
+    const fuentes = video.querySelectorAll('source[src]');
+    if (fuentes.length || video.hasAttribute('src')) {
+      fuentes.forEach(s => s.removeAttribute('src'));
+      video.removeAttribute('src');
+      video.load();
+    }
+  }
+
   function reproducir(video) {
     if (!video) return;
+    if (FYR_QUIETO) { aquietar(video); return; }
     video.dataset.fyrCorriendo = '1';
     video.preload = 'auto';
     video.autoplay = true;
@@ -84,6 +129,7 @@ window.FYRVideo = (function () {
   }
 
   function reanudar() {
+    if (FYR_QUIETO) return;
     gestionados.forEach(v => {
       if (v.dataset.fyrCorriendo === '1' && v.paused) v.play().catch(() => {});
     });
@@ -100,10 +146,28 @@ window.FYRVideo = (function () {
     if (document.visibilityState === 'visible') reanudar();
   });
 
-  return { reproducir, detener, reanudar };
+  // Lo que el HTML ya trae arrancando (autoplay o preload="auto": el hero de
+  // cada página y el de multimedia.html) se para acá, antes de que llegue a
+  // reproducirse. Los scripts van con defer, así que el documento ya está
+  // completo. Los demás videos esperan con preload="none" y, si alguien los
+  // pide, pasan por reproducir(), que los aquieta igual.
+  if (FYR_QUIETO) {
+    document.querySelectorAll('video[autoplay], video[preload="auto"]').forEach(v => {
+      aquietar(v, v.classList.contains('active'));
+    });
+  }
+
+  return { reproducir, detener, reanudar, aquietar, quieto: FYR_QUIETO };
 })();
 
 document.addEventListener('DOMContentLoaded', function () {
+
+  // Modo quieto: tema.js acaba de devolverles la fuente a los videos del tema
+  // litúrgico y de llamar a load() en su propio DOMContentLoaded, que corre antes
+  // que este. Es la misma tarea y el navegador todavía no hizo el pedido, así que
+  // quitar las fuentes acá evita la descarga entera. El póster grande lo ponen
+  // después VideoManager y reproducir() en el que queda a la vista.
+  if (FYR_QUIETO) document.querySelectorAll('video').forEach(v => window.FYRVideo.aquietar(v, false));
 
   const header = document.getElementById('header');
 
@@ -182,6 +246,16 @@ document.addEventListener('DOMContentLoaded', function () {
     const videos = Array.from(document.querySelectorAll(selector))
       .filter(v => !v.closest('#article-overlay'));
     if (!videos.length) return;
+
+    // Modo quieto: sin rotación. Queda el primero, fijo, con su póster grande;
+    // el vigilante, si se armara, pasaría de un póster al siguiente cada 8 s.
+    if (FYR_QUIETO) {
+      videos.forEach((v, i) => {
+        window.FYRVideo.aquietar(v, i === 0);
+        v.classList.toggle('active', i === 0);
+      });
+      return;
+    }
 
     let currentIndex = 0;
     let isTransitioning = false;
@@ -701,7 +775,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const vid  = card.querySelector('.card-bg-video');
     const link = card.querySelector('.article-link');
 
-    if (vid && !isTouchDevice) {
+    if (vid && !isTouchDevice && !FYR_QUIETO) {
       card.addEventListener('mouseenter', () => vid.play().catch(() => {}));
       card.addEventListener('mouseleave', () => { vid.pause(); vid.currentTime = 0; });
     }

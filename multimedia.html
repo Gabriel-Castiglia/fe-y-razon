@@ -1270,6 +1270,9 @@
       var vids = document.querySelectorAll('.mm-hero video'), v = 0;
       if (vids.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         setInterval(function () {
+          // Modo quieto (main.js): queda el primero fijo. Se mira acá y no arriba
+          // porque este script corre antes que main.js, que va con defer.
+          if (window.FYRVideo && FYRVideo.quieto) return;
           var sig = vids[(v + 1) % vids.length];
           if (window.FYRVideo && FYRVideo.reproducir) FYRVideo.reproducir(sig); else { sig.preload = 'auto'; sig.play().catch(function () {}); }
           vids[v].classList.remove('active');
@@ -1361,8 +1364,8 @@
       requestAnimationFrame(cuadro);
     })();
     </script>
-    <script src="js/main.js?v=19" defer></script>
+    <script src="js/main.js?v=20" defer></script>
     <script src="js/translations.js?v=45" defer></script>
-    <script src="js/adviento.js?v=7" defer></script>
+    <script src="js/adviento.js?v=8" defer></script>
 </body>
 </html>

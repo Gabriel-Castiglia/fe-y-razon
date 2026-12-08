@@ -287,7 +287,11 @@
     // La vela se mueve solo si la foto está a la vista (en el móvil se oculta)
     // y si el visitante no pidió menos movimiento.
     const vela = ventana.querySelector('.adv-foto video');
-    const quieto = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // FYRVideo.quieto (main.js) suma el ahorro de datos a «menos movimiento».
+    const quieto = (window.FYRVideo && window.FYRVideo.quieto) ||
+      (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+    // Quieta, la vela es una foto: que sea la grande (-poster-hd, ver main.js 0.).
+    if (quieto) vela.poster = 'Recursos/Videos/velas01-poster-hd.webp';
     if (!quieto && getComputedStyle(vela.parentElement).display !== 'none') {
       vela.preload = 'auto';
       const p = vela.play();

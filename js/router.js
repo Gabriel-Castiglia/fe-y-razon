@@ -110,6 +110,17 @@ function initOverlayVideos(count) {
   const vids     = ovVids().slice(0, count);
   if (!vids.length) return;
 
+  // Modo quieto (main.js, 0.): el fondo del artículo es el póster grande del
+  // primero, sin rotación ni precarga. aquietar() corta además la descarga que
+  // pudo haber empezado el load() de showArticle.
+  if (window.FYRVideo.quieto) {
+    vids.forEach((v, i) => {
+      window.FYRVideo.aquietar(v, i === 0);
+      v.classList.toggle('active', i === 0);
+    });
+    return;
+  }
+
   // Mismo problema y misma cura que en el hero de main.js: la rotación dependía
   // solo de 'timeupdate' y 'ended', así que un video que no llegaba a arrancar
   // dejaba el fondo del artículo congelado para siempre. El vigilante salta al
