@@ -840,10 +840,12 @@ document.addEventListener('DOMContentLoaded', function () {
   function urlParaCompartir() {
     // Dentro del overlay la barra ya muestra la URL del tema (la pone
     // router.js), así que en los dos casos alcanza con la ruta actual; lo único
-    // que se fuerza es que el idioma quede escrito.
+    // que se fuerza es que el idioma quede escrito. Salvo el español, que va sin
+    // parámetro como su canónica (ver translations.js, paso 2 de aplicarIdioma).
     const u = new URL(location.href);
     u.hash = '';
-    u.searchParams.set('lang', currentLang);
+    if (currentLang === 'es') u.searchParams.delete('lang');
+    else u.searchParams.set('lang', currentLang);
     return u.toString();
   }
 
