@@ -26,19 +26,19 @@ const translationsIG = {
 
   },
   article1: {
-    category: "Ozizi", date: "Mee 2026", title: "Ọkwa Nchụàjà", excerpt: "Ọrụ dị mkpa nke ọkwa nchụàjà na Nzukọ-nsọ Katọlik na uru ọ bara na ndụ sakrament.", time: "Nkeji 11 ịgụ", link: "Gụọ →"
+    category: "Ozizi", date: "Mee 2026", title: "Ọkwa Nchụàjà", excerpt: "Ndị okenye e chiri echichi, nkwupụta mmehie, ebe ịchụàjà na àjà n'Ọgbụgba Ndụ Ọhụrụ: ihe Akwụkwọ Nsọ kwuru banyere ọkwa nchụàjà, akụkụ n'akụkụ."
   },
   article2: {
-    category: "Apologetics", date: "Mee 2026", title: "Ihe mere anyị ji ekwere", excerpt: "Ihe kpatara isi kwenye n'okwukwe Katọlik na nkwekọrịta ya na uche mmadụ.", time: "Nkeji 15 ịgụ", link: "Gụọ →"
+    category: "Apologetics", date: "Mee 2026", title: "Ihe mere anyị ji ekwere", excerpt: "Ndị àmà, Ọdịnala e kwuru n'ọnụ na Nzukọ-nsọ nke dọziri usoro akwụkwọ nsọ: ihe Akwụkwọ Nsọ kwuru megide «naanị Baịbụl», akụkụ n'akụkụ."
   },
   article3: {
-    category: "Sakrament", date: "Mee 2026", title: "Yukarist", excerpt: "Sakrament bụ isi nke Nzukọ-nsọ Katọlik na ihe ọ pụtara na ndụ Onye Kraịst.", time: "Nkeji 13 ịgụ", link: "Gụọ →"
+    category: "Sakrament", date: "Mee 2026", title: "Yukarist", excerpt: "Jọn 6, Pọl na ndị Kraịst mbụ: Yukarist bụ Ahụ na Ọbara Kraịst, ọ bụghị naanị akara."
   },
   article4: {
-    category: "Ozizi", date: "Ọgọst 2026", title: "Transubstantiation", excerpt: "Ngbanwe dị ukwuu nke achịcha na mmanya ịghọ Ahụ na Ọbara nke Kraịst n'oge Oriri Nsọ.", time: "Nkeji 14 ịgụ", link: "Gụọ →"
+    category: "Ozizi", date: "Ọgọst 2026", title: "Transubstantiation", excerpt: "Otu achịcha na mmanya si ghọọ Ahụ na Ọbara Kraịst n'oge Mass."
   },
   article5: {
-    category: "Ozizi", date: "Ọgọst 2026", title: "Ndị Nsọ", excerpt: "Uru ndị nsọ bara na Nzukọ-nsọ Katọlik na arịrịọ ha na-arịọchitere anyị.", time: "Nkeji 12 ịgụ", link: "Gụọ →"
+    category: "Ozizi", date: "Ọgọst 2026", title: "Ndị Nsọ", excerpt: "Akụkụ asaa, site na Pọl ruo n'Mkpughe, ihe kpatara ndị nsọ ji ahụ, anụ ma na-arịọchitere anyị."
   },
   article6: {
     category: "Ozizi", date: "Septemba 2026", title: "Atọ n'Ime Otu Dị Nsọ", excerpt: "Mmadụ atọ na otu Chineke: azịza Akwụkwọ Nsọ nyere ndị United Pentecostal, n'otu n'otu.", time: "Nkeji 11 ịgụ", link: "Gụọ →"

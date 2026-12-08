@@ -26,19 +26,19 @@ const translationsFR = {
 
   },
   article1: {
-    category: "Doctrine", date: "Mai 2026", title: "Le Sacerdoce", excerpt: "Le rôle essentiel du sacerdoce dans l'Église catholique et son importance dans la vie sacramentelle.", time: "11 min de lecture", link: "Lire →"
+    category: "Doctrine", date: "Mai 2026", title: "Le Sacerdoce", excerpt: "Des anciens ordonnés, la confession, l’autel et le sacrifice dans le Nouveau Testament : ce que dit l’Écriture sur le sacerdoce, passage par passage."
   },
   article2: {
-    category: "Apologétique", date: "Mai 2026", title: "Pourquoi nous croyons", excerpt: "Les raisons fondamentales de croire en la foi catholique et sa cohérence avec la raison humaine.", time: "15 min de lecture", link: "Lire →"
+    category: "Apologétique", date: "Mai 2026", title: "Pourquoi nous croyons", excerpt: "Des témoins, la Tradition orale et l’Église qui a fixé le canon : ce que dit l’Écriture contre « la Bible seule », passage par passage."
   },
   article3: {
-    category: "Sacrements", date: "Mai 2026", title: "L'Eucharistie", excerpt: "Le sacrement central de l'Église catholique et sa signification dans la vie chrétienne.", time: "13 min de lecture", link: "Lire →"
+    category: "Sacrements", date: "Mai 2026", title: "L'Eucharistie", excerpt: "Jean 6, Paul et les premiers chrétiens : l’Eucharistie est le Corps et le Sang du Christ, pas un symbole."
   },
   article4: {
-    category: "Doctrine", date: "Août 2026", title: "Transsubstantiation", excerpt: "Le changement substantiel du pain et du vin en Corps et Sang du Christ pendant la Messe.", time: "14 min de lecture", link: "Lire →"
+    category: "Doctrine", date: "Août 2026", title: "Transsubstantiation", excerpt: "Comment le pain et le vin deviennent le Corps et le Sang du Christ à la messe."
   },
   article5: {
-    category: "Doctrine", date: "Mai 2026", title: "Les saints", excerpt: "L'importance des saints dans l'Église catholique et leur intercession pour nous.", time: "12 min de lecture", link: "Lire →"
+    category: "Doctrine", date: "Mai 2026", title: "Les saints", excerpt: "Sept passages, de Paul à l’Apocalypse, sur les raisons pour lesquelles les saints voient, entendent et intercèdent."
   },
   article6: {
     category: "Doctrine", date: "Septembre 2026", title: "La Sainte Trinité", excerpt: "Trois Personnes et un seul Dieu : ce que l'Écriture répond aux pentecôtistes unis, passage par passage.", time: "11 min de lecture", link: "Lire →"

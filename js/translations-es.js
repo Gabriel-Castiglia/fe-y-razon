@@ -37,7 +37,7 @@ const translationsES = {
     category: "Doctrina",
     date: "Mayo 2026",
     title: "El Sacerdocio",
-    excerpt: "El rol esencial del sacerdocio en la Iglesia católica y su importancia en la vida sacramental.",
+    excerpt: "Presbíteros ordenados, confesión, altar y sacrificio en el Nuevo Testamento: lo que dice la Escritura sobre el sacerdocio, pasaje por pasaje.",
     time: "11 min lectura",
     link: "Leer →"
   },
@@ -45,7 +45,7 @@ const translationsES = {
     category: "Apologética",
     date: "Mayo 2026",
     title: "Por qué creemos",
-    excerpt: "Razones fundamentales para creer en la fe católica y su coherencia con la razón humana.",
+    excerpt: "Testigos, Tradición oral y la Iglesia que fijó el canon: lo que dice la Escritura contra el «solo la Biblia», pasaje por pasaje.",
     time: "15 min lectura",
     link: "Leer →"
   },
@@ -53,7 +53,7 @@ const translationsES = {
     category: "Sacramentos",
     date: "Mayo 2026",
     title: "La Eucaristía",
-    excerpt: "El sacramento central de la Iglesia católica y su significado en la vida cristiana.",
+    excerpt: "Juan 6, Pablo y los primeros cristianos: la Eucaristía es el Cuerpo y la Sangre de Cristo, no un símbolo.",
     time: "13 min lectura",
     link: "Leer →"
   },
@@ -61,7 +61,7 @@ const translationsES = {
     category: "Doctrina",
     date: "Agosto 2026",
     title: "Transubstanciación",
-    excerpt: "El cambio sustancial del pan y vino en el Cuerpo y Sangre de Cristo durante la Misa.",
+    excerpt: "Cómo el pan y el vino se convierten en el Cuerpo y la Sangre de Cristo en la Misa.",
     time: "14 min lectura",
     link: "Leer →"
   },
@@ -69,7 +69,7 @@ const translationsES = {
     category: "Doctrina",
     date: "Mayo 2026",
     title: "Los santos",
-    excerpt: "La importancia de los santos en la Iglesia católica y su intercesión por nosotros.",
+    excerpt: "Siete pasajes, de Pablo al Apocalipsis, sobre por qué los santos ven, escuchan e interceden.",
     time: "12 min lectura",
     link: "Leer →"
   },

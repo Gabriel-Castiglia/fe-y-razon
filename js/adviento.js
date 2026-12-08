@@ -15,8 +15,9 @@
  *  - panel: se despliega desde la pestaña (o la primera vez, si entra por otra página);
  *  - pestaña: angosta, pegada al borde derecho, en todas las páginas.
  * Recuerda lo que eligió el visitante (localStorage, clave fyr-adviento-estado):
- * si lo cerró, en adelante queda en la pestaña; si lo abrió, el panel se abre
- * en cada página. Está declarado en Privacidad, en los doce idiomas.
+ * si lo cerró, en adelante queda en la pestaña; si lo abrió él desde la
+ * pestaña, el panel se abre en cada página. Lo que se abre solo la primera vez
+ * (ventana o panel) cuenta como cerrado: desde la página siguiente, pestaña. Está declarado en Privacidad, en los doce idiomas.
  * La miniatura reproduce el vídeo ahí mismo: el reproductor de YouTube
  * (youtube-nocookie) se carga recién al pulsarla y se quita al cerrar.
  *
@@ -271,7 +272,9 @@
 
   // ---- Ventana de la portada ----
   function abrirVentana() {
-    guardar('abierto');
+    // Que se haya mostrado solo no es que el visitante lo quiera abierto: en las
+    // páginas siguientes queda en la pestaña (9-dic-2026, a pedido de Gabriel).
+    guardar('cerrado');
     ventana = document.createElement('div');
     ventana.className = 'adv-raiz adv-fondo';
     ventana.innerHTML = `
@@ -354,7 +357,12 @@
     if (callado) return;
     const e = estado();
     if (forzado || (e === null && esPortada)) esperarPreloader();   // primera vez, por la portada
-    else if (e === null || e === 'abierto') abrirPanel(true);        // primera vez por otra página, o lo dejó abierto
+    // Primera vez por otra página: se abre, pero sin guardarlo como «abierto»;
+    // desde la página siguiente queda plegado en la pestaña. En el teléfono el
+    // panel tapa el título del tema, y a quien llega desde un enlace le volvía
+    // a aparecer en cada página hasta que lo cerraba a mano.
+    else if (e === null) { abrirPanel(false); guardar('cerrado'); }
+    else if (e === 'abierto') abrirPanel(false);                       // lo abrió él desde la pestaña
   }
 
   // La ventana espera a que se vaya el preloader de la portada.

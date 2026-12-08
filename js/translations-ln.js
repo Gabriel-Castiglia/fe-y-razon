@@ -26,19 +26,19 @@ const translationsLN = {
 
   },
   article1: {
-    category: "Mateya", date: "Sanza ya mitano 2026", title: "Bonganga-nzambe", excerpt: "Mosala ya ntina ya bonganga-nzambe na Eklezia Katolike mpe ntina na yango na bomoi ya sakramentu.", time: "Min 11 botangi", link: "Tanga →"
+    category: "Mateya", date: "Sanza ya mitano 2026", title: "Bonganga-nzambe", excerpt: "Bankulutu oyo bapakolami, koyambola masumu, etumbelo mpe mbeka na Kondimana ya Sika: oyo Makomi elobi na ntina ya bonganga-Nzambe, vɛrsɛ na vɛrsɛ."
   },
   article2: {
-    category: "Apologetiki", date: "Sanza ya mitano 2026", title: "Mpo na nini tondimaka", excerpt: " Bantina ya monene ya kondima na kondima ya Katolike mpe boyokani na yango na mayele ya moto.", time: "Min 15 botangi", link: "Tanga →"
+    category: "Apologetiki", date: "Sanza ya mitano 2026", title: "Mpo na nini tondimaka", excerpt: "Batatoli, Bokoko ya monoko mpe Eklezia oyo etyaki liste ya mikanda mosantu: oyo Makomi elobi mpo na kotɛmɛla «Biblia kaka», vɛrsɛ na vɛrsɛ."
   },
   article3: {
-    category: "Basakramentu", date: "Sanza ya mitano 2026", title: "Eukarisiti", excerpt: "Sakramentu ya ntina ya Eklezia Katolike mpe ndimbola na yango na bomoi ya mokristo.", time: "Min 13 botangi", link: "Tanga →"
+    category: "Basakramentu", date: "Sanza ya mitano 2026", title: "Eukarisiti", excerpt: "Yoane 6, Paulo mpe bakristo ya liboso: Eukarisiti ezali Nzoto mpe Makila ya Klisto, ezali elembo te."
   },
   article4: {
-    category: "Mateya", date: "Sanza ya mwambe 2026", title: "Transsubstantiation", excerpt: "Mbongwana ya monene ya limpa mpe vinyo na Nzoto mpe Makila ya Klisto na ntango ya Misa.", time: "Min 14 botangi", link: "Tanga →"
+    category: "Mateya", date: "Sanza ya mwambe 2026", title: "Transsubstantiation", excerpt: "Ndenge nini limpa mpe vinyo ebongwanaka Nzoto mpe Makila ya Klisto na Misa."
   },
   article5: {
-    category: "Mateya", date: "Sanza ya mwambe 2026", title: "Basantu", excerpt: "Ntina ya basantu na Eklezia Katolike mpe libondeli na bango mpona biso.", time: "Min 12 botangi", link: "Tanga →"
+    category: "Mateya", date: "Sanza ya mwambe 2026", title: "Basantu", excerpt: "Bavɛrsɛ sambo, banda Paulo kino Emoniseli, mpo na nini basantu bamonaka, bayokaka mpe babondelaka."
   },
   article6: {
     category: "Mateya", date: "Sanza ya libwa 2026", title: "Trinité Mosantu", excerpt: "Bato misato mpe Nzambe moko: eyano ya Makomami epai ya ba-Pentekotiste ya Bosangani, eteni na eteni.", time: "Min 11 botangi", link: "Tanga →"

@@ -26,19 +26,19 @@ const translationsIT = {
 
   },
   article1: {
-    category: "Dottrina", date: "Maggio 2026", title: "Il Sacerdozio", excerpt: "Il ruolo essenziale del sacerdozio nella Chiesa cattolica e la sua importanza nella vita sacramentale.", time: "11 min di lettura", link: "Leggi →"
+    category: "Dottrina", date: "Maggio 2026", title: "Il Sacerdozio", excerpt: "Presbiteri ordinati, confessione, altare e sacrificio nel Nuovo Testamento: che cosa dice la Scrittura sul sacerdozio, passo per passo."
   },
   article2: {
-    category: "Apologetica", date: "Maggio 2026", title: "Perché crediamo", excerpt: "Ragioni fondamentali per credere nella fede cattolica e la sua coerenza con la ragione umana.", time: "15 min di lettura", link: "Leggi →"
+    category: "Apologetica", date: "Maggio 2026", title: "Perché crediamo", excerpt: "Testimoni, la Tradizione orale e la Chiesa che fissò il canone: che cosa dice la Scrittura contro la «sola Bibbia», passo per passo."
   },
   article3: {
-    category: "Sacramenti", date: "Maggio 2026", title: "L'Eucaristia", excerpt: "Il sacramento centrale della Chiesa cattolica e il suo significato nella vita cristiana.", time: "13 min di lettura", link: "Leggi →"
+    category: "Sacramenti", date: "Maggio 2026", title: "L'Eucaristia", excerpt: "Giovanni 6, Paolo e i primi cristiani: l’Eucaristia è il Corpo e il Sangue di Cristo, non un simbolo."
   },
   article4: {
-    category: "Dottrina", date: "Agosto 2026", title: "Transustanziazione", excerpt: "Il cambiamento sostanziale del pane e del vino nel Corpo e Sangue di Cristo durante la Messa.", time: "14 min di lettura", link: "Leggi →"
+    category: "Dottrina", date: "Agosto 2026", title: "Transustanziazione", excerpt: "Come il pane e il vino diventano il Corpo e il Sangue di Cristo nella Messa."
   },
   article5: {
-    category: "Dottrina", date: "Agosto 2026", title: "I santi", excerpt: "L'importanza dei santi nella Chiesa cattolica e la loro intercessione per noi.", time: "12 min di lettura", link: "Leggi →"
+    category: "Dottrina", date: "Agosto 2026", title: "I santi", excerpt: "Sette passi, da Paolo all’Apocalisse, sul perché i santi vedono, ascoltano e intercedono."
   },
   article6: {
     category: "Dottrina", date: "Settembre 2026", title: "La Santissima Trinità", excerpt: "Tre Persone e un solo Dio: ciò che la Scrittura risponde ai pentecostali uniti, passo per passo.", time: "11 min di lettura", link: "Leggi →"

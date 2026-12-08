@@ -34,7 +34,7 @@ const translationsLA = {
     category: "Doctrina",
     date: "Maio MMXXVI",
     title: "Sacerdotium",
-    excerpt: "Munus sacerdotii ordinati in Ecclesia catholica eiusque momentum in vita sacramentali.",
+    excerpt: "Presbyteri ordinati, confessio, altare et sacrificium in Novo Testamento: quid Scriptura de sacerdotio dicat, locus post locum.",
     time: "XI min lectura",
     link: "Lege →"
   },
@@ -42,7 +42,7 @@ const translationsLA = {
     category: "Apologetica",
     date: "Maio MMXXVI",
     title: "Cur credimus",
-    excerpt: "Rationes fundamentales credendi fidem catholicam eiusque cohaerentia cum ratione humana.",
+    excerpt: "Testes, Traditio oralis et Ecclesia quae canonem statuit: quid Scriptura contra «solam Bibliam» dicat, locus post locum.",
     time: "XV min lectura",
     link: "Lege →"
   },
@@ -50,7 +50,7 @@ const translationsLA = {
     category: "Sacramenta",
     date: "Maio MMXXVI",
     title: "Eucharistia",
-    excerpt: "Sacramentum centrale Ecclesiae catholicae eiusque significatio in vita christiana.",
+    excerpt: "Ioannes VI, Paulus et primi christiani: Eucharistia est Corpus et Sanguis Christi, non symbolum.",
     time: "XIII min lectura",
     link: "Lege →"
   },
@@ -58,7 +58,7 @@ const translationsLA = {
     category: "Doctrina",
     date: "Augusto MMXXVI",
     title: "Transsubstantiatio",
-    excerpt: "Mutatio substantialis panis et vini in Corpus et Sanguinem Christi durante Missa.",
+    excerpt: "Quomodo panis et vinum in Missa in Corpus et Sanguinem Christi convertantur.",
     time: "XIV min lectura",
     link: "Lege →"
   },
@@ -66,7 +66,7 @@ const translationsLA = {
     category: "Doctrina",
     date: "Maii MMXXVI",
     title: "Sancti",
-    excerpt: "Momentum sanctorum in Ecclesia catholica et eorum intercessio pro nobis.",
+    excerpt: "Septem loci, a Paulo usque ad Apocalypsim, cur sancti videant, audiant et intercedant.",
     time: "XII min lectura",
     link: "Lege →"
   },

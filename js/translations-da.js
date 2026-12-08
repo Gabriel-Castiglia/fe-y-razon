@@ -29,7 +29,7 @@ const translationsDA = {
     category: "Doktrin",
     date: "Maj 2026",
     title: "Præstedømmet",
-    excerpt: "Præstedømmets essentielle rolle i den katolske kirke og dets betydning i det sakramentale liv.",
+    excerpt: "Ordinerede ældste, skriftemål, alter og offer i Det Nye Testamente: hvad Skriften siger om præsteskabet, skriftsted for skriftsted.",
     time: "11 min læsning",
     link: "Læs →"
   },
@@ -37,7 +37,7 @@ const translationsDA = {
     category: "Apologetik",
     date: "Maj 2026",
     title: "Hvorfor vi tror",
-    excerpt: "Grundlæggende grunde til at tro på den katolske tro og dens sammenhæng med den menneskelige fornuft.",
+    excerpt: "Vidner, den mundtlige Tradition og Kirken, der fastlagde kanon: hvad Skriften siger imod “Bibelen alene”, skriftsted for skriftsted.",
     time: "15 min læsning",
     link: "Læs →"
   },
@@ -45,7 +45,7 @@ const translationsDA = {
     category: "Sakramenter",
     date: "Maj 2026",
     title: "Eukaristien",
-    excerpt: "Den katolske kirkes centrale sakramente og dets betydning i det kristne liv.",
+    excerpt: "Johannes 6, Paulus og de første kristne: Eukaristien er Kristi legeme og blod, ikke et symbol.",
     time: "13 min læsning",
     link: "Læs →"
   },
@@ -53,7 +53,7 @@ const translationsDA = {
     category: "Doktrin",
     date: "August 2026",
     title: "Transsubstantiation",
-    excerpt: "Den væsentlige forvandling af brød og vin til Kristi legeme og blod under messen.",
+    excerpt: "Hvordan brødet og vinen bliver til Kristi legeme og blod i messen.",
     time: "14 min læsning",
     link: "Læs →"
   },
@@ -61,7 +61,7 @@ const translationsDA = {
     category: "Doktrin",
     date: "Maj 2026",
     title: "Helgenerne",
-    excerpt: "Helgenernes betydning i den katolske kirke og deres forbøn for os.",
+    excerpt: "Syv skriftsteder, fra Paulus til Johannes’ Åbenbaring, om hvorfor helgenerne ser, hører og går i forbøn.",
     time: "12 min læsning",
     link: "Læs →"
   },

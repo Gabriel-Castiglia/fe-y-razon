@@ -29,7 +29,7 @@ const translationsEN = {
     category: "Doctrine",
     date: "May 2026",
     title: "The Priesthood",
-    excerpt: "The essential role of the priesthood in the Catholic Church and its importance in sacramental life.",
+    excerpt: "Ordained elders, confession, altar and sacrifice in the New Testament: what Scripture says about the priesthood, passage by passage.",
     time: "11 min read",
     link: "Read →"
   },
@@ -37,7 +37,7 @@ const translationsEN = {
     category: "Apologetics",
     date: "May 2026",
     title: "Why We Believe",
-    excerpt: "Fundamental reasons to believe in the Catholic faith and its coherence with human reason.",
+    excerpt: "Witnesses, oral Tradition and the Church that fixed the canon: what Scripture says against “the Bible alone”, passage by passage.",
     time: "15 min read",
     link: "Read →"
   },
@@ -45,7 +45,7 @@ const translationsEN = {
     category: "Sacraments",
     date: "May 2026",
     title: "The Eucharist",
-    excerpt: "The central sacrament of the Catholic Church and its meaning in Christian life.",
+    excerpt: "John 6, Paul and the early Christians: the Eucharist is the Body and Blood of Christ, not a symbol.",
     time: "13 min read",
     link: "Read →"
   },
@@ -53,7 +53,7 @@ const translationsEN = {
     category: "Doctrine",
     date: "August 2026",
     title: "Transubstantiation",
-    excerpt: "The substantial change of bread and wine into the Body and Blood of Christ during Mass.",
+    excerpt: "How the bread and wine become the Body and Blood of Christ at Mass.",
     time: "14 min read",
     link: "Read →"
   },
@@ -61,7 +61,7 @@ const translationsEN = {
     category: "Doctrine",
     date: "May 2026",
     title: "The Saints",
-    excerpt: "The importance of the saints in the Catholic Church and their intercession for us.",
+    excerpt: "Seven passages, from Paul to Revelation, on why the saints see, hear and intercede.",
     time: "12 min read",
     link: "Read →"
   },

@@ -922,6 +922,17 @@ section {
   background: var(--dark-article);
   color: #fff;
 }
+/* Temas: el encabezado mide lo que su texto. Con 56svh, en el teléfono la
+   primera pantalla era solo el título y los filtros, y los temas empezaban al
+   bajar (9-dic-2026). Más específico que .article-hero, así que gana también
+   sobre la regla del móvil. */
+.article-hero.temas-hero {
+  min-height: 0;
+  padding: 110px 0 44px;
+}
+@media (max-width: 768px) {
+  .article-hero.temas-hero { padding: 96px 0 32px; }
+}
 .article-hero::before {
   content: '';
   position: absolute;
@@ -1196,6 +1207,34 @@ html[lang="pt"] [data-complete-for~="pt"] {
 .article-body h2 {
   font-size: clamp(28px, 3.2vw, 38px);
   margin-top: 40px;
+}
+/* Índice «En este tema» (main.js, 9b). Los colores salen de las variables, así
+   que sigue a los temas litúrgicos. scroll-margin: que el título de la sección no
+   quede debajo del encabezado fijo al saltar. */
+.article-body h2 { scroll-margin-top: 96px; }
+.indice-tema {
+  background: var(--bg-quote);
+  border-left: 3px solid var(--gold);
+  border-radius: 2px;
+  padding: 22px 28px;
+  margin: 32px 0 8px;
+}
+.indice-tema .indice-titulo {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gold-ink);
+  margin-bottom: 10px;
+}
+.indice-tema ol { margin: 0; padding-left: 22px; color: var(--gold-ink); }
+.indice-tema li { margin: 6px 0; line-height: 1.45; }
+/* Es un <nav>: sin esto hereda «nav a { white-space: nowrap }» del menú y en el
+   teléfono los títulos largos se salían de la pantalla (desborde.py, 9-dic-2026). */
+.indice-tema a { white-space: normal; }
+.indice-tema span { color: var(--text-muted); font-size: .88em; }
+@media (max-width: 768px) {
+  .indice-tema { padding: 18px 20px; }
 }
 .article-body p {
   font-size: 16px;

@@ -29,7 +29,7 @@ const translationsTL = {
     category: "Doktrina",
     date: "Mayo 2026",
     title: "Ang Pagkasaserdote",
-    excerpt: "Ang mahalagang papel ng pagkasaserdote sa Simbahang Katoliko at ang kahalagahan nito sa buhay sakramental.",
+    excerpt: "Mga inordenang matanda, pagkumpisal, dambana at handog sa Bagong Tipan: ang sinasabi ng Kasulatan tungkol sa pagkapari, talata sa talata.",
     time: "11 minuto",
     link: "Basahin →"
   },
@@ -37,7 +37,7 @@ const translationsTL = {
     category: "Apologetika",
     date: "Mayo 2026",
     title: "Bakit Tayo Naniniwala",
-    excerpt: "Mga pangunahing dahilan para maniwala sa pananampalatayang Katoliko at ang pagkakatugma nito sa pangangatwiran ng tao.",
+    excerpt: "Mga saksi, ang Tradisyong pasalita at ang Simbahang nagtakda ng kanon: ang sinasabi ng Kasulatan laban sa “Biblia lamang”, talata sa talata.",
     time: "15 minuto",
     link: "Basahin →"
   },
@@ -45,7 +45,7 @@ const translationsTL = {
     category: "Mga Sakramento",
     date: "Mayo 2026",
     title: "Ang Eukaristiya",
-    excerpt: "Ang sentral na sakramento ng Simbahang Katoliko at ang kahulugan nito sa buhay Kristiyano.",
+    excerpt: "Juan 6, si Pablo at ang mga unang Kristiyano: ang Eukaristiya ay ang Katawan at Dugo ni Kristo, hindi simbolo.",
     time: "13 minuto",
     link: "Basahin →"
   },
@@ -53,7 +53,7 @@ const translationsTL = {
     category: "Doktrina",
     date: "Agosto 2026",
     title: "Transubstansiasyon",
-    excerpt: "Ang mahahalagang pagbabago ng tinapay at alak sa Katawan at Dugo ni Kristo sa panahon ng Misa.",
+    excerpt: "Kung paanong ang tinapay at alak ay nagiging Katawan at Dugo ni Kristo sa Misa.",
     time: "14 minuto",
     link: "Basahin →"
   },
@@ -61,7 +61,7 @@ const translationsTL = {
     category: "Doktrina",
     date: "Mayo 2026",
     title: "Ang mga Santo",
-    excerpt: "Ang kahalagahan ng mga santo sa Simbahang Katoliko at ang kanilang pamamagitan para sa atin.",
+    excerpt: "Pitong talata, mula kay Pablo hanggang sa Pahayag, kung bakit nakakakita, nakaririnig at namamagitan ang mga santo.",
     time: "12 minutong pagbabasa",
     link: "Basahin →"
   },

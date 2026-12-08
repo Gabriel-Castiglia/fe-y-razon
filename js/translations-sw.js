@@ -26,19 +26,19 @@ const translationsSW = {
 
   },
   article1: {
-    category: "Mafundisho", date: "Mei 2026", title: "Ukuhani", excerpt: "Jukumu muhimu la ukuhani katika Kanisa Katoliki na umuhimu wake katika maisha ya kisakramenti.", time: "Dakika 11 kusoma", link: "Soma →"
+    category: "Mafundisho", date: "Mei 2026", title: "Ukuhani", excerpt: "Wazee waliowekwa, maungamo, altare na sadaka katika Agano Jipya: Maandiko yanasema nini kuhusu ukuhani, kifungu kwa kifungu."
   },
   article2: {
-    category: "Apologetiki", date: "Mei 2026", title: "Kwa nini Tunaamini", excerpt: "Sababu za msingi za kuamini imani ya Kikatoliki na upatanifu wake na akili ya mwanadamu.", time: "Dakika 15 kusoma", link: "Soma →"
+    category: "Apologetiki", date: "Mei 2026", title: "Kwa nini Tunaamini", excerpt: "Mashahidi, Mapokeo ya mdomo na Kanisa lililoweka orodha ya vitabu vitakatifu: Maandiko yanasema nini dhidi ya “Biblia peke yake”, kifungu kwa kifungu."
   },
   article3: {
-    category: "Sakramenti", date: "Mei 2026", title: "Ekaristi", excerpt: "Sakramenti kuu ya Kanisa Katoliki na maana yake katika maisha ya Kikristo.", time: "Dakika 13 kusoma", link: "Soma →"
+    category: "Sakramenti", date: "Mei 2026", title: "Ekaristi", excerpt: "Yohane 6, Paulo na Wakristo wa kwanza: Ekaristi ni Mwili na Damu ya Kristo, si mfano tu."
   },
   article4: {
-    category: "Mafundisho", date: "Agosti 2026", title: "Transubstansiasyoni", excerpt: "Mabadiliko ya dhati ya mkate na divai kuwa Mwili na Damu ya Kristo wakati wa Misa.", time: "Dakika 14 kusoma", link: "Soma →"
+    category: "Mafundisho", date: "Agosti 2026", title: "Transubstansiasyoni", excerpt: "Jinsi mkate na divai vinavyogeuka kuwa Mwili na Damu ya Kristo katika Misa."
   },
   article5: {
-    category: "Mafundisho", date: "Agosti 2026", title: "Watakatifu", excerpt: "Umuhimu wa watakatifu katika Kanisa Katoliki na maombezi yao kwa ajili yetu.", time: "Dakika 12 kusoma", link: "Soma →"
+    category: "Mafundisho", date: "Agosti 2026", title: "Watakatifu", excerpt: "Vifungu saba, kutoka kwa Paulo hadi Ufunuo, kuhusu kwa nini watakatifu huona, husikia na kuombea."
   },
   article6: {
     category: "Mafundisho", date: "Septemba 2026", title: "Utatu Mtakatifu", excerpt: "Nafsi tatu na Mungu mmoja: jibu la Maandiko kwa Wapentekoste wa Muungano, kifungu kwa kifungu.", time: "Dakika 11 kusoma", link: "Soma →"

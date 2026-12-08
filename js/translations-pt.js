@@ -26,19 +26,19 @@ const translationsPT = {
 
   },
   article1: {
-    category: "Doutrina", date: "Maio 2026", title: "O Sacerdócio", excerpt: "O papel essencial do sacerdócio na Igreja Católica e a sua importância na vida sacramental.", time: "11 min leitura", link: "Ler →"
+    category: "Doutrina", date: "Maio 2026", title: "O Sacerdócio", excerpt: "Presbíteros ordenados, confissão, altar e sacrifício no Novo Testamento: o que diz a Escritura sobre o sacerdócio, passagem por passagem."
   },
   article2: {
-    category: "Apologética", date: "Maio 2026", title: "Por que cremos", excerpt: "Razões fundamentais para crer na fé católica e sua coerência com a razão humana.", time: "15 min leitura", link: "Ler →"
+    category: "Apologética", date: "Maio 2026", title: "Por que cremos", excerpt: "Testemunhas, a Tradição oral e a Igreja que fixou o cânone: o que diz a Escritura contra o «só a Bíblia», passagem por passagem."
   },
   article3: {
-    category: "Sacramentos", date: "Maio 2026", title: "A Eucaristia", excerpt: "O sacramento central da Igreja Católica e o seu significado na vida cristã.", time: "13 min leitura", link: "Ler →"
+    category: "Sacramentos", date: "Maio 2026", title: "A Eucaristia", excerpt: "João 6, Paulo e os primeiros cristãos: a Eucaristia é o Corpo e o Sangue de Cristo, não um símbolo."
   },
   article4: {
-    category: "Doutrina", date: "Agosto 2026", title: "Transubstanciação", excerpt: "A mudança substancial do pão e do vinho no Corpo e Sangue de Cristo durante a Missa.", time: "14 min leitura", link: "Ler →"
+    category: "Doutrina", date: "Agosto 2026", title: "Transubstanciação", excerpt: "Como o pão e o vinho se tornam o Corpo e o Sangue de Cristo na Missa."
   },
   article5: {
-    category: "Doutrina", date: "Maio 2026", title: "Os santos", excerpt: "A importância dos santos na Igreja Católica e a sua intercessão por nós.", time: "12 min leitura", link: "Ler →"
+    category: "Doutrina", date: "Maio 2026", title: "Os santos", excerpt: "Sete passagens, de Paulo ao Apocalipse, sobre por que os santos veem, ouvem e intercedem."
   },
   article6: {
     category: "Doutrina", date: "Setembro 2026", title: "A Santíssima Trindade", excerpt: "Três Pessoas e um só Deus: o que a Escritura responde aos pentecostais unidos, passagem por passagem.", time: "11 min leitura", link: "Ler →"

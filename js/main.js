@@ -770,6 +770,63 @@ document.addEventListener('DOMContentLoaded', function () {
 
   const isTouchDevice = window.matchMedia('(hover: none)').matches;
 
+  // 9b. ÍNDICE DE CADA TEMA (9-dic-2026)
+  // Recuadro «En este tema» antes de la primera sección, armado con los <h2> del
+  // artículo: no hay que escribir nada por idioma. El texto del artículo lo
+  // reemplazan translations.js (al cambiar de idioma) y router.js (al abrir un
+  // tema encima de temas.html), así que un MutationObserver lo vuelve a armar
+  // cada vez que el índice desaparece. Recursos recomendados no es un tema.
+  // Los enlaces no tocan location.hash: en Chrome un cambio de hash dispara
+  // 'popstate', y el router lo tomaría como «volver» y cerraría el artículo.
+  const INDICE_TITULO = {
+    es: 'En este tema', en: 'In this topic', ja: 'このテーマの内容', tl: 'Sa paksang ito',
+    da: 'I dette emne', la: 'In hoc argumento', fr: 'Dans ce thème', pt: 'Neste tema',
+    sw: 'Katika mada hii', it: 'In questo tema', ln: 'Na likambo oyo', ig: "N'isiokwu a",
+  };
+  function armarIndice(art) {
+    if (art.querySelector('.indice-tema')) return;
+    const esRecursos = (art.dataset.i18n || '').includes('recursos-recomendados') ||
+      (art.id === 'overlay-article-body' && typeof currentSlug !== 'undefined' && currentSlug === 'recursos-recomendados');
+    if (esRecursos) return;
+    const h2s = [...art.querySelectorAll(':scope > h2')];
+    if (h2s.length < 3) return;
+    const lang = (typeof currentLang !== 'undefined' && currentLang) || 'es';
+    const nav = document.createElement('nav');
+    nav.className = 'indice-tema';
+    const titulo = document.createElement('div');
+    titulo.className = 'indice-titulo';
+    titulo.textContent = INDICE_TITULO[lang] || INDICE_TITULO.es;
+    nav.setAttribute('aria-label', titulo.textContent);
+    const ol = document.createElement('ol');
+    h2s.forEach((h, i) => {
+      h.id = h.id || 'seccion-' + (i + 1);
+      // «Título<br>Cita»: la cita va aparte, más chica.
+      const partes = h.innerHTML.split(/<br\s*\/?>/i);
+      const a = document.createElement('a');
+      a.href = '#' + h.id;
+      a.innerHTML = partes[0] + (partes[1] ? ' <span>' + partes[1] + '</span>' : '');
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const quieto = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        h.scrollIntoView({ behavior: quieto ? 'auto' : 'smooth', block: 'start' });
+      });
+      const li = document.createElement('li');
+      li.appendChild(a);
+      ol.appendChild(li);
+    });
+    nav.append(titulo, ol);
+    h2s[0].before(nav);
+  }
+  document.querySelectorAll('.article-body').forEach(art => {
+    armarIndice(art);
+    new MutationObserver(() => armarIndice(art)).observe(art, { childList: true });
+  });
+  // El título del recuadro sigue al idioma aunque el artículo no se reemplace.
+  document.addEventListener('langChange', () => {
+    document.querySelectorAll('.indice-tema').forEach(n => n.remove());
+    document.querySelectorAll('.article-body').forEach(armarIndice);
+  });
+
   // 10. INTERACTIVIDAD DE TARJETAS DE ARTÍCULO
   document.querySelectorAll('.article-card').forEach(card => {
     const vid  = card.querySelector('.card-bg-video');
